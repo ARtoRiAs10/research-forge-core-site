@@ -1,6 +1,6 @@
 {
   "domain": "ai-research",
-  "generated_at": "2026-12-21T14:05:59.339801+00:00",
+  "generated_at": "2026-12-21T14:40:51.181229+00:00",
   "updated": "2026-12-21",
   "week": "2026-W52",
   "counts": {
@@ -14,8 +14,8 @@
     "domain": "ai-research",
     "cadence": "daily",
     "week": "2026-W52",
-    "run_id": "ai-research-2026-W52-20261221T140558-0c1318",
-    "started_at": "2026-12-21T14:05:58.195371+00:00",
+    "run_id": "ai-research-2026-W52-20261221T144050-04d639",
+    "started_at": "2026-12-21T14:40:50.113499+00:00",
     "finished_at": null,
     "since": null,
     "papers_new": 0,
