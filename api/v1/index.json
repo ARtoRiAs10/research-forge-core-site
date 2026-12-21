@@ -1,0 +1,26 @@
+{
+  "name": "Research Forge — AI",
+  "domain": "ai-research",
+  "description": "Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.",
+  "updated": "2026-12-21",
+  "build": "2026-12-21T10:36:14.660880+00:00",
+  "counts": {
+    "papers": 20,
+    "topics": 12,
+    "prototypes": 2,
+    "issues": 1,
+    "repos": 5
+  },
+  "endpoints": {
+    "papers": "/research-forge-core-site/api/v1/papers.json",
+    "topics": "/research-forge-core-site/api/v1/topics.json",
+    "prototypes": "/research-forge-core-site/api/v1/prototypes.json",
+    "issues": "/research-forge-core-site/api/v1/issues.json",
+    "search": "/research-forge-core-site/api/v1/search.json",
+    "library": "/research-forge-core-site/api/v1/library.json"
+  },
+  "llms": "/research-forge-core-site/llms.txt",
+  "rss": "/research-forge-core-site/feed.xml",
+  "sitemap": "/research-forge-core-site/sitemap.xml",
+  "markdown_convention": "Append index.md to any page route for the Markdown twin."
+}
