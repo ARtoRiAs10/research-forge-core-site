@@ -1,0 +1,16 @@
+# Does Regret Matching Converge in Potential Games?
+
+- Paper: [2612.30801](https://arxiv.org/abs/2612.30801v1)
+- Authors: Tingyi Lin, Qingyun Qian, Yichen Shi, Jiazhuo Li
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We study regret matching (RM) and RM+ in finite exact potential games with full expected payoffs and zero initial regrets. Taking turns or resetting negative regrets to zero suffices to approach the Nash set. With alternating updates, both rules converge to a single Nash equilibrium. With simultaneous updates, the squared Nash gaps under RM+ are summable. For simultaneous RM we construct a common-payoff game with two actions per player where, from uniform play, the Nash gap stays bounded away from zero. Such an example requires at least four players. We turn the time spent near each profile into a lower bound on the Nash gap in a larger game. If action payoffs are perturbed once by a vector with a joint density, both simultaneous rules converge almost surely to a single Nash equilibrium. With payoffs evaluated against opponents' draws, there is a positive probability that strategies reach a mixed equilibrium after one round while no draw is a pure equilibrium. Our convergence theorem resolves the open question of Anagnostides et al. (2026c) on alternating RM. We give negative answers for realized play (Marden et al., 2007) and for simultaneous RM in congestion games with full expected payoffs (Kleinberg et al., 2009).
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

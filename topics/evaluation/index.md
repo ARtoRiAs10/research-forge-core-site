@@ -2,17 +2,15 @@
 
 Benchmarks, metrics, robustness and empirical analysis.
 
-- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](/research-forge-core-site/papers/1810-04805/index.md) — score 0.088
-- [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](/research-forge-core-site/papers/1910-10683/index.md) — score 0.062
-- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](/research-forge-core-site/papers/2005-11401/index.md) — score 0.072
-- [Language Models are Few-Shot Learners](/research-forge-core-site/papers/2005-14165/index.md) — score 0.071
-- [Denoising Diffusion Probabilistic Models](/research-forge-core-site/papers/2006-11239/index.md) — score 0.207
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/papers/2010-11929/index.md) — score 0.211
-- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/papers/2106-09685/index.md) — score 0.258
-- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](/research-forge-core-site/papers/2201-11903/index.md) — score 0.121
-- [Training Compute-Optimal Large Language Models](/research-forge-core-site/papers/2203-15556/index.md) — score 0.146
-- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](/research-forge-core-site/papers/2208-07339/index.md) — score 0.076
-- [LLaMA: Open and Efficient Foundation Language Models](/research-forge-core-site/papers/2302-13971/index.md) — score 0.045
-- [QLoRA: Efficient Finetuning of Quantized LLMs](/research-forge-core-site/papers/2305-14314/index.md) — score 0.064
-- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/research-forge-core-site/papers/2307-09288/index.md) — score 0.336
-- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/research-forge-core-site/papers/2309-06180/index.md) — score 0.166
+- [THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](/research-forge-core-site/papers/2612-30616/index.md) — score 0.331
+- [Automatic Die Studies Benchmark](/research-forge-core-site/papers/2612-30691/index.md) — score 0.343
+- [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](/research-forge-core-site/papers/2612-30753/index.md) — score 0.349
+- [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](/research-forge-core-site/papers/2612-30771/index.md) — score 0.330
+- [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/papers/2612-30823/index.md) — score 0.369
+- [TrieDecision: A Hierarchically Decoupled Architecture for Open-Set Multimodal Decisions](/research-forge-core-site/papers/2612-30851/index.md) — score 0.348
+- [Shallow-Wide Fine-Tuning for Continual Learning with Pre-Trained Models](/research-forge-core-site/papers/2612-30871/index.md) — score 0.328
+- [SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination](/research-forge-core-site/papers/2612-30897/index.md) — score 0.341
+- [Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification](/research-forge-core-site/papers/2612-31022/index.md) — score 0.367
+- [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-core-site/papers/2612-31135/index.md) — score 0.330
+- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-core-site/papers/2612-31335/index.md) — score 0.341
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-core-site/papers/2612-31348/index.md) — score 0.368

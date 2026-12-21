@@ -1,0 +1,16 @@
+# A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs
+
+- Paper: [2612.30741](https://arxiv.org/abs/2612.30741v1)
+- Authors: Tu Anh Dinh, Liling Tan, Christian Federmann
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Quality Estimation (QE) aims to provide an estimated quality score alongside a model's output. Prior work has shown that self-evaluating, model-intrinsic QE methods can be more robust in out-of-domain settings than a general external evaluator. In this work, we propose TokenGauge, a model-intrinsic QE head trained on top of a frozen language model. TokenGauge operates at the token level: it takes the model's last hidden state together with the unembedding vector of a candidate token, and predicts whether that token is the correct next output token, yielding a per-token quality score. The head is trained on the same next-token prediction data that the base model was trained on, which makes its scores reflect the actual knowledge of the underlying language model. We find that TokenGauge correlates well with translation quality in-domain, and is more robust than supervised QE out-of-domain, while generally outperforming the model's own softmax probability. It also flags hallucinations in translations better than both the supervised CometKiwi and XCOMET-XXL-QE.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

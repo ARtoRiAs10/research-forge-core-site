@@ -2,4 +2,7 @@
 
 Vision-language, audio-language and embodied multimodal models.
 
-- [GPT-4 Technical Report](/research-forge-core-site/papers/2303-08774/index.md) — score 0.095
+- [Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation](/research-forge-core-site/papers/2612-30647/index.md) — score 0.342
+- [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/papers/2612-30823/index.md) — score 0.369
+- [TrieDecision: A Hierarchically Decoupled Architecture for Open-Set Multimodal Decisions](/research-forge-core-site/papers/2612-30851/index.md) — score 0.348
+- [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](/research-forge-core-site/papers/2612-30935/index.md) — score 0.354

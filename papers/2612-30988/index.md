@@ -1,0 +1,16 @@
+# LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information
+
+- Paper: [2612.30988](https://arxiv.org/abs/2612.30988v1)
+- Authors: Ge Zheng, Guangya Hao, Lea Karbevska, Alexandra Brintrup
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and decision aids with guardrails) against a rule-based benchmark using 192 disruption cases. Baseline LLM agents incur higher operating costs than the benchmark. The setting with decision aids reduces cost-inefficient recoveries but increases missed recovery opportunities. Guardrails reduce costs relative to decision aids alone, but identifying the least-cost recovery package remains challenging. This highlights the importance of information acquisition and action constraints.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

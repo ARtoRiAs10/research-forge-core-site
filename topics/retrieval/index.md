@@ -2,7 +2,6 @@
 
 Search, embeddings, retrieval-augmented generation and knowledge access.
 
-- [Distilling the Knowledge in a Neural Network](/research-forge-core-site/papers/1503-02531/index.md) — score 0.088
-- [Learning both Weights and Connections for Efficient Neural Networks](/research-forge-core-site/papers/1506-02626/index.md) — score 0.081
-- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](/research-forge-core-site/papers/2005-11401/index.md) — score 0.072
-- [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](/research-forge-core-site/papers/2210-17323/index.md) — score 0.158
+- [Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining](/research-forge-core-site/papers/2612-31016/index.md) — score 0.349
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-core-site/papers/2612-31108/index.md) — score 0.338
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-core-site/papers/2612-31348/index.md) — score 0.368

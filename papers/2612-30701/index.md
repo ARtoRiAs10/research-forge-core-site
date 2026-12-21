@@ -1,0 +1,16 @@
+# A Bias-Variance Perspective on Diffusion Models and Flow Matching
+
+- Paper: [2612.30701](https://arxiv.org/abs/2612.30701v1)
+- Authors: Riya Danait, Renyuan Xu, Rama Cont
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning each field by its own marginal path arc length, which removes discrepancies caused solely by differences in time parameterization. To isolate the effect of finite training data, we analyze idealized empirical estimators and derive a risk expansion separating structural bias, estimation variance, and the interaction between population discrepancy and mean estimation error. We give sufficient conditions under which FM has lower risk at smaller sample sizes, while VP-DSM has lower risk at sufficiently large sample sizes. To clarify the role of path choice, we establish that DSM and FM on the same VP path yield identical velocity fields. Posterior-covariance identities connect training noise to flow geometry and, under compact support and positive-time truncation, yield uniform well-posedness of the population and empirical flows. We also show that conditional label variance alone does not generally determine first-order estimation error. A controlled experiment illustrates this tradeoff: FM has lower error for smaller training sets, whereas VP-DSM has lower error for larger ones. Gaussian mixture diagnostics and regression experiments distinguish learning each method's population field from approximating the common reference. We also report neural-network comparisons on MNIST and CIFAR-10.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -2,7 +2,7 @@
 
 Recognition, detection, segmentation, video and 3D vision.
 
-- [Learning both Weights and Connections for Efficient Neural Networks](/research-forge-core-site/papers/1506-02626/index.md) — score 0.081
-- [Attention Is All You Need](/research-forge-core-site/papers/1706-03762/index.md) — score 0.070
-- [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](/research-forge-core-site/papers/1910-10683/index.md) — score 0.062
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/papers/2010-11929/index.md) — score 0.211
+- [Automatic Die Studies Benchmark](/research-forge-core-site/papers/2612-30691/index.md) — score 0.343
+- [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](/research-forge-core-site/papers/2612-30771/index.md) — score 0.330
+- [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](/research-forge-core-site/papers/2612-30935/index.md) — score 0.354
+- [Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification](/research-forge-core-site/papers/2612-31022/index.md) — score 0.367

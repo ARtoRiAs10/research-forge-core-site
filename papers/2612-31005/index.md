@@ -1,0 +1,16 @@
+# Exact, Batch-Invariant and Fast Test-Time Query Optimization for Late-Interaction Retrieval
+
+- Paper: [2612.31005](https://arxiv.org/abs/2612.31005v1)
+- Authors: Chenyu Wang, Yi Liu, Baoqing Li, Min Tu
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Test-time query optimization (TTO) refines a query embedding with a few gradient steps against a frozen candidate pool. With late-interaction retrievers, the outcome depends on how each step's scans are executed: TF32 tensor cores change maxima and selected vectors, and the batch shape can change the reduction order of FP32 matrix products, so the same request can return different rankings under different traffic or kernels. We present ExactTTO, an executor whose TTO runs are bitwise identical to a fixed-order FP32 reference and therefore independent of batching. Approximation only decides which products are computed: tensor cores filter candidates whose FP32 maxima are then recomputed exactly, certified working sets skip rescans that cannot change the result, and a fused loop applies each step's gradient and Adam update in a fixed order. Under the protocols of GQR and ReFIT on ViDoRe and BEIR, every query keeps its reference ranking under every batching we test, whereas switching FLASH-MaxSim from FP32 to TF32 reorders the full-corpus top-100 of 81.6% of refined ReFIT queries and changes its membership for 23.3%. On an A100 at batch size 64, ExactTTO serves 5.93$\times$ as many queries per second as GQR's FP32 scorer in the same fused loop, 4.76$\times$ as many as a tuned batch-invariant FP32 matrix product and 1.29$\times$ as many as FLASH-MaxSim's inexact TF32 path.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -2,15 +2,15 @@
 
 > Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.
 
-Week: 2025-W03 · Papers: 20 · Prototypes: 2 · Topics: 12
+Week: 2026-W52 · Papers: 200 · Prototypes: 2 · Topics: 12
 
 ## Top picks
 
-- [1. Llama 2: Open Foundation and Fine-Tuned Chat Models](/research-forge-core-site/papers/2307-09288/index.md) — score 0.336
-- [2. LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/papers/2106-09685/index.md) — score 0.258
-- [3. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/papers/2010-11929/index.md) — score 0.211
-- [4. Denoising Diffusion Probabilistic Models](/research-forge-core-site/papers/2006-11239/index.md) — score 0.207
-- [5. Efficient Memory Management for Large Language Model Serving with PagedAttention](/research-forge-core-site/papers/2309-06180/index.md) — score 0.166
+- [1. Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/papers/2612-30879/index.md) — score 0.386
+- [2. Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/papers/2612-30823/index.md) — score 0.369
+- [3. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-core-site/papers/2612-31348/index.md) — score 0.368
+- [4. Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification](/research-forge-core-site/papers/2612-31022/index.md) — score 0.367
+- [5. EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](/research-forge-core-site/papers/2612-30935/index.md) — score 0.354
 
 ## Pages
 

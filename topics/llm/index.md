@@ -2,14 +2,14 @@
 
 Pretraining, fine-tuning, alignment and prompting of language models.
 
-- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](/research-forge-core-site/papers/2005-11401/index.md) — score 0.072
-- [Language Models are Few-Shot Learners](/research-forge-core-site/papers/2005-14165/index.md) — score 0.071
-- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/papers/2106-09685/index.md) — score 0.258
-- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](/research-forge-core-site/papers/2201-11903/index.md) — score 0.121
-- [Training Compute-Optimal Large Language Models](/research-forge-core-site/papers/2203-15556/index.md) — score 0.146
-- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](/research-forge-core-site/papers/2208-07339/index.md) — score 0.076
-- [LLaMA: Open and Efficient Foundation Language Models](/research-forge-core-site/papers/2302-13971/index.md) — score 0.045
-- [GPT-4 Technical Report](/research-forge-core-site/papers/2303-08774/index.md) — score 0.095
-- [QLoRA: Efficient Finetuning of Quantized LLMs](/research-forge-core-site/papers/2305-14314/index.md) — score 0.064
-- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/research-forge-core-site/papers/2307-09288/index.md) — score 0.336
-- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/research-forge-core-site/papers/2309-06180/index.md) — score 0.166
+- [THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](/research-forge-core-site/papers/2612-30616/index.md) — score 0.331
+- [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](/research-forge-core-site/papers/2612-30753/index.md) — score 0.349
+- [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](/research-forge-core-site/papers/2612-30771/index.md) — score 0.330
+- [Shallow-Wide Fine-Tuning for Continual Learning with Pre-Trained Models](/research-forge-core-site/papers/2612-30871/index.md) — score 0.328
+- [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/papers/2612-30879/index.md) — score 0.386
+- [SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination](/research-forge-core-site/papers/2612-30897/index.md) — score 0.341
+- [Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining](/research-forge-core-site/papers/2612-31016/index.md) — score 0.349
+- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-core-site/papers/2612-31030/index.md) — score 0.339
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-core-site/papers/2612-31108/index.md) — score 0.338
+- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-core-site/papers/2612-31169/index.md) — score 0.341
+- [LARVAE: Lightweight Aligned Residual Variational Autoencoders](/research-forge-core-site/papers/2612-31244/index.md) — score 0.338

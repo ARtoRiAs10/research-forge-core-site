@@ -1,0 +1,16 @@
+# Minimum Information for Bounded Regret: Greedy Maximum-Likelihood Learning with Deterministic Feedback
+
+- Paper: [2612.30808](https://arxiv.org/abs/2612.30808v1)
+- Authors: Vaidehi S. Karajgikar, Juan S. Borrero, Chrysafis Vogiatzis
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+In this paper, we study a finite non-contextual stochastic partial monitoring problem with deterministic feedback. At each round $t$, an outcome is drawn i.i.d. from a fixed distribution unknown to the decision-maker(DM) over a finite outcome set. The DM neither directly observes the realized outcome nor does he need to observe the reward. He receives only a deterministic feedback signal which depends on the chosen action and the outcome. He chooses his actions greedily. This action is optimal under the maximum-likelihood estimate (MLE) of the outcome distribution based on the feedback received so far. We characterize the minimum information needed from this feedback for the greedy algorithm to achieve instance-dependent $O(1)$ expected cumulative regret. We show that this algorithm achieves bounded regret at every distribution with a unique optimal action if and only if every supported action is \emph{self-determinable} meaning its own feedback determines on which side of every facet-determining hyperplane in its optimality region the underlying true distribution lies, otherwise it can remain trapped at a suboptimal action. This condition depends only on the known reward vectors and signal matrices hence it can be verified ex ante without knowledge of the distribution. It fails exactly on `relevant pairs' of outcomes that an action needs to distinguish for optimality but cannot based on available information. We propose an exact cutting-plane algorithm based on a mixed-integer linear separation problem that finds such relevant pairs or certifies that none exist without enumerating supported actions or facets upfront. This motivates an exploration-free feedback design framework to ensure greedy decision-making alone achieves bounded regret.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

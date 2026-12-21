@@ -3,13 +3,13 @@
   "domain": "ai-research",
   "description": "Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.",
   "updated": "2026-12-21",
-  "build": "2026-12-21T10:36:14.660880+00:00",
+  "build": "2026-12-21T14:02:18.318989+00:00",
   "counts": {
-    "papers": 20,
+    "papers": 200,
     "topics": 12,
     "prototypes": 2,
     "issues": 1,
-    "repos": 5
+    "repos": 30
   },
   "endpoints": {
     "papers": "/research-forge-core-site/api/v1/papers.json",
@@ -17,7 +17,8 @@
     "prototypes": "/research-forge-core-site/api/v1/prototypes.json",
     "issues": "/research-forge-core-site/api/v1/issues.json",
     "search": "/research-forge-core-site/api/v1/search.json",
-    "library": "/research-forge-core-site/api/v1/library.json"
+    "library": "/research-forge-core-site/api/v1/library.json",
+    "status": "/research-forge-core-site/api/v1/status.json"
   },
   "llms": "/research-forge-core-site/llms.txt",
   "rss": "/research-forge-core-site/feed.xml",

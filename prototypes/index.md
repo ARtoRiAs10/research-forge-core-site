@@ -1,4 +1,4 @@
 # Prototypes — AI Research
 
-- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/prototypes/2106-09685/index.md) — template `generic_scaffold` · status **not_attempted**
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/prototypes/2010-11929/index.md) — template `generic_scaffold` · status **not_attempted**
+- [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/prototypes/2612-30879/index.md) — template `generic_scaffold` · status **not_attempted**
+- [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/prototypes/2612-30823/index.md) — template `generic_scaffold` · status **not_attempted**

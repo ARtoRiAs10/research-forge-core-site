@@ -3,23 +3,27 @@
   "library": {
     "datasets": [
       {
-        "name": "GLUE",
-        "count": 2
+        "name": "MATH",
+        "count": 14
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 5
       },
       {
         "name": "ImageNet",
         "count": 2
       },
       {
-        "name": "CIFAR-10",
-        "count": 1
-      },
-      {
         "name": "CIFAR-100",
         "count": 1
       },
       {
-        "name": "CIFAR10",
+        "name": "FI-2010",
+        "count": 1
+      },
+      {
+        "name": "GO-KGC",
         "count": 1
       },
       {
@@ -27,11 +31,15 @@
         "count": 1
       },
       {
-        "name": "MATH",
+        "name": "GitSkills",
         "count": 1
       },
       {
-        "name": "MMLU",
+        "name": "HumanEval",
+        "count": 1
+      },
+      {
+        "name": "JAMBO",
         "count": 1
       },
       {
@@ -39,7 +47,19 @@
         "count": 1
       },
       {
-        "name": "SQuAD",
+        "name": "OSKGC",
+        "count": 1
+      },
+      {
+        "name": "Penn Treebank",
+        "count": 1
+      },
+      {
+        "name": "PhysicalAI-AV",
+        "count": 1
+      },
+      {
+        "name": "The",
         "count": 1
       }
     ],

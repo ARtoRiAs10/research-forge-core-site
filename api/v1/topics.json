@@ -7,68 +7,68 @@
       "description": "Pretraining, fine-tuning, alignment and prompting of language models.",
       "count": 11,
       "paper_ids": [
-        "2005.11401",
-        "2005.14165",
-        "2106.09685",
-        "2201.11903",
-        "2203.15556",
-        "2208.07339",
-        "2302.13971",
-        "2303.08774",
-        "2305.14314",
-        "2307.09288",
-        "2309.06180"
+        "2612.30616",
+        "2612.30753",
+        "2612.30771",
+        "2612.30871",
+        "2612.30879",
+        "2612.30897",
+        "2612.31016",
+        "2612.31030",
+        "2612.31108",
+        "2612.31169",
+        "2612.31244"
       ]
     },
     {
       "id": "llm.efficiency",
       "name": "Efficient LLMs",
       "description": "Quantization, pruning, distillation, low-rank adaptation and serving.",
-      "count": 13,
+      "count": 8,
       "paper_ids": [
-        "1503.02531",
-        "1506.02626",
-        "1810.04805",
-        "1910.10683",
-        "2005.11401",
-        "2006.11239",
-        "2106.09685",
-        "2203.15556",
-        "2205.14135",
-        "2208.07339",
-        "2210.17323",
-        "2305.14314",
-        "2309.06180"
+        "2612.30647",
+        "2612.30823",
+        "2612.30851",
+        "2612.30871",
+        "2612.30879",
+        "2612.31016",
+        "2612.31244",
+        "2612.31335"
       ]
     },
     {
       "id": "llm.reasoning",
       "name": "Reasoning & Agents",
       "description": "Reasoning, tool use, planning and agentic LLM systems.",
-      "count": 2,
+      "count": 6,
       "paper_ids": [
-        "2005.14165",
-        "2201.11903"
+        "2612.30616",
+        "2612.30753",
+        "2612.30879",
+        "2612.30897",
+        "2612.31030",
+        "2612.31169"
       ]
     },
     {
       "id": "llm.alignment",
       "name": "Alignment & Safety",
       "description": "RLHF, DPO, evaluation, red-teaming and safety of LLMs.",
-      "count": 2,
+      "count": 1,
       "paper_ids": [
-        "2303.08774",
-        "2307.09288"
+        "2612.31030"
       ]
     },
     {
       "id": "generative",
       "name": "Generative Models",
       "description": "Diffusion, autoregressive and other generative modelling.",
-      "count": 2,
+      "count": 4,
       "paper_ids": [
-        "2006.11239",
-        "2210.17323"
+        "2612.30647",
+        "2612.30935",
+        "2612.31244",
+        "2612.31348"
       ]
     },
     {
@@ -77,90 +77,97 @@
       "description": "Recognition, detection, segmentation, video and 3D vision.",
       "count": 4,
       "paper_ids": [
-        "1506.02626",
-        "1706.03762",
-        "1910.10683",
-        "2010.11929"
+        "2612.30691",
+        "2612.30771",
+        "2612.30935",
+        "2612.31022"
       ]
     },
     {
       "id": "multimodal",
       "name": "Multimodal",
       "description": "Vision-language, audio-language and embodied multimodal models.",
-      "count": 1,
+      "count": 4,
       "paper_ids": [
-        "2303.08774"
+        "2612.30647",
+        "2612.30823",
+        "2612.30851",
+        "2612.30935"
       ]
     },
     {
       "id": "rl",
       "name": "Reinforcement Learning",
       "description": "RL algorithms, bandits, control and decision making.",
-      "count": 1,
+      "count": 6,
       "paper_ids": [
-        "1910.10683"
+        "2612.30616",
+        "2612.30753",
+        "2612.30897",
+        "2612.30935",
+        "2612.31169",
+        "2612.31244"
       ]
     },
     {
       "id": "retrieval",
       "name": "Retrieval & RAG",
       "description": "Search, embeddings, retrieval-augmented generation and knowledge access.",
-      "count": 4,
+      "count": 3,
       "paper_ids": [
-        "1503.02531",
-        "1506.02626",
-        "2005.11401",
-        "2210.17323"
+        "2612.31016",
+        "2612.31108",
+        "2612.31348"
       ]
     },
     {
       "id": "efficiency",
       "name": "Systems & Efficiency",
       "description": "Training/inference systems, hardware, kernels and scaling.",
-      "count": 10,
+      "count": 7,
       "paper_ids": [
-        "1506.02626",
-        "1706.03762",
-        "2005.14165",
-        "2106.09685",
-        "2203.15556",
-        "2205.14135",
-        "2208.07339",
-        "2210.17323",
-        "2305.14314",
-        "2309.06180"
+        "2612.30647",
+        "2612.30691",
+        "2612.30823",
+        "2612.30879",
+        "2612.31022",
+        "2612.31335",
+        "2612.31348"
       ]
     },
     {
       "id": "evaluation",
       "name": "Evaluation & Benchmarks",
       "description": "Benchmarks, metrics, robustness and empirical analysis.",
-      "count": 14,
+      "count": 12,
       "paper_ids": [
-        "1810.04805",
-        "1910.10683",
-        "2005.11401",
-        "2005.14165",
-        "2006.11239",
-        "2010.11929",
-        "2106.09685",
-        "2201.11903",
-        "2203.15556",
-        "2208.07339",
-        "2302.13971",
-        "2305.14314",
-        "2307.09288",
-        "2309.06180"
+        "2612.30616",
+        "2612.30691",
+        "2612.30753",
+        "2612.30771",
+        "2612.30823",
+        "2612.30851",
+        "2612.30871",
+        "2612.30897",
+        "2612.31022",
+        "2612.31135",
+        "2612.31335",
+        "2612.31348"
       ]
     },
     {
       "id": "theory",
       "name": "Theory",
       "description": "Optimization, generalization and statistical learning theory.",
-      "count": 2,
+      "count": 7,
       "paper_ids": [
-        "2006.11239",
-        "2303.08774"
+        "2612.30771",
+        "2612.30871",
+        "2612.31016",
+        "2612.31022",
+        "2612.31108",
+        "2612.31135",
+        "2612.31335"
       ]
     }
   ]

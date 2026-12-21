@@ -1,0 +1,16 @@
+# PSWS: Learning Predictive Semantic World State for Multimodal Understanding
+
+- Paper: [2612.30646](https://arxiv.org/abs/2612.30646v1)
+- Authors: Chunlei Meng, Jacqueline J. Pang, Chih-Ting Liao, Pengbin Feng, Chun Ouyang, Zhongxue Gan
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Most multimodal understanding models optimize representations for recognizing the semantic label of the current observation. Such supervision, however, does not explicitly require the representation to preserve evidence that is predictive of subsequent semantic changes. We formalize this limitation as Semantic Transition Aliasing (STA): histories with the same current label but different next-label transitions may remain insufficiently separated in the learned state space. We propose Predictive Semantic World State (PSWS) model, a task-grounded and action-free predictive semantic-state model that infers a current state from past-only textual, acoustic, and visual observations and predicts its one-step evolution without accessing future observations at inference. PSWS factorizes current-semantic and transition-oriented evidence through dedicated latent queries, predicts modality- and interaction-specific state increments using an evidence-conditioned router, and aligns the predicted state with an EMA-encoded future target available only during training. A shared decoder grounds current and predicted states in the same label space. PSWS improves over reported current-recognition references and yields gains in future-label prediction and changed-transition performance under a unified causal protocol with supervision- and modality-matched baselines. \rev{Its future-prediction advantage persists when the strongest controlled baseline is trained with the same contrastive objective on transition signatures.} Additional analyses evaluate transition separation, routing behavior, statistical reliability, and computational cost.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._
