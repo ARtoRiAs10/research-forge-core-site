@@ -50,24 +50,5 @@ Floating Point Operations (FLOPs) and Multiply-Accumulate Operations (MACs) are 
 - [REPRODUCTION_REPORT.md](/research-forge-core-site/prototypes/2612-30823/index.md#reproduction-report)
 
 ```python
-"""Generic scaffold for Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference.
 
-No domain prototype template matched this paper, so this file intentionally does
-NOT implement or claim to reproduce the paper's method. It is a starting point
-for a human engineer.
-"""
-
-from __future__ import annotations
-
-PAPER_ID = "2612.30823"
-PAPER_URL = "https://arxiv.org/abs/2612.30823v1"
-
-
-def status() -> dict[str, str]:
-    return {
-        "paper_id": PAPER_ID,
-        "paper_url": PAPER_URL,
-        "state": "not_reproduced",
-        "note": "No matching domain prototype template; scaffold only.",
-    }
 ```

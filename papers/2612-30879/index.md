@@ -46,24 +46,5 @@ Formal verification is a standard part of circuit design, but its runtime is unp
 - [REPRODUCTION_REPORT.md](/research-forge-core-site/prototypes/2612-30879/index.md#reproduction-report)
 
 ```python
-"""Generic scaffold for Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs.
 
-No domain prototype template matched this paper, so this file intentionally does
-NOT implement or claim to reproduce the paper's method. It is a starting point
-for a human engineer.
-"""
-
-from __future__ import annotations
-
-PAPER_ID = "2612.30879"
-PAPER_URL = "https://arxiv.org/abs/2612.30879v1"
-
-
-def status() -> dict[str, str]:
-    return {
-        "paper_id": PAPER_ID,
-        "paper_url": PAPER_URL,
-        "state": "not_reproduced",
-        "note": "No matching domain prototype template; scaffold only.",
-    }
 ```
