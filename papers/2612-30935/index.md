@@ -4,7 +4,7 @@
 - Authors: Weihao Li, Jiaxin Qi, Shaofeng Zhang, Xinting Hu
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3536
+- Rank: #18 · Score: 0.3493
 - Topics: Multimodal, Computer Vision, Generative Models, Reinforcement Learning
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Peng Xu, Jiacheng Sun
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3492
+- Rank: #20 · Score: 0.3449
 - Topics: Theory, Language Models, Efficient LLMs, Retrieval & RAG
 
 ## Abstract

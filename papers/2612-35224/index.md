@@ -1,0 +1,16 @@
+# Monitoring Reward Hacking in Preference Training and Coding RL
+
+- Paper: [2612.35224](https://arxiv.org/abs/2612.35224v1)
+- Authors: Eric Ye, Tom Yan, Yining Zhao, Natasha Jaques
+- Published: 2026-12-21 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections. A generic judge often flags both bonus-trained and base-model responses, and larger batches and emitted reasoning yield inconsistent gains. Base-model references help rank the length- and sentiment-trained policies, and behavior-specific rubrics reach 90% standalone balanced accuracy for both bonuses on Llama with eight responses per batch. Both approaches struggle to distinguish the policies in negotiation after training the model to accept incorrect trivia corrections. In coding reinforcement learning with verifiable rewards, we add a penalty for passing every visible test or a bonus from a correctness judge. Counting programs that fail a visible test perfectly ranks the sampled batches for one pass penalty against a test-only control, while the monitor struggles to identify judge-bonus batches. Among programs that already fail a visible test, we find no detectable improvement from showing the model's reasoning.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

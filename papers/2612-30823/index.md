@@ -4,7 +4,7 @@
 - Authors: Olorundara Akojede, Eniola Kwuelum, Temiloluwa Hamzat
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3685
+- Rank: #12 · Score: 0.3643
 - Topics: Systems & Efficiency, Efficient LLMs, Multimodal, Evaluation & Benchmarks
 
 ## Abstract

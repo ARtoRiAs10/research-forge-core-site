@@ -1,0 +1,16 @@
+# Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation
+
+- Paper: [2612.35312](https://arxiv.org/abs/2612.35312v1)
+- Authors: Mohamed Saleh, Matthias Kahl, Muhammad Sabir Sultan Nawaz, Peter Haring Bolívar, Andreas Kolb
+- Published: 2026-12-21 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present an inverse simulation calibration framework that jointly estimates the pose of a calibration target, the system phase offsets, and the phase centers, using a differentiable forward simulation of the target in place of the analytical model. We show that this joint problem is ill-posed unless the system phase is restricted to the form supported by the hardware: the phase contributions of the transmitter and receiver channels add separately. This restriction also allows correcting errors in the assumed pose of the calibration target and in the antenna phase centers, provided that such errors change the round-trip path length in a way that cannot be separated into independent transmitter- and receiver-dependent terms. This condition can be evaluated from the array geometry before any measurement is taken. Experimental validation with a $10\times31$ MIMO-SAR system operating at 235--270~GHz shows that the plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over a conventional calibration.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

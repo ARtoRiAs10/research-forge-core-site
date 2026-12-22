@@ -4,18 +4,42 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 14
+        "count": 31
       },
       {
         "name": "CIFAR-10",
-        "count": 5
+        "count": 7
       },
       {
         "name": "ImageNet",
-        "count": 2
+        "count": 5
+      },
+      {
+        "name": "GSM8K",
+        "count": 4
       },
       {
         "name": "CIFAR-100",
+        "count": 3
+      },
+      {
+        "name": "HumanEval",
+        "count": 3
+      },
+      {
+        "name": "The",
+        "count": 2
+      },
+      {
+        "name": "AG News",
+        "count": 1
+      },
+      {
+        "name": "COCO",
+        "count": 1
+      },
+      {
+        "name": "Existing",
         "count": 1
       },
       {
@@ -27,19 +51,19 @@
         "count": 1
       },
       {
-        "name": "GSM8K",
-        "count": 1
-      },
-      {
         "name": "GitSkills",
         "count": 1
       },
       {
-        "name": "HumanEval",
+        "name": "JAMBO",
         "count": 1
       },
       {
-        "name": "JAMBO",
+        "name": "Kinetics-400",
+        "count": 1
+      },
+      {
+        "name": "MMLU",
         "count": 1
       },
       {
@@ -51,7 +75,15 @@
         "count": 1
       },
       {
+        "name": "OpenWebText",
+        "count": 1
+      },
+      {
         "name": "Penn Treebank",
+        "count": 1
+      },
+      {
+        "name": "Photo",
         "count": 1
       },
       {
@@ -59,7 +91,19 @@
         "count": 1
       },
       {
-        "name": "The",
+        "name": "SARS-CoV-2",
+        "count": 1
+      },
+      {
+        "name": "TRTM",
+        "count": 1
+      },
+      {
+        "name": "This",
+        "count": 1
+      },
+      {
+        "name": "WikiText-103",
         "count": 1
       }
     ],

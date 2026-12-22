@@ -1,0 +1,16 @@
+# CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification
+
+- Paper: [2612.34981](https://arxiv.org/abs/2612.34981v1)
+- Authors: Binqing Wu, Wanghui Qiu, Xinyi Fu, Tianyi Zheng, Xiaobo Qin, Yu Cheng, Ling Chen, Weiqiang Wang
+- Published: 2026-12-21 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Recent tabular foundation models (TFMs) have achieved strong zero-shot performance on public benchmarks for tabular classification. This capability makes them particularly attractive for insurance applications, where many core tasks can be framed as tabular classification problems, but high-quality and task-specific labels are often scarce. Despite this promise, their effectiveness often deteriorates on real-world insurance datasets. One important reason is that insurance tables encode domain-specific correlations among columns that can differ substantially from the synthetic causal structures used to generate the pretraining data. To address this limitation, we propose \textbf{CoCoTab}, a fine-tuning framework that captures pairwise and higher-order structural priors from semantic and statistical cues and injects them into pretrained TFMs. CoCoTab introduces (1) an LLM-driven consensus hypergraph to model higher-order semantic correlations through column profiling and consensus grouping; and (2) an adaptive graph to capture dataset-level pairwise correlations through learnable column embeddings. These priors are integrated into TFMs by the hypergraph convolution, auxiliary hypergraph objective, and attention bias, enabling efficient domain adaptation without compromising their general-purpose capabilities. Across TALENT, TabArena, and three insurance datasets from Ant Group, CoCoTab outperforms baselines in 73/82 cases.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

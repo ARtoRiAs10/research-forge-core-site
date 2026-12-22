@@ -4,93 +4,93 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "paper_ids": [
+        "2612.35161",
+        "2612.35090",
+        "2612.35476",
+        "2612.34957",
+        "2612.35187",
         "2612.30879",
+        "2612.35101",
+        "2612.34865",
+        "2612.35264",
+        "2612.35525",
+        "2612.34917",
         "2612.30823",
         "2612.31348",
         "2612.31022",
+        "2612.35508",
+        "2612.35149",
+        "2612.35162",
         "2612.30935",
-        "2612.31016",
-        "2612.30753",
-        "2612.30851",
-        "2612.30691",
-        "2612.30647",
-        "2612.31169",
-        "2612.31335",
-        "2612.30897",
-        "2612.31030",
-        "2612.31244",
-        "2612.31108",
-        "2612.30616",
-        "2612.31135",
-        "2612.30771",
-        "2612.30871"
+        "2612.35478",
+        "2612.31016"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.30879",
+          "paper_id": "2612.35161",
           "rank": 1,
-          "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
-          "score": 0.385946,
+          "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
+          "score": 0.400109,
+          "topics": [
+            "evaluation",
+            "theory",
+            "llm",
+            "llm.efficiency"
+          ],
+          "one_line": "Candidates are accepted when validation cross-entropy does not exceed the dense reference loss by more than 0.005; otherwise, weights and masks are restored and the pruning fraction is halved."
+        },
+        {
+          "paper_id": "2612.35090",
+          "rank": 2,
+          "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
+          "score": 0.397052,
           "topics": [
             "llm",
-            "llm.efficiency",
-            "llm.reasoning",
-            "efficiency"
-          ],
-          "one_line": "In this work, we formalize the adder results of previous PFV work in Lean 4 and Mathlib."
-        },
-        {
-          "paper_id": "2612.30823",
-          "rank": 2,
-          "title": "Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference",
-          "score": 0.368541,
-          "topics": [
-            "efficiency",
-            "llm.efficiency",
             "multimodal",
-            "evaluation"
+            "theory",
+            "llm.efficiency"
           ],
-          "one_line": "In this paper, the reliability of these proxies is assessed on 43 frozen NNs deployed on a Raspberry Pi 4 and an ESP32-S3."
+          "one_line": "We introduce STR-Bamba, a large encoder-decoder chemical foundation model based on the Bamba architecture, a hybrid of Transformer and Mamba-2 layers, designed to support multi-representational inputs"
         },
         {
-          "paper_id": "2612.31348",
+          "paper_id": "2612.35476",
           "rank": 3,
-          "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.367845,
+          "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+          "score": 0.392779,
           "topics": [
-            "efficiency",
-            "generative",
-            "evaluation",
-            "retrieval"
+            "rl",
+            "llm",
+            "llm.alignment",
+            "theory"
           ],
-          "one_line": "To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outper"
+          "one_line": "Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9"
         }
       ],
       "rising_topics": [
         {
           "topic": "evaluation",
-          "count": 12
-        },
-        {
-          "topic": "llm",
           "count": 11
         },
         {
           "topic": "llm.efficiency",
+          "count": 11
+        },
+        {
+          "topic": "vision",
+          "count": 9
+        },
+        {
+          "topic": "theory",
           "count": 8
         },
         {
           "topic": "efficiency",
-          "count": 7
-        },
-        {
-          "topic": "theory",
-          "count": 7
+          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs; #2 Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference; #3 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts. Active topics: evaluation (12), llm (11), llm.efficiency (8), efficiency (7), theory (7).",
+      "text": "Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations; #3 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space. Active topics: evaluation (11), llm.efficiency (11), vision (9), theory (8), efficiency (8).",
       "issue_number": 1
     }
   ]

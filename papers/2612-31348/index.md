@@ -4,7 +4,7 @@
 - Authors: Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin, Christopher R. Myers, Itai Cohen, Joshua J. Waterfall, James P. Sethna
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3678
+- Rank: #13 · Score: 0.3636
 - Topics: Systems & Efficiency, Generative Models, Evaluation & Benchmarks, Retrieval & RAG
 
 ## Abstract
