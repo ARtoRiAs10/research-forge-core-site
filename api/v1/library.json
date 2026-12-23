@@ -4,30 +4,42 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 31
+        "count": 37
       },
       {
         "name": "CIFAR-10",
-        "count": 7
+        "count": 9
       },
       {
         "name": "ImageNet",
+        "count": 7
+      },
+      {
+        "name": "CIFAR-100",
         "count": 5
       },
       {
         "name": "GSM8K",
-        "count": 4
-      },
-      {
-        "name": "CIFAR-100",
-        "count": 3
+        "count": 5
       },
       {
         "name": "HumanEval",
-        "count": 3
+        "count": 5
+      },
+      {
+        "name": "MNIST",
+        "count": 4
       },
       {
         "name": "The",
+        "count": 3
+      },
+      {
+        "name": "HotpotQA",
+        "count": 2
+      },
+      {
+        "name": "MBPP",
         "count": 2
       },
       {
@@ -59,15 +71,15 @@
         "count": 1
       },
       {
+        "name": "KUL",
+        "count": 1
+      },
+      {
         "name": "Kinetics-400",
         "count": 1
       },
       {
         "name": "MMLU",
-        "count": 1
-      },
-      {
-        "name": "MNIST",
         "count": 1
       },
       {
@@ -92,6 +104,10 @@
       },
       {
         "name": "SARS-CoV-2",
+        "count": 1
+      },
+      {
+        "name": "SQuAD",
         "count": 1
       },
       {

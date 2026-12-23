@@ -4,7 +4,7 @@
 - Authors: Galadrielle Humblot-Renaux, Anders Skaarup Johansen, Jonathan Eichild Schmidt, Amanda Frederikke Irlind, Niels Madsen, Thomas B. Moeslund, Malte Pedersen
 - Published: 2026-12-18 · Venue: Computer Vision -- ECCV 2024 Workshops. Springer, Lecture Notes in Computer Science, vol. 15624, pp. 87-104
 - Citations: 1 (0 influential)
-- Rank: #14 · Score: 0.3629
+- Rank: #19 · Score: 0.3588
 - Topics: Computer Vision, Systems & Efficiency, Theory, Evaluation & Benchmarks
 
 ## Abstract

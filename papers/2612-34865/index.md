@@ -4,7 +4,7 @@
 - Authors: Linhe Zheng, Zhuolin Zhong, Ziyan Chen, Yanjun Li
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3767
+- Rank: #11 · Score: 0.3723
 - Topics: Computer Vision, Retrieval & RAG
 
 ## Abstract

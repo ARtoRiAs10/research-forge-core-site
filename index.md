@@ -2,15 +2,15 @@
 
 > Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.
 
-Week: 2026-W52 · Papers: 400 · Prototypes: 4 · Topics: 12
+Week: 2026-W52 · Papers: 600 · Prototypes: 6 · Topics: 12
 
 ## Top picks
 
-- [1. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.400
-- [2. STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/papers/2612-35090/index.md) — score 0.397
-- [3. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-core-site/papers/2612-35476/index.md) — score 0.393
-- [4. ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry](/research-forge-core-site/papers/2612-34957/index.md) — score 0.391
-- [5. Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-core-site/papers/2612-35187/index.md) — score 0.382
+- [1. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.396
+- [2. STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/papers/2612-35090/index.md) — score 0.393
+- [3. AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — score 0.392
+- [4. Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/papers/2612-37322/index.md) — score 0.391
+- [5. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-core-site/papers/2612-35476/index.md) — score 0.388
 
 ## Pages
 

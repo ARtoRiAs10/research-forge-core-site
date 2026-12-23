@@ -4,7 +4,7 @@
 - Authors: Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3692
+- Rank: #15 · Score: 0.3647
 - Topics: Computer Vision, Efficient LLMs, Generative Models, Retrieval & RAG
 
 ## Abstract

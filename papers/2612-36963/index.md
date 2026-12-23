@@ -1,0 +1,16 @@
+# Who Thinks What About Whom? Recursive Mental Models of Other Agents in Human-Agent Interaction
+
+- Paper: [2612.36963](https://arxiv.org/abs/2612.36963v1)
+- Authors: Hirotaka Osawa
+- Published: 2026-12-22 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Mental model research in HCI has largely asked how people understand what a system is and how it works. We argue that this framing is insufficient once AI systems are designed, and perceived, as social agents, because such agents hold internal states concerning other humans and agents. Mental models of social agents are therefore recursive: a user may recognize that "agent A thinks that agent B thinks X, whereas B actually thinks Y." We propose a level scheme separating the mechanism model (M0), the configuration model of how several agents are wired together (C), the model of the agent's mind (M1), the model of the agent's model of the user (M2), and models of what agents believe about one another (R), and distinguish this structure from simple anthropomorphism. Three configurations from the Dual Agent Model, a design framework for interaction with two social agents, illustrate phenomena that only recursive models can describe: a child noticing that a coach agent misjudges a peer agent, deliberation between opposing agents and the counterfeit relationship produced by covert collusion, and learning by teaching a protege agent that a mentor agent evaluates. We derive elicitation methods targeting these levels and propose recursion depth as a shared descriptor for comparing studies.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,7 +4,7 @@
 - Authors: John T. Halloran
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3820
+- Rank: #8 · Score: 0.3776
 - Topics: Efficient LLMs, Reasoning & Agents, Evaluation & Benchmarks, Systems & Efficiency
 
 ## Abstract

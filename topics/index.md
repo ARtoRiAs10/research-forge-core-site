@@ -1,14 +1,14 @@
 # Topics — AI Research
 
-- [Language Models](/research-forge-core-site/topics/llm/index.md) — 16 papers. Pretraining, fine-tuning, alignment and prompting of language models.
-- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md) — 16 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
-- [Reasoning & Agents](/research-forge-core-site/topics/llm.reasoning/index.md) — 8 papers. Reasoning, tool use, planning and agentic LLM systems.
-- [Alignment & Safety](/research-forge-core-site/topics/llm.alignment/index.md) — 3 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
-- [Generative Models](/research-forge-core-site/topics/generative/index.md) — 7 papers. Diffusion, autoregressive and other generative modelling.
-- [Computer Vision](/research-forge-core-site/topics/vision/index.md) — 11 papers. Recognition, detection, segmentation, video and 3D vision.
-- [Multimodal](/research-forge-core-site/topics/multimodal/index.md) — 5 papers. Vision-language, audio-language and embodied multimodal models.
-- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md) — 11 papers. RL algorithms, bandits, control and decision making.
-- [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md) — 5 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
-- [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md) — 11 papers. Training/inference systems, hardware, kernels and scaling.
-- [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md) — 20 papers. Benchmarks, metrics, robustness and empirical analysis.
-- [Theory](/research-forge-core-site/topics/theory/index.md) — 13 papers. Optimization, generalization and statistical learning theory.
+- [Language Models](/research-forge-core-site/topics/llm/index.md) — 21 papers. Pretraining, fine-tuning, alignment and prompting of language models.
+- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md) — 19 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
+- [Reasoning & Agents](/research-forge-core-site/topics/llm.reasoning/index.md) — 10 papers. Reasoning, tool use, planning and agentic LLM systems.
+- [Alignment & Safety](/research-forge-core-site/topics/llm.alignment/index.md) — 4 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
+- [Generative Models](/research-forge-core-site/topics/generative/index.md) — 8 papers. Diffusion, autoregressive and other generative modelling.
+- [Computer Vision](/research-forge-core-site/topics/vision/index.md) — 12 papers. Recognition, detection, segmentation, video and 3D vision.
+- [Multimodal](/research-forge-core-site/topics/multimodal/index.md) — 6 papers. Vision-language, audio-language and embodied multimodal models.
+- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md) — 13 papers. RL algorithms, bandits, control and decision making.
+- [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md) — 6 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
+- [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md) — 13 papers. Training/inference systems, hardware, kernels and scaling.
+- [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md) — 23 papers. Benchmarks, metrics, robustness and empirical analysis.
+- [Theory](/research-forge-core-site/topics/theory/index.md) — 14 papers. Optimization, generalization and statistical learning theory.
