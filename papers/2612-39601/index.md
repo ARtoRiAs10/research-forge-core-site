@@ -1,0 +1,16 @@
+# SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models
+
+- Paper: [2612.39601](https://arxiv.org/abs/2612.39601v1)
+- Authors: San Kim, Jihyun Lee, Yejin Jeon, Xiaoyuan Yi, Xing Xie
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementary moral schemas, and a learned gate allocates how much of each argument a frozen target LLM observes. The gate is warm-started on a small set of LLM-labeled scenarios and then optimized with outcome rewards from human community judgments. Across three moral reasoning benchmarks and two target LLMs, SIEVE achieves the best average performance, outperforming prompting and reinforcement learning baselines. Human evaluation shows that the gate's schema selections become increasingly aligned with human judgments of schema appropriateness over training. Ablations further show that the gains stem from the direction of allocation: which moral lens is emphasized for each scenario matters more than the amount of evidence the target sees.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

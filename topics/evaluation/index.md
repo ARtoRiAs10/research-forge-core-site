@@ -14,14 +14,17 @@ Benchmarks, metrics, robustness and empirical analysis.
 - [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-core-site/papers/2612-31135/index.md) — score 0.330
 - [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-core-site/papers/2612-31335/index.md) — score 0.341
 - [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-core-site/papers/2612-31348/index.md) — score 0.359
-- [ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry](/research-forge-core-site/papers/2612-34957/index.md) — score 0.387
-- [Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement](/research-forge-core-site/papers/2612-35101/index.md) — score 0.373
+- [ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry](/research-forge-core-site/papers/2612-34957/index.md) — score 0.382
+- [Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement](/research-forge-core-site/papers/2612-35101/index.md) — score 0.368
 - [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](/research-forge-core-site/papers/2612-35149/index.md) — score 0.356
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.396
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.391
 - [What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation](/research-forge-core-site/papers/2612-35162/index.md) — score 0.350
-- [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-core-site/papers/2612-35187/index.md) — score 0.378
+- [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-core-site/papers/2612-35187/index.md) — score 0.373
 - [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](/research-forge-core-site/papers/2612-35478/index.md) — score 0.347
 - [What Matters in Query-Agnostic Visual Token Compression](/research-forge-core-site/papers/2612-35508/index.md) — score 0.356
-- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/papers/2612-37322/index.md) — score 0.391
-- [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — score 0.392
-- [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-37570/index.md) — score 0.365
+- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/papers/2612-37322/index.md) — score 0.387
+- [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — score 0.388
+- [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-37570/index.md) — score 0.361
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-core-site/papers/2612-39153/index.md) — score 0.383
+- [SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](/research-forge-core-site/papers/2612-39464/index.md) — score 0.377
+- [RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics](/research-forge-core-site/papers/2612-39475/index.md) — score 0.378

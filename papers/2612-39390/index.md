@@ -1,0 +1,16 @@
+# SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation
+
+- Paper: [2612.39390](https://arxiv.org/abs/2612.39390v1)
+- Authors: Yi Liu, Hongda Zhang, Zhongxue Gan, Chun Ouyang
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and reuse of search experience across revisits. To address this issue, SPM-Nav presents a zero-shot object navigation framework centered on Persistent Space-Portal Memory. Each Space maintains a persistent regional search state that consolidates regional semantics, target evidence, historical observations, negative evidence, and search progress across locations and viewpoints. Portals represent traversal-validated inter-Space transitions and preserve reusable connectivity between regions. Building upon this memory, Adaptive Space Search dynamically adjusts local search effort according to accumulated Space states, reducing redundant inspection while preserving essential inter-region connectivity. SPM-Nav is evaluated on HM3D-v1, HM3D-v2, and MP3D, achieving success rates of 70.6%, 83.8%, and 55.7%, respectively. Component ablations and mechanism analyses provide complementary evidence for the roles of persistent search states, reusable inter-Space transitions, and memory-conditioned adaptive allocation.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

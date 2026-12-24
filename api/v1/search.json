@@ -2,6 +2,20 @@
   "domain": "ai-research",
   "papers": [
     {
+      "id": "2612.39410",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "url": "/research-forge-core-site/papers/2612-39410/",
+      "topics": [
+        "retrieval",
+        "llm.efficiency",
+        "efficiency",
+        "rl"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates c",
+      "score": 0.398052,
+      "citations": 0
+    },
+    {
       "id": "2612.35161",
       "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
       "url": "/research-forge-core-site/papers/2612-35161/",
@@ -12,7 +26,20 @@
         "llm.efficiency"
       ],
       "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear lay",
-      "score": 0.395645,
+      "score": 0.391283,
+      "citations": 0
+    },
+    {
+      "id": "2612.39131",
+      "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+      "url": "/research-forge-core-site/papers/2612-39131/",
+      "topics": [
+        "llm",
+        "llm.efficiency",
+        "llm.alignment"
+      ],
+      "abstract": "ufakzeka-2 is an open Turkish-first language model of 1.51 billion parameters built from Qwen3.5-2B-Base. We rebuilt its vocabulary with 20,000 Turkish merges (1.652 tokens per Turkish word against 2.315), continued pretraining on 35B tokens, about 70 percent of them Turkish, and post-trained it for Turkish chat, tool calling, answering from a given text, spoken replies and maths, keeping seven st",
+      "score": 0.389356,
       "citations": 0
     },
     {
@@ -26,7 +53,7 @@
         "llm.efficiency"
       ],
       "abstract": "Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Relying on one representation may lose structural or semantic information captured by other formats and may limit generalization across molecular encodings. To address this, we incorporate multiple textual representations, including SMILES, SELFIES, mo",
-      "score": 0.392588,
+      "score": 0.388226,
       "citations": 0
     },
     {
@@ -40,7 +67,7 @@
         "evaluation"
       ],
       "abstract": "Professional image retouching is a sequential and reasoning-driven process. Photographers first analyze scene semantics, lighting structure, and depth cues to design a retouching plan, and then progressively apply global tone grading and mask-guided local corrections based on the evolving visual outcome. Recent MLLM-empowered retouching agents either predict global parameters or respond to user-pr",
-      "score": 0.392475,
+      "score": 0.388011,
       "citations": 0
     },
     {
@@ -54,7 +81,7 @@
         "efficiency"
       ],
       "abstract": "Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents. Retrieval-augmented generation (RAG) can ground large language models (LLMs) in external evidence, but standard retrieval primarily ranks passages by semantic or lexical similarity to the original query. This can miss intermediate evidence whose relevance becomes apparent only aft",
-      "score": 0.391297,
+      "score": 0.386833,
       "citations": 0
     },
     {
@@ -68,34 +95,7 @@
         "theory"
       ],
       "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier",
-      "score": 0.388315,
-      "citations": 0
-    },
-    {
-      "id": "2612.37607",
-      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-      "url": "/research-forge-core-site/papers/2612-37607/",
-      "topics": [
-        "llm.efficiency",
-        "llm",
-        "llm.reasoning",
-        "efficiency"
-      ],
-      "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
-      "score": 0.387991,
-      "citations": 0
-    },
-    {
-      "id": "2612.34957",
-      "title": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
-      "url": "/research-forge-core-site/papers/2612-34957/",
-      "topics": [
-        "llm",
-        "evaluation",
-        "efficiency"
-      ],
-      "abstract": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the text blocks of four Qwen3.5 checkpoints from 0.8B to 9B, then fit a ridge regression in the final MLP. Inspired by arithmetic tensor geometry, we define a cost as the product of a Gram-matrix half-per",
-      "score": 0.386554,
+      "score": 0.383954,
       "citations": 0
     },
     {
@@ -113,17 +113,17 @@
       "citations": 0
     },
     {
-      "id": "2612.35187",
-      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-      "url": "/research-forge-core-site/papers/2612-35187/",
+      "id": "2612.37607",
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "url": "/research-forge-core-site/papers/2612-37607/",
       "topics": [
         "llm.efficiency",
+        "llm",
         "llm.reasoning",
-        "evaluation",
         "efficiency"
       ],
-      "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybri",
-      "score": 0.377581,
+      "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
+      "score": 0.383528,
       "citations": 0
     },
     {
@@ -140,17 +140,15 @@
       "citations": 0
     },
     {
-      "id": "2612.30879",
-      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
-      "url": "/research-forge-core-site/papers/2612-30879/",
+      "id": "2612.39153",
+      "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
+      "url": "/research-forge-core-site/papers/2612-39153/",
       "topics": [
-        "llm",
-        "llm.efficiency",
-        "llm.reasoning",
-        "efficiency"
+        "evaluation",
+        "retrieval"
       ],
-      "abstract": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has",
-      "score": 0.377519,
+      "abstract": "Data-driven methods have seen an explosion in popularity for learning the dynamics of real robots, but require an abundance of carefully balanced training data which is often unavailable in practice. Symmetries, both continuous and morphological, offer a powerful prior. We apply continuous spatial and discrete morphological symmetries together to learned quadrotor forward dynamics. Using establish",
+      "score": 0.382727,
       "citations": 0
     },
     {
@@ -167,17 +165,16 @@
       "citations": 0
     },
     {
-      "id": "2612.35101",
-      "title": "Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement",
-      "url": "/research-forge-core-site/papers/2612-35101/",
+      "id": "2612.34957",
+      "title": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
+      "url": "/research-forge-core-site/papers/2612-34957/",
       "topics": [
-        "vision",
+        "llm",
         "evaluation",
-        "efficiency",
-        "llm.alignment"
+        "efficiency"
       ],
-      "abstract": "A Live Photo captures both a high-quality cover photo and a short video clip, preserving fleeting moments and allowing users to select their preferred frame as the cover. However, real-time processing constraints and compression often degrade the spatial details and color quality of video frames. Restoring a reselected frame as a high-quality cover therefore requires both texture reconstruction an",
-      "score": 0.372787,
+      "abstract": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the text blocks of four Qwen3.5 checkpoints from 0.8B to 9B, then fit a ridge regression in the final MLP. Inspired by arithmetic tensor geometry, we define a cost as the product of a Gram-matrix half-per",
+      "score": 0.382192,
       "citations": 0
     },
     {
@@ -195,15 +192,16 @@
       "citations": 0
     },
     {
-      "id": "2612.34865",
-      "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
-      "url": "/research-forge-core-site/papers/2612-34865/",
+      "id": "2612.39475",
+      "title": "RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics",
+      "url": "/research-forge-core-site/papers/2612-39475/",
       "topics": [
-        "vision",
-        "retrieval"
+        "evaluation",
+        "llm.alignment",
+        "efficiency"
       ],
-      "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed m",
-      "score": 0.372263,
+      "abstract": "Report generation now extends beyond chest X-ray to CT, MRI, ultrasound and histopathology. However, the automatic metrics used to evaluate these reports were mostly designed, trained and validated on chest X-ray reports, and their validity for other modalities is largely untested. No public expert-annotated set rates both the overall quality and individual aspects of system outputs from several m",
+      "score": 0.377769,
       "citations": 0
     },
     {
@@ -220,17 +218,17 @@
       "citations": 0
     },
     {
-      "id": "2612.37616",
-      "title": "Evidence Grounding Without the Global Caution Shortcut",
-      "url": "/research-forge-core-site/papers/2612-37616/",
+      "id": "2612.39464",
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "/research-forge-core-site/papers/2612-39464/",
       "topics": [
+        "evaluation",
         "llm",
-        "llm.efficiency",
-        "llm.alignment",
-        "multimodal"
+        "vision",
+        "rl"
       ],
-      "abstract": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones, we trace this to a global caution shortcut in cross-entropy (CE) from shared-context gradients; within-pair ranking cancels it by scattering question baselines. We introduce WITN",
-      "score": 0.371939,
+      "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a visi",
+      "score": 0.376669,
       "citations": 0
     },
     {
@@ -248,17 +246,17 @@
       "citations": 0
     },
     {
-      "id": "2612.35264",
-      "title": "Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance",
-      "url": "/research-forge-core-site/papers/2612-35264/",
+      "id": "2612.30879",
+      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+      "url": "/research-forge-core-site/papers/2612-30879/",
       "topics": [
-        "vision",
         "llm",
-        "rl",
-        "generative"
+        "llm.efficiency",
+        "llm.reasoning",
+        "efficiency"
       ],
-      "abstract": "Exemplar-based style transfer is commonly formulated as a triplet, in which a single reference image must specify the target style while inevitably entangling it with reference content. We present PairStyle, a style-specialized quadruplet framework that instead learns the transformation from a before-after exemplar pair and applies it to a new input image. Built on a pretrained multi-image editing",
-      "score": 0.365935,
+      "abstract": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has",
+      "score": 0.373449,
       "citations": 0
     },
     {
@@ -276,17 +274,17 @@
       "citations": 0
     },
     {
-      "id": "2612.37570",
-      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
-      "url": "/research-forge-core-site/papers/2612-37570/",
+      "id": "2612.35187",
+      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+      "url": "/research-forge-core-site/papers/2612-35187/",
       "topics": [
+        "llm.efficiency",
+        "llm.reasoning",
         "evaluation",
-        "theory",
-        "rl",
-        "llm"
+        "efficiency"
       ],
-      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific cre",
-      "score": 0.365208,
+      "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybri",
+      "score": 0.37322,
       "citations": 0
     },
     {
@@ -300,6 +298,20 @@
       ],
       "abstract": "Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is not interpretable on its own. S",
       "score": 0.339419,
+      "citations": 0
+    },
+    {
+      "id": "2612.35101",
+      "title": "Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement",
+      "url": "/research-forge-core-site/papers/2612-35101/",
+      "topics": [
+        "vision",
+        "evaluation",
+        "efficiency",
+        "llm.alignment"
+      ],
+      "abstract": "A Live Photo captures both a high-quality cover photo and a short video clip, preserving fleeting moments and allowing users to select their preferred frame as the cover. However, real-time processing constraints and compression often degrade the spatial details and color quality of video frames. Restoring a reselected frame as a high-quality cover therefore requires both texture reconstruction an",
+      "score": 0.368425,
       "citations": 0
     },
     {
@@ -345,6 +357,18 @@
       "citations": 0
     },
     {
+      "id": "2612.34865",
+      "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+      "url": "/research-forge-core-site/papers/2612-34865/",
+      "topics": [
+        "vision",
+        "retrieval"
+      ],
+      "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed m",
+      "score": 0.367901,
+      "citations": 0
+    },
+    {
       "id": "2612.34917",
       "title": "Laminar Latent Diffusion",
       "url": "/research-forge-core-site/papers/2612-34917/",
@@ -383,6 +407,20 @@
       ],
       "abstract": "EEG foundation models aim to learn general-purpose latent representations from raw recordings, yet different physiological structures are not equally easy to discover in a single signal space. We study feature-space mismatch: under finite data, model capacity, optimization, and readout budgets, a task-relevant structure may be present in the EEG signal, yet pretraining struggles to learn latent fe",
       "score": 0.337847,
+      "citations": 0
+    },
+    {
+      "id": "2612.37616",
+      "title": "Evidence Grounding Without the Global Caution Shortcut",
+      "url": "/research-forge-core-site/papers/2612-37616/",
+      "topics": [
+        "llm",
+        "llm.efficiency",
+        "llm.alignment",
+        "multimodal"
+      ],
+      "abstract": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones, we trace this to a global caution shortcut in cross-entropy (CE) from shared-context gradients; within-pair ranking cancels it by scattering question baselines. We introduce WITN",
+      "score": 0.367475,
       "citations": 0
     },
     {
@@ -428,6 +466,20 @@
       "citations": 0
     },
     {
+      "id": "2612.39129",
+      "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+      "url": "/research-forge-core-site/papers/2612-39129/",
+      "topics": [
+        "rl",
+        "multimodal",
+        "vision",
+        "theory"
+      ],
+      "abstract": "Visual coding translates human intent into visual artifacts by generating, editing, and verifying executable programs, declarative specifications, and native object models. Spanning web interfaces, scientific visualizations, structured graphics, CAD and procedural 3D scenes, animations and games, and documents and design, it recasts visual creation from opaque pixel synthesis into an inspectable, ",
+      "score": 0.363509,
+      "citations": 0
+    },
+    {
       "id": "2612.31348",
       "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
       "url": "/research-forge-core-site/papers/2612-31348/",
@@ -465,6 +517,20 @@
       ],
       "abstract": "We introduce CLASP, a novel unified framework for cluster analysis of closed curves, functional data that trace a loop and return to their starting point, arising in applications such as vectorcardiography, cardiac imaging, and spirometry. Our framework features an ambient Gauss-Newton retraction onto the closure manifold, whose Gram matrix we show to be uniformly well conditioned; an FFT-based se",
       "score": 0.329792,
+      "citations": 0
+    },
+    {
+      "id": "2612.35264",
+      "title": "Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance",
+      "url": "/research-forge-core-site/papers/2612-35264/",
+      "topics": [
+        "vision",
+        "llm",
+        "rl",
+        "generative"
+      ],
+      "abstract": "Exemplar-based style transfer is commonly formulated as a triplet, in which a single reference image must specify the target style while inevitably entangling it with reference content. We present PairStyle, a style-specialized quadruplet framework that instead learns the transformation from a before-after exemplar pair and applies it to a new input image. Built on a pretrained multi-image editing",
+      "score": 0.361574,
       "citations": 0
     },
     {
@@ -507,6 +573,20 @@
       ],
       "abstract": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed training resources, leaving its dependencies on training strategy and student architecture largely unexamined. We conduct an empirical",
       "score": 0.329718,
+      "citations": 0
+    },
+    {
+      "id": "2612.37570",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "/research-forge-core-site/papers/2612-37570/",
+      "topics": [
+        "evaluation",
+        "theory",
+        "rl",
+        "llm"
+      ],
+      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific cre",
+      "score": 0.360745,
       "citations": 0
     },
     {
@@ -5589,6 +5669,1752 @@
       "abstract": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows w",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "2612.38955",
+      "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+      "url": "/research-forge-core-site/papers/2612-38955/",
+      "topics": [],
+      "abstract": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances. Six layout systems are evaluated against a huma",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38959",
+      "title": "When Independent Noise Outranks Correlated Signal: Max-Selection Bias in Random Forests",
+      "url": "/research-forge-core-site/papers/2612-38959/",
+      "topics": [],
+      "abstract": "Random forests (RF) grow trees greedily, choosing at every node the candidate split with the largest impurity decrease. We show that this max-selection step is a source of bias when features are correlated, and that the bias carries over to feature-importance (FI) scores. Correlated features induce similar candidate impurity decreases and therefore compete for splits as though they were fewer, whe",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38964",
+      "title": "The Impact of Performance Variability on Neural Network Evaluation and its Implications for Model Design",
+      "url": "/research-forge-core-site/papers/2612-38964/",
+      "topics": [],
+      "abstract": "Randomness in neural network training, arising from initialization, data shuffling and stochastic optimization, leads to considerable variability in performance across runs. This study quantifies what that variability costs when design decisions rest on single runs. Drawing on measurement theory, it treats model evaluation as a process subject to uncertainty, where characterizing the distribution ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38970",
+      "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+      "url": "/research-forge-core-site/papers/2612-38970/",
+      "topics": [],
+      "abstract": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmenta",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38976",
+      "title": "Training Variability as a Threat to Conclusion Validity: A Variance-Aware Evaluation Methodology Illustrated on the CPC18 Choice Prediction Benchmark",
+      "url": "/research-forge-core-site/papers/2612-38976/",
+      "topics": [],
+      "abstract": "Training variability threatens the validity of single-run evaluation, model comparison and ablation conclusions. This study applies a variance-aware evaluation protocol, validated in previous work on computer-vision benchmarks, to the Choice Prediction Competition 2018. Six model families, including four neural networks, are evaluated with N = 800 shared-seed trials each, and a factorial design se",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38977",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "url": "/research-forge-core-site/papers/2612-38977/",
+      "topics": [],
+      "abstract": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy wi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38979",
+      "title": "From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "url": "/research-forge-core-site/papers/2612-38979/",
+      "topics": [],
+      "abstract": "Large reasoning models (LRMs) emit long chain-of-thought (CoT) traces, yet it is unclear which structural properties separate valid derivations from meandering failures. We introduce Reasoning Flow Networks (RFN), which split a mathematical reasoning trace into steps, label each step with one of 12 functional roles, and summarize the trace through three views: (1) Sequence view of role proportions",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38982",
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "url": "/research-forge-core-site/papers/2612-38982/",
+      "topics": [],
+      "abstract": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe $R^2$ can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom n",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38990",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "url": "/research-forge-core-site/papers/2612-38990/",
+      "topics": [],
+      "abstract": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38997",
+      "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+      "url": "/research-forge-core-site/papers/2612-38997/",
+      "topics": [],
+      "abstract": "Recent advances in multimodal agents have demonstrated strong performance on complex visual reasoning tasks through external tools. However, these tools continuously evolve after deployment, while how agents cope with changes in tool behavior remains underexplored. We study silent tool drift, where interface-preserving behavior changes produce misleading observations without explicit tool warning.",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39003",
+      "title": "Nonlinear Label Budgets: How Geometry Determines Prediction Risk",
+      "url": "/research-forge-core-site/papers/2612-39003/",
+      "topics": [],
+      "abstract": "Low-dimensional structure can improve prediction from noisy observations, but exploiting it requires adapting to the data. How much of this benefit remains when adaptation is confined to an initial sample? We study a nonlinear label budget: $k$ of $n$ labels may be processed arbitrarily, after which the remaining labels enter through a fixed affine readout. For Gaussian observations of a known com",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39004",
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "url": "/research-forge-core-site/papers/2612-39004/",
+      "topics": [],
+      "abstract": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 objec",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39006",
+      "title": "AttEv-DE: A dataset on the attention to climate-related events abroad in German news from 2000 to 2024",
+      "url": "/research-forge-core-site/papers/2612-39006/",
+      "topics": [],
+      "abstract": "This paper releases AttEv-DE, a novel dataset of attention to worldwide climate-related events in German news. It comprises time series of daily observations from 250+ news outlets for (wild)fires, floods and landslides in 209 countries from 2000 to 2024, grouped into more than 23k news events and various attention measures. With this contribution, we offer the community a ready-to-use resource th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39009",
+      "title": "Answer Graders in LLM Math Reasoning Repositories",
+      "url": "/research-forge-core-site/papers/2612-39009/",
+      "topics": [],
+      "abstract": "Research on mathematical reasoning with large language models (LLMs) depends on answer graders: small programs that decide whether a model answer matches the reference answer. These programs are often copied from one repository to another. This paper studies 57 popular repositories; grader files are found in 25 of them. Copies are rarely edited after they are added, and 12 of the 25 repositories c",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39014",
+      "title": "Tapering Neural Networks with Temporally Aggregated First-Order Importance",
+      "url": "/research-forge-core-site/papers/2612-39014/",
+      "topics": [],
+      "abstract": "In gradual pruning, the network architecture is compressed simultaneously while learning the network parameters. Importance scoring of the parameters to prune allows them to be compared, e.g., for ranking to cull a desired parameter set at a given pruning instance. In this paper, we propose Temporal Aggregation of Parameter Effects for Reduction (TAPER), which uses an effective first-order estimat",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39015",
+      "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+      "url": "/research-forge-core-site/papers/2612-39015/",
+      "topics": [],
+      "abstract": "Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties. In our Fusion of Molecular Experts (FoME) framework, one LLM per property generates azobenzene-based",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39023",
+      "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+      "url": "/research-forge-core-site/papers/2612-39023/",
+      "topics": [],
+      "abstract": "Magnetic resonance imaging (MRI) and histopathology capture different features of gliomas. We investigated whether combining them improves prediction of molecular status and survival. We developed RPG to predict isocitrate dehydrogenase (IDH) mutation status, 1p/19q codeletion in patients with an IDH mutation, and overall survival (OS). A cross-scale adapter combines patch morphology with surround",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39024",
+      "title": "Continuous Authentication via Keystroke Biometrics with TempCharBERT",
+      "url": "/research-forge-core-site/papers/2612-39024/",
+      "topics": [],
+      "abstract": "TempCharBERT combines a pre-trained language model with keystroke timing to verify users from natural free text, making it a strong candidate for continuous authentication. Deploying it requires both an evaluation protocol representative of a user population and a path from model scores to access decisions. We evaluate TempCharBERT across a 30-user cohort under a training regime with no duplicated",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "url": "/research-forge-core-site/papers/2612-39025/",
+      "topics": [],
+      "abstract": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39026",
+      "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+      "url": "/research-forge-core-site/papers/2612-39026/",
+      "topics": [],
+      "abstract": "Diffusion transformers enable detailed 3D and video generation, but long token sequences make dense attention a major inference bottleneck. Training-free sparse attention reduces computation by retaining selected interactions, yet existing methods face a tradeoff between selection cost and granularity, while coarse approximations of discarded tokens lose query-dependent value responses. We introdu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39027",
+      "title": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+      "url": "/research-forge-core-site/papers/2612-39027/",
+      "topics": [],
+      "abstract": "Given millions of invoices flagged daily by enterprise anomaly detectors, how can we reliably separate genuine errors from benign anomalies without drowning human investigators, when a single missed error can cost millions and vendor-specific retraining is infeasible? We present SimGuard, a context-aware error-detection framework built on two ideas: asymmetric temperature decoupling in the InfoNCE",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39032",
+      "title": "InkFlow: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation",
+      "url": "/research-forge-core-site/papers/2612-39032/",
+      "topics": [],
+      "abstract": "Stylized handwriting generation aims to synthesize new content with specific writer characteristics from reference handwriting samples. Existing methods typically follow the style transfer paradigm, extracting content-independent style features from reference handwriting and fusing them with target text features to generate stylized handwriting. In contrast, we view handwriting style as being refl",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39034",
+      "title": "Universal Approximation by Neural Flows with Separation Structure",
+      "url": "/research-forge-core-site/papers/2612-39034/",
+      "topics": [],
+      "abstract": "The choice of a fixed activation affects which maps a neural network can approximate. To study this dependence, we consider neural flows with a fixed locally Lipschitz nonlinear field and full affine control. We show that in dimension at least two the flow maps can approximate every orientation-preserving diffeomorphism uniformly on compact sets if and only if the field has nonconstant weak diverg",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39043",
+      "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
+      "url": "/research-forge-core-site/papers/2612-39043/",
+      "topics": [],
+      "abstract": "Mamba-2's State Space Duality (SSD) enables hardware-efficient chunk-wise recurrence, yet its computational efficiency does not translate proportionally into prefill latency. Despite accounting for less than 5% of FLOPs, SSD consumes nearly 20% of prefill latency, motivating us to examine temporal dependencies across SSD heads. While SSD applies full recurrence uniformly, recurrent contributions t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39045",
+      "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+      "url": "/research-forge-core-site/papers/2612-39045/",
+      "topics": [],
+      "abstract": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39051",
+      "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design",
+      "url": "/research-forge-core-site/papers/2612-39051/",
+      "topics": [],
+      "abstract": "Existing EEG-to-image methods commonly use specialized encoders, cross-modal alignment, and generative decoders, but it remains unclear what each stage actually requires or whether added model complexity helps. In this work, we systematically revisit each stage of this common pipeline and introduce TRACE (Temporal Resolution-Aware Complementary EEG Decoding) based on our analysis. At the encoder l",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39052",
+      "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
+      "url": "/research-forge-core-site/papers/2612-39052/",
+      "topics": [],
+      "abstract": "Doubling a melody in unison doubles the number of note-wise decoding steps without adding an onset. We introduce ShiKuang, which plans each onset autoregressively and generates simultaneous notes in parallel by masked diffusion. A supplied melody or bass guides the first pass, and later passes let sampled notes guide one another. Across four corpora, one pass yields 89.5 notes per second, 4.9x the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39054",
+      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
+      "url": "/research-forge-core-site/papers/2612-39054/",
+      "topics": [],
+      "abstract": "Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39056",
+      "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+      "url": "/research-forge-core-site/papers/2612-39056/",
+      "topics": [],
+      "abstract": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39059",
+      "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+      "url": "/research-forge-core-site/papers/2612-39059/",
+      "topics": [],
+      "abstract": "Aligning compact Mixture-of-Experts models for multilingual neutrality requires suppressing biased assertions and evasive refusals without eroding safety or degrading tool calling, translation, and knowledge. We present LarsAI (Qwen4-35B-A3B-LarsAI, Apache 2.0), an open en/ko/zh adaptation of Qwen4-35B-A3B (3B active) trained on one 128 GB workstation. Rather than distilling from frontier APIs, we",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39062",
+      "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+      "url": "/research-forge-core-site/papers/2612-39062/",
+      "topics": [],
+      "abstract": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a r",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39067",
+      "title": "Distance to Drift for Financial Boundary Monitoring",
+      "url": "/research-forge-core-site/papers/2612-39067/",
+      "topics": [],
+      "abstract": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The ap",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39070",
+      "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+      "url": "/research-forge-core-site/papers/2612-39070/",
+      "topics": [],
+      "abstract": "Distillation from model-generated data is an increasingly common way to improve a student language model. Subliminal learning and phantom transfer show, however, that distillation can also transfer traits of the teacher that are unrelated to the training data, or at least not overtly expressed in it. Meanwhile, uncensored copies of open-weight models, produced by a weight edit known as abliteratio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39071",
+      "title": "When Combining Sources Improves Estimation but Hurts Retrieval",
+      "url": "/research-forge-core-site/papers/2612-39071/",
+      "topics": [],
+      "abstract": "Combining a few relevant examples with an independent source can improve our estimate of what to look for yet leave us with fewer relevant results. We study few-shot retrieval in a high-dimensional Gaussian model. In the large-pool limit, we show when competition from irrelevant records creates two thresholds in the fraction returned. Below the first, the examples alone maximize precision, while t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39079",
+      "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+      "url": "/research-forge-core-site/papers/2612-39079/",
+      "topics": [],
+      "abstract": "Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a cau",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39080",
+      "title": "Binary Imbalanced Classification under Random Classification Noise",
+      "url": "/research-forge-core-site/papers/2612-39080/",
+      "topics": [],
+      "abstract": "We study binary classification in Leslie Valiant's Probably Approximately Correct (PAC) model of learning with the additional requirements of establishing high recall and high precision. We do so when the training examples have been corrupted by random classification noise, as in the model of Angluin and Laird, and neither the noise rate $η<1/2$ nor the minority-class prevalence $p$ is known ahead",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39083",
+      "title": "Explainable AI for Scientific Discovery",
+      "url": "/research-forge-core-site/papers/2612-39083/",
+      "topics": [],
+      "abstract": "Artificial intelligence is used across the natural sciences, yet discovery demands more than accurate prediction: it calls for explanations that expose mechanisms and guide what to test next. This survey reviews 110 studies (2021-2025) and introduces a two-dimensional taxonomy linking four discovery goals (hypothesis generation, validation, candidate prioritization, and experimental design) with t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39085",
+      "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+      "url": "/research-forge-core-site/papers/2612-39085/",
+      "topics": [],
+      "abstract": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forge",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39087",
+      "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
+      "url": "/research-forge-core-site/papers/2612-39087/",
+      "topics": [],
+      "abstract": "Parallel drafters such as DFlash achieve state-of-the-art speedups in speculative decoding. However, they are target-specific because they condition on the hidden states of the target LLM. Training a new drafter from scratch for every target is costly, while new LLMs are released frequently. We therefore propose DraftPort, a simple method that reuses trained DFlash drafters for new targets. With a",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39090",
+      "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+      "url": "/research-forge-core-site/papers/2612-39090/",
+      "topics": [],
+      "abstract": "Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consistency over long play sessions. Conventional game engines enforce executable rules and reliable state, though visual fidel",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39101",
+      "title": "Learning at the Frontier: Targeted Reinforcement Learning for Deep Research Agents",
+      "url": "/research-forge-core-site/papers/2612-39101/",
+      "topics": [],
+      "abstract": "A deep research agent receives an open-ended task, that is, the pairing of a query and a rubric, retrieves multi-source evidence, and writes a long answer that can be checked. Training commonly uses the rubric-item pass rate as the trajectory reward. After the dataset is fixed, once a task is mastered, the scores of trajectories on that task pack together, and the relative update in the group beco",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39108",
+      "title": "Balanced Supervoxel Clustering for Large-Scale Urban Meshes",
+      "url": "/research-forge-core-site/papers/2612-39108/",
+      "topics": [],
+      "abstract": "We present a balanced supervoxel clustering framework for large-scale urban meshes. Our method operates directly on mesh faces and combines mesh-aware feature learning with differentiable region partitioning. Under a target region budget, the partitioning loop alternates geometry-aware soft face assignments with updates of feature, spatial, and normal region representatives, while face adjacency s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39109",
+      "title": "Learning-Guided ALNS for Guillotine Container Loading with Practical Constraints",
+      "url": "/research-forge-core-site/papers/2612-39109/",
+      "topics": [],
+      "abstract": "The aim of the Single Container Loading Problem is to select and orthogonally arrange a subset of three-dimensional boxes within a container while maximizing volume utilization. We consider a guillotine-constrained variant and incorporate support, orientation, priority, positioning, stacking, weight, and load-balancing constraints. To address this problem, we propose a block-based Adaptive Large N",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39117",
+      "title": "CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking",
+      "url": "/research-forge-core-site/papers/2612-39117/",
+      "topics": [],
+      "abstract": "Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, C",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39119",
+      "title": "MUDA-PAAL: Multi-Source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning",
+      "url": "/research-forge-core-site/papers/2612-39119/",
+      "topics": [],
+      "abstract": "Visual recognition systems often encounter an unlabeled target domain that differs from multiple labeled source domains. Multi-source unsupervised domain adaptation (MUDA) transfers knowledge from these sources, but many methods treat class correspondence and source relevance separately, which can align target features with wrong classes or unreliable sources. This paper proposes Multi-source Unsu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39124",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "/research-forge-core-site/papers/2612-39124/",
+      "topics": [],
+      "abstract": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For te",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39126",
+      "title": "Multilingual LLM Judges Reward Agreement with the Prompt's Language",
+      "url": "/research-forge-core-site/papers/2612-39126/",
+      "topics": [],
+      "abstract": "LLM judges label preference data and rank models across languages, and may favor English. Earlier comparisons often let language vary with correctness or content, so they cannot tell English preference from prompt agreement. We separate the two with content-matched responses and a prompt-only intervention in 22 judge configurations and 23 language subsets. Translating only the prompt into English,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39133",
+      "title": "Probabilistic Robust Multi-Objective Bayesian Optimization via Path-wise Risk Measures of the Realized Front",
+      "url": "/research-forge-core-site/papers/2612-39133/",
+      "topics": [],
+      "abstract": "Real-world optimization often involves multiple conflicting objectives that are highly sensitive to input perturbations and requires risk-averse guarantees. For expensive black-box objectives, Bayesian optimization is widely used, and its probabilistic robust multi-objective form commonly scores a set of designs by the hypervolume of the union of their multivariate value-at-risk (MVaR) sets. This ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39141",
+      "title": "TECU-Net: Target-Time Event Conditioning and Color Unmixing for Intra-Exposure Image Reconstruction",
+      "url": "/research-forge-core-site/papers/2612-39141/",
+      "topics": [],
+      "abstract": "Event-based intra-exposure image reconstruction aims to recover sharp RGB images at arbitrary times within the exposure interval from a single motion-blurred RGB image and its corresponding event stream. Existing methods use temporal information from events to model motion during exposure, but aggregating event features across time can obscure the spatial displacements between each temporal bin an",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39150",
+      "title": "Expertise-Aware Curriculum Planning over Skill Hierarchies under Uncertainty about the Learner",
+      "url": "/research-forge-core-site/papers/2612-39150/",
+      "topics": [],
+      "abstract": "It is essential for a teacher to know what a learner can already do in order to teach them efficiently. However, the problem of planning what to teach next under uncertainty about the learner's existing skills is relatively understudied. This paper presents a new approach, Expertise-aware Curriculum Planning (ECP), for computing personalized curricula over hierarchies of skills, where a teacher ca",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39160",
+      "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+      "url": "/research-forge-core-site/papers/2612-39160/",
+      "topics": [],
+      "abstract": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39165",
+      "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+      "url": "/research-forge-core-site/papers/2612-39165/",
+      "topics": [],
+      "abstract": "N-of-1 trials compare an intervention with a control in the same person, and wearable devices can support them by recording digital biomarkers, such as pulse rate variability, over long periods and outside the clinic. The wearable can easily be treated as a fixed ruler, whose measurement error is the same in every period and cancels out when the periods are compared. We argue that, in an N-of-1 tr",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39166",
+      "title": "Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos",
+      "url": "/research-forge-core-site/papers/2612-39166/",
+      "topics": [],
+      "abstract": "Spatial reasoning is an important problem for world modeling and embodied AI. Despite recent progress, most existing approaches operate on a fixed set of sampled frames, lacking in-depth exploration of the relevant 3D space in videos for reliable reasoning. To alleviate this problem, we introduce Re3D, a training-free agent system for spatial reasoning via Recursive 3D-guided evolution, which alte",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39169",
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "url": "/research-forge-core-site/papers/2612-39169/",
+      "topics": [],
+      "abstract": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense trajectories, and the computational cost of autoregressive action generation. We introduce MARPLE, a unifie",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "url": "/research-forge-core-site/papers/2612-39173/",
+      "topics": [],
+      "abstract": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39179",
+      "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+      "url": "/research-forge-core-site/papers/2612-39179/",
+      "topics": [],
+      "abstract": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We p",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39186",
+      "title": "Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs",
+      "url": "/research-forge-core-site/papers/2612-39186/",
+      "topics": [],
+      "abstract": "Multi-modal temporal knowledge graphs (MTKGs) store multi-modal knowledge that evolves over time. MTKGs from different sources are often incomplete, making entity alignment essential for integrating distributed knowledge. However, existing alignment methods assume that the attributes of an entity are static or observed at the same time, whereas in MTKGs the multi-modal information of an entity (e.",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39187",
+      "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
+      "url": "/research-forge-core-site/papers/2612-39187/",
+      "topics": [],
+      "abstract": "Cross-lingual consistency is widely treated as a desirable property in large language models (LLMs), yet many answers objectively differ across languages (e.g., proverbially, a cat has nine lives in English but seven in German). Evaluating models solely for language-invariant answers therefore risks penalizing or overwriting local knowledge with dominant defaults. Unlike benchmarks expecting trans",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39189",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "/research-forge-core-site/papers/2612-39189/",
+      "topics": [],
+      "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabil",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39190",
+      "title": "CineRef: Cinematic Reference-Guided Video Generation",
+      "url": "/research-forge-core-site/papers/2612-39190/",
+      "topics": [],
+      "abstract": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39192",
+      "title": "Clarus: Semantically Grounded Targets for Masked Image Modeling",
+      "url": "/research-forge-core-site/papers/2612-39192/",
+      "topics": [],
+      "abstract": "We show that DINOv2's masked image modeling (MIM) objective exhibits progressive loss of semantic structure in its learned prototype space. To address this, we introduce Clarus, which grounds prototype learning in directly observed visual content through visible-token alignment while stopping its gradients at the encoder to discourage local shortcuts that exploit low-level visual cues, such as col",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39196",
+      "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+      "url": "/research-forge-core-site/papers/2612-39196/",
+      "topics": [],
+      "abstract": "Recent methods for few-shot adaptation of biomedical vision-language models (VLMs) add prompts, prototype learners or adapters to the model. These additions complicate training and, in some methods, inference as well, often unnecessarily. We propose ConWise-FT, a new few-shot adaptation method that fine-tunes only the image projection layer of BiomedCLIP and adds no new parameters. It keeps the im",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39200",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "/research-forge-core-site/papers/2612-39200/",
+      "topics": [],
+      "abstract": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visua",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39205",
+      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "url": "/research-forge-core-site/papers/2612-39205/",
+      "topics": [],
+      "abstract": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other. We show that this criterion can certify a worse decision rule while rejecting a perfectly accurate",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39207",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "url": "/research-forge-core-site/papers/2612-39207/",
+      "topics": [],
+      "abstract": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a b",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39217",
+      "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+      "url": "/research-forge-core-site/papers/2612-39217/",
+      "topics": [],
+      "abstract": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be difficult and time-consuming. This highlights the need for tools that support efficient engagement with biomedical knowledge. This study presents BioBot, an AI-driven interactive companion for self-directed, evidence-based biomedical learning. BioBot combi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39218",
+      "title": "Does Reasoning Really Make LLMs Safer? A Capability-Dependent Study under Adversarial Inference",
+      "url": "/research-forge-core-site/papers/2612-39218/",
+      "topics": [],
+      "abstract": "Explicit reasoning is increasingly promoted as a test-time safety mechanism, on the intuition that a model that \"thinks before answering\" will catch and refuse harmful requests. We show this intuition is wrong as often as it is right: whether structured reasoning helps or hurts depends on model scale within a family and differs across families, and end-to-end metrics hide why. Freezing one structu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39236",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+      "url": "/research-forge-core-site/papers/2612-39236/",
+      "topics": [],
+      "abstract": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scienti",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "/research-forge-core-site/papers/2612-39241/",
+      "topics": [],
+      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39244",
+      "title": "Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis",
+      "url": "/research-forge-core-site/papers/2612-39244/",
+      "topics": [],
+      "abstract": "Post-buckling drives slender solids from smooth global waves near onset to localized curvature, wrinkling patterns, snap-back, or kink bands. Capturing this progression along a chosen equilibrium branch requires a displacement field whose spatial scales adapt with load. We present Buckling-PIKAN, an energy-based Kolmogorov-Arnold network built on trainable sinusoidal edge functions whose frequenci",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39248",
+      "title": "Bounded-Memory Dirichlet Process Posterior Sampling: Logarithmic Regret Where Parametric Approximations Stall",
+      "url": "/research-forge-core-site/papers/2612-39248/",
+      "topics": [],
+      "abstract": "Thompson Sampling achieves logarithmic frequentist regret in conjugate exponential families, yet real-world bandit rewards are often multimodal, heavy-tailed, or lack known support bounds. In these settings, parametric Laplace approximations frequently freeze on suboptimal arms, whereas Non-Parametric Thompson Sampling (NPTS) and full-history Dirichlet Process Posterior Sampling (DPPS) require lin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39249",
+      "title": "DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning",
+      "url": "/research-forge-core-site/papers/2612-39249/",
+      "topics": [],
+      "abstract": "Zeroth-order reinforcement learning (ZORL) algorithms such as Proximal Policy Optimization (PPO) treat simulators as black boxes. First-order reinforcement learning (FORL) methods instead backpropagate through differentiable simulators to obtain low-variance analytic policy gradients. However, FORL has historically struggled with stability, scalability, and training speed, especially on contact-ri",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39254",
+      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "url": "/research-forge-core-site/papers/2612-39254/",
+      "topics": [],
+      "abstract": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchron",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39255",
+      "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
+      "url": "/research-forge-core-site/papers/2612-39255/",
+      "topics": [],
+      "abstract": "Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence through fine-grained late interaction, but storing and matching hundreds of vectors per page incurs substantial memory and computation costs. Existing compression methods reduce this overhead throu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39258",
+      "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+      "url": "/research-forge-core-site/papers/2612-39258/",
+      "topics": [],
+      "abstract": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39262",
+      "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
+      "url": "/research-forge-core-site/papers/2612-39262/",
+      "topics": [],
+      "abstract": "Neural encoding models aim to synthesize brain responses from visual stimuli, providing a computational perspective on human visual understanding. Functional magnetic resonance imaging (fMRI) offers high spatial resolution, but predicting fMRI responses from images is challenging because of the semantic gap between pixels and neural activations and the scarcity of costly fMRI data. Conventional ap",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39266",
+      "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+      "url": "/research-forge-core-site/papers/2612-39266/",
+      "topics": [],
+      "abstract": "Editing a photo from a written instruction with Qwen-Image-Edit-2511 takes about 80s on one A800 GPU. Four families of training-free methods reduce this computation: fewer steps, caching, fewer guidance branches and fewer tokens. A speedup over the full sampler alone, however, does not show whether a method improves on simply taking fewer steps at the same latency. We compare these methods with th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39268",
+      "title": "Evolvable Out-Of-Distribution Detection",
+      "url": "/research-forge-core-site/papers/2612-39268/",
+      "topics": [],
+      "abstract": "Out-of-distribution (OOD) detection is crucial for the reliable deployment of machine learning models. Traditional methods typically rely on fixed knowledge acquired during training, which limits their ability to generalize across diverse and unpredictable OOD scenarios encountered in real-world deployment. To address this limitation, we propose a novel framework that enables OOD detectors to cont",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39271",
+      "title": "A New Definition of True Negatives in Multiclass Classification",
+      "url": "/research-forge-core-site/papers/2612-39271/",
+      "topics": [],
+      "abstract": "In classification tasks, a true negative (TN) is defined as an instance correctly identified as not pertaining to the target class. This conventional definition is sufficient for binary cases, though when extending to multiclass problems is unreliable and inflates TN-based performance scores. We demonstrate with a range of classification models and datasets that non-TN based metrics decrease with ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39278",
+      "title": "Spatial Supervision from Reference Masks for 3D Hippocampal Segmentation under Limited Training Budgets",
+      "url": "/research-forge-core-site/papers/2612-39278/",
+      "topics": [],
+      "abstract": "Hippocampal segmentation supports measurements of structure size and shape, but expert annotations are costly and three-dimensional training can be computationally demanding. We study whether geometry already present in a small set of reference masks can make supervision more effective under limited training budgets. Four auxiliary objectives emphasize boundary membership, signed changes between n",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39286",
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "url": "/research-forge-core-site/papers/2612-39286/",
+      "topics": [],
+      "abstract": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augment",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39292",
+      "title": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
+      "url": "/research-forge-core-site/papers/2612-39292/",
+      "topics": [],
+      "abstract": "Clearing a billiard table requires both accurate shot execution and careful planning of ball order and cue-ball positioning. In Chinese Eight-Ball (Heyball), players can pocket the balls in their assigned group in any order, and the easiest shot is not necessarily the best choice for completing a clearance. Moreover, even when the intended ball is successfully pocketed, small execution errors may ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39322",
+      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+      "url": "/research-forge-core-site/papers/2612-39322/",
+      "topics": [],
+      "abstract": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39325",
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+      "url": "/research-forge-core-site/papers/2612-39325/",
+      "topics": [],
+      "abstract": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constra",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39328",
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "url": "/research-forge-core-site/papers/2612-39328/",
+      "topics": [],
+      "abstract": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for manipulation remains unclear. We study a compact LeWM variant pretrained on robot demonstrations. Across four adaptation s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39329",
+      "title": "Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages",
+      "url": "/research-forge-core-site/papers/2612-39329/",
+      "topics": [],
+      "abstract": "Randomly splitting bacterial isolates into training and test sets does not account for genetic relationships between isolates. Closely related bacteria often have many genes in common. This can cause us to overestimate how well patterns we discover apply to unseen bacterial types or lineages. In this study, we investigated the effect of this problem using association rule mining and antibiotic res",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39334",
+      "title": "Contrastive Learning via Geometric Variational Analysis of Score Landscapes",
+      "url": "/research-forge-core-site/papers/2612-39334/",
+      "topics": [],
+      "abstract": "We study contrastive learning in tasks where predictions are selected from a learned score landscape and correctness is defined by task-specific tolerances. We develop a geometric bridge from these tolerances to parameter-space learning directions, providing a task-derived reference for evaluating comparison-based updates. Specifically, we quantify the extent of acceptable hypotheses that outrank ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39343",
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "url": "/research-forge-core-site/papers/2612-39343/",
+      "topics": [],
+      "abstract": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) lookahead window and an 18 B/tok/layer single shared key h",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39351",
+      "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "/research-forge-core-site/papers/2612-39351/",
+      "topics": [],
+      "abstract": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. The corpus contains 4,918 sentences, label",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39352",
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "url": "/research-forge-core-site/papers/2612-39352/",
+      "topics": [],
+      "abstract": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "/research-forge-core-site/papers/2612-39353/",
+      "topics": [],
+      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar rec",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39355",
+      "title": "Towards Minimax Optimal Regret Bounds for Stochastic Contextual MDPs",
+      "url": "/research-forge-core-site/papers/2612-39355/",
+      "topics": [],
+      "abstract": "We study regret minimization in stochastic Contextual Markov Decision Processes (CMDPs), where the learner accesses finite realizable function classes $\\mathcal{F}$ and $\\mathcal{P}$ through offline regression oracles for the squared loss and the log loss. In this setting, the best known regret bound that is tight in the numbers of states $|S|$ and actions $|A|$ scales as $H^4$ in the horizon $H$,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39360",
+      "title": "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model",
+      "url": "/research-forge-core-site/papers/2612-39360/",
+      "topics": [],
+      "abstract": "We describe Inthanon OCR, a vision-language model with 853M parameters that reads Thai documents, Thai handwriting and marked regions of a page. It is the open parser OvisOCR3, fine-tuned on public, synthetic and private school data and then trained with three small rounds of reinforcement learning. On ThaiOCRBench, with small images enlarged for all systems, it scores 69.02, against 49.85 for Ovi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39364",
+      "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "url": "/research-forge-core-site/papers/2612-39364/",
+      "topics": [],
+      "abstract": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-ra",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39366",
+      "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "url": "/research-forge-core-site/papers/2612-39366/",
+      "topics": [],
+      "abstract": "Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded intent classification. Real tool lists make it h",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39367",
+      "title": "Cluster Structure Predicts and Improves Transfer Across Graphs",
+      "url": "/research-forge-core-site/papers/2612-39367/",
+      "topics": [],
+      "abstract": "Graph foundation models (GFMs) must classify the nodes of graphs they were not trained on, from a few labels per class. We show that cluster structure helps them in two places, at test time and in pretraining, and that in both what counts is whether the clusters follow the new graph's classes. At test time, we treat the clusters of the target graph, found without labels, as domains under label shi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39371",
+      "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+      "url": "/research-forge-core-site/papers/2612-39371/",
+      "topics": [],
+      "abstract": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER f",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39376",
+      "title": "Least Squares for Robust Value Function Learning",
+      "url": "/research-forge-core-site/papers/2612-39376/",
+      "topics": [],
+      "abstract": "In this work, we study robust optimal action-value function estimation from offline observations on continuous state and action spaces. The unknown transition kernel prevents direct evaluation of the robust Bellman operator. We propose a framework that separates conditional transition modeling from robust value learning. A conditional diffusion model learns the nominal transition distribution, and",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39379",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "url": "/research-forge-core-site/papers/2612-39379/",
+      "topics": [],
+      "abstract": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39384",
+      "title": "SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch",
+      "url": "/research-forge-core-site/papers/2612-39384/",
+      "topics": [],
+      "abstract": "When can a learned forecast change a sailing decision, and does that change improve navigation? SAIL-JEPA uses a joint-embedding predictive architecture to forecast vessel motion over 20\\,s for candidate rudder and wingsail flap commands. A physical model screens the commands. A convex quadratic fitted to their forecast scores augments the nonlinear predictive control objective. Bounding its coeff",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39386",
+      "title": "PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver",
+      "url": "/research-forge-core-site/papers/2612-39386/",
+      "topics": [],
+      "abstract": "We present PARA, a simple and yet effective unified framework for advancing multi-resolution states of hyperbolic PDEs. By representing the spatial solution as a tree of independent local patches at varying resolutions (TreeGrid), PARA shifts structural complexity out of the neural network. The future state of each patch is predicted concurrently using a lightweight network from its localized neig",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39387",
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "url": "/research-forge-core-site/papers/2612-39387/",
+      "topics": [],
+      "abstract": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that langua",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39390",
+      "title": "SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation",
+      "url": "/research-forge-core-site/papers/2612-39390/",
+      "topics": [],
+      "abstract": "Zero-shot object navigation requires long-horizon search in unseen environments, where effective decisions depend on both target likelihood and accumulated search history. However, existing spatial representations often leave search evidence and progress fragmented, limiting the persistence and reuse of search experience across revisits. To address this issue, SPM-Nav presents a zero-shot object n",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39396",
+      "title": "Marginal Optimization Value of Evidence for Constrained Allocation",
+      "url": "/research-forge-core-site/papers/2612-39396/",
+      "topics": [],
+      "abstract": "Allocating limited resources under incomplete information requires choosing which evidence to acquire before choosing an allocation. Yet reducing uncertainty need not resolve which feasible allocation is preferable. We introduce Marginal Optimization Value of Evidence (MOVE), an acquisition rule that targets uncertainty in utility differences between feasible allocations. MOVE pairs predicted cova",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39400",
+      "title": "Temporal Prediction and Perception-Guided Compression of Roadside LiDAR Features for Cooperative 3D Detection and Tracking",
+      "url": "/research-forge-core-site/papers/2612-39400/",
+      "topics": [],
+      "abstract": "Roadside LiDAR provides geometric information on vehicles that are occluded or outside the field of view of an onboard camera. During transmission, a moving vehicle may travel several meters from its observed position. In this article, we propose a temporal prediction and perception-guided compression method for cooperative 3D detection and tracking under a limited message budget. Given a schedule",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39401",
+      "title": "Learning of neural network field theory",
+      "url": "/research-forge-core-site/papers/2612-39401/",
+      "topics": [],
+      "abstract": "Neural Network Field Theory (NNFT) is a framework in which configurations of a Euclidean quantum field are identified with outputs of a random neural network. To numerically implement NNFT on a computer, it is essential to find proper weight distributions to reproduce a given field theory and to study finite width scaling of the neural network. In this paper, taking the most popular example of the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39403",
+      "title": "IFICON: Spike-driven in-context operator learning with graded spike-count neurons",
+      "url": "/research-forge-core-site/papers/2612-39403/",
+      "topics": [],
+      "abstract": "In-context operator networks (ICON) learn a family of differential-equation solution operators with one transformer that infers each operator from a few input-output examples, without weight updates. This suits spiking hardware, where on-chip training is hard, but existing spiking operator learners learn one operator at a time. We present IFICON, a spike-driven in-context operator network: every b",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39413",
+      "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "url": "/research-forge-core-site/papers/2612-39413/",
+      "topics": [],
+      "abstract": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Topological methods have demonstrated utility for these tasks. However, many existing approaches rely on single-parameter filtrations, which impose a single ordering on the data and can limit th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39416",
+      "title": "Active Estimation and Inference for Logistic Regression with Imbalanced Data",
+      "url": "/research-forge-core-site/papers/2612-39416/",
+      "topics": [],
+      "abstract": "We study logistic regression with a vanishing minority class proportion $δ$ when covariates are available for a pool of $N$ observations but only $n$ labels can be acquired in expectation. We propose a two-stage active sampling algorithm that first obtains a pilot estimator from a random sample and then samples observations from an active set near the estimated Bayes decision boundary. Our results",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39417",
+      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+      "url": "/research-forge-core-site/papers/2612-39417/",
+      "topics": [],
+      "abstract": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants.",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39426",
+      "title": "AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection",
+      "url": "/research-forge-core-site/papers/2612-39426/",
+      "topics": [],
+      "abstract": "High-precision object localization remains challenging for two-stage detectors: on MS COCO, a 12-epoch Cascade R-CNN baseline reaches 57.0% AP50 but only 41.4% AP75, reflecting a persistent gap under strict localization criteria. We attribute this bottleneck to two structural limitations: (i) cross-scale feature misalignment in the detection neck, where element-wise fusion cannot reconcile mismatc",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39430",
+      "title": "Plug-in Posteriors: From Point Estimates to Structured and Interpretable Uncertainty",
+      "url": "/research-forge-core-site/papers/2612-39430/",
+      "topics": [],
+      "abstract": "Reconstructions from imaging inverse-problem solvers typically come with little or no usable notion of uncertainty. In this work we propose plug-in posteriors, a lightweight postprocessing method that can be added to any baseline reconstruction method to provide accurately structured and interpretable uncertainty quantification. Our method defines a local prior distribution, that is specified arou",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39432",
+      "title": "Finite Difference Based Numerics-Informed Neural Networks for the Heat Equation",
+      "url": "/research-forge-core-site/papers/2612-39432/",
+      "topics": [],
+      "abstract": "A neural network method is analyzed for solving the time-dependent elliptic equations on Cartesian grids. The proposed method utilizes a pocket U-Net architecture and an objective function that minimizes the residual of the backward Euler finite difference method. Error bounds are derived that are optimal in the time step and mesh size if the optimizer error is controlled. Numerical results confir",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39443",
+      "title": "Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks",
+      "url": "/research-forge-core-site/papers/2612-39443/",
+      "topics": [],
+      "abstract": "In this paper, we develop a unified learning theory for mini-batch stochastic gradient descent with two-layer Kolmogorov-Arnold Networks, covering the entire range of batch sizes, including standard stochastic gradient descent and full-batch gradient descent as special cases. We establish general reference-point bounds for both optimization and population risk. The analysis combines refined contro",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39444",
+      "title": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
+      "url": "/research-forge-core-site/papers/2612-39444/",
+      "topics": [],
+      "abstract": "Where should a trainable update act in a frozen language model that runs the same block twice? We fit separate rank-one maps between the two loops of Ouro-1.4B and just before readout. Each map has 4,096 trainable parameters, and the two runs for each seed share initial values, training batches and a schedule of 1,250 steps. On 1,000 sealed addition problems, teacher-forced exact match averages 90",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39449",
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+      "url": "/research-forge-core-site/papers/2612-39449/",
+      "topics": [],
+      "abstract": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on selected KV groups and four uniform spatial anchors on remaining groups, keeping all text KV intact with ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39450",
+      "title": "FPDou: Mastering DouDizhu with Fictitious Play",
+      "url": "/research-forge-core-site/papers/2612-39450/",
+      "topics": [],
+      "abstract": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typically rely on heuristic designs that overlook the non-stationary nature of three-player simultaneous learning, which fundamentally hinders best-response convergence. To address this, we introduce FPDou",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39455",
+      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
+      "url": "/research-forge-core-site/papers/2612-39455/",
+      "topics": [],
+      "abstract": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of only 0.34. Post-processing is calibrated on pooled out-of-fold maps, apart from one cut set by lead",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39461",
+      "title": "S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes",
+      "url": "/research-forge-core-site/papers/2612-39461/",
+      "topics": [],
+      "abstract": "Drones routinely survey the same area at different times of day. We aim to reconstruct such a scene once and re-render it at any time within the captured span, with cast shadows that follow the sun. This requires an albedo with minimal cast-shadow contamination and a sun direction determined by time rather than fitted to the pixels: methods that absorb changing light into a flexible sky or a per-i",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39462",
+      "title": "BevGAN: Generative Fisheye Cross-View Transformers",
+      "url": "/research-forge-core-site/papers/2612-39462/",
+      "topics": [],
+      "abstract": "Current parking assistance and monitoring systems synthesize Bird Eye View (BEV) images to improve drivers visibility. These BEV images are created using a popular perspective transform called Inverse Perspective Mapping (IPM), which projects pixels of surround-view images captured by onboard fisheye cameras onto a flat plane. However, IPM faces challenges in accurately representing objects with v",
+      "score": 0.0,
+      "citations": 2
+    },
+    {
+      "id": "2612.39466",
+      "title": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding",
+      "url": "/research-forge-core-site/papers/2612-39466/",
+      "topics": [],
+      "abstract": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-token compression or key-value (KV) cache management, but they often fix what to retain at frame arriva",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39476",
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
+      "url": "/research-forge-core-site/papers/2612-39476/",
+      "topics": [],
+      "abstract": "Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces are difficult to infer from appearance alone, and refracted rays are highly sensitive to small changes",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39477",
+      "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+      "url": "/research-forge-core-site/papers/2612-39477/",
+      "topics": [],
+      "abstract": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39485",
+      "title": "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models",
+      "url": "/research-forge-core-site/papers/2612-39485/",
+      "topics": [],
+      "abstract": "A crater lit from one side looks like a dome lit from the other. Humans resolve this ambiguity by assuming that light comes from above. We show that many monocular depth foundation models behave as if they made the same assumption, and that this has a practical cost. Maps and orthophotos are shown north up, so at northern latitudes the Sun is near the bottom of the image, and some of these models ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39494",
+      "title": "Learning Dynamics Reveal Adversarial Distance and Membership Risk",
+      "url": "/research-forge-core-site/papers/2612-39494/",
+      "topics": [],
+      "abstract": "Deep neural networks memorize individual training samples to different degrees, with consequences for both adversarial robustness and privacy. Yet sample-level adversarial distance and membership vulnerability are expensive to measure at scale because they typically require iterative attacks, auxiliary models, or repeated retraining. We show that both quantities are encoded in the learning traject",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39497",
+      "title": "Renewable sparse tensor-on-tensor regression with modewise subspace correction",
+      "url": "/research-forge-core-site/papers/2612-39497/",
+      "topics": [],
+      "abstract": "Low-rank tensor regression reduces coefficient complexity but leaves the quadratic storage cost of historical Gram matrices unresolved. We propose modewise renewable tensor regression with subspace correction (MRT-SC) for sparse tensor-on-tensor regression with streaming data. Combining additive modewise second moments with empirical Gram actions on a fixed multilinear subspace yields a positive s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39507",
+      "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+      "url": "/research-forge-core-site/papers/2612-39507/",
+      "topics": [],
+      "abstract": "Frontier agent leaderboards and optimization pipelines assume that official benchmark verifiers accurately measure task success. We test this assumption across 20 frontier agent benchmarks and 17 frontier models over ~50,000 rollouts, introducing a reference Oracle (agentic verification with human-in-the-loop expert review, ~94% accuracy) to audit official grades. Official grading rejects 31% of v",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39510",
+      "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+      "url": "/research-forge-core-site/papers/2612-39510/",
+      "topics": [],
+      "abstract": "Verifiers are essential for scaling autonomous agents through reinforcement learning, test-time scaling, data synthesis, and evaluation, yet manually authoring them across open-ended environments does not scale. Generating verifiers without ground truth poses two coupled challenges: grounding proposed verifiers for soundness and expanding coverage to catch hidden failure modes. We formulate verifi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39511",
+      "title": "Distributed Natural Policy Gradients with Poissonized Determinantal Averaging",
+      "url": "/research-forge-core-site/papers/2612-39511/",
+      "topics": [],
+      "abstract": "Natural Policy Gradients (NPG) can exploit the low-rank structure of the empirical Fisher via the Woodbury identity, replacing a parameter-space solve with a sample-space system. While computationally attractive, this formulation incurs $O(Bd)$ memory for $B$ samples and $d$ parameters. Data parallelism can reduce this cost, but naively averaging local empirical NPG directions does not recover the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39523",
+      "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+      "url": "/research-forge-core-site/papers/2612-39523/",
+      "topics": [],
+      "abstract": "Advances in multilingual language models have considerably expanded the range of languages and tasks addressed by natural language processing (NLP) technologies. However, the unequal representation of languages in NLP research and AI development continues to limit the extent to which these advances benefit low-resource languages. This paper presents a comprehensive empirical assessment of contempo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39524",
+      "title": "Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems",
+      "url": "/research-forge-core-site/papers/2612-39524/",
+      "topics": [],
+      "abstract": "Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39526",
+      "title": "Machine learning holomorphic modular forms via eta products",
+      "url": "/research-forge-core-site/papers/2612-39526/",
+      "topics": [],
+      "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39527",
+      "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+      "url": "/research-forge-core-site/papers/2612-39527/",
+      "topics": [],
+      "abstract": "Trust in multi-agent systems is often represented as a single reputation score, obscuring its task-dependent, relational, and belief-based nature. This paper introduces a formal framework for modelling trust through repeated interactions under partial observability. The framework distinguishes trust, understood as a trustor's evolving belief, from trustworthiness, represented through three latent ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39528",
+      "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+      "url": "/research-forge-core-site/papers/2612-39528/",
+      "topics": [],
+      "abstract": "In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acquired skills, commonly known as catastrophic forgetting. Most existing methods attempt to solve this problem with heuristics based on regularisation, replay or policy architecture. Instead, we propose a method which provides formal guarantees for catastrophic forgetting mitigatio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39531",
+      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+      "url": "/research-forge-core-site/papers/2612-39531/",
+      "topics": [],
+      "abstract": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and bidirectional verification. We introduce ChromaMirror-Hub + CycleARC",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39538",
+      "title": "Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data",
+      "url": "/research-forge-core-site/papers/2612-39538/",
+      "topics": [],
+      "abstract": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms. Machine translation resources for Esperanto, however, pair it with European languages, and no public benchmark pairs it with Classical Chinese, a language that leaves implicit much of what Esperanto grammar must mark. We introduce Majstroj, a benchm",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39539",
+      "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
+      "url": "/research-forge-core-site/papers/2612-39539/",
+      "topics": [],
+      "abstract": "Autonomous vehicles (AVs) in mixed traffic face a fundamental tension: risk, flow, and smoothness compete at every timestep, and the right balance depends on context. Most control approaches collapse this tension into a single scalar objective shaped by engineering judgment. This paper takes a different path. We extract behavioral trade-offs from naturalistic AV trajectory data, formalize them as ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39541",
+      "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "url": "/research-forge-core-site/papers/2612-39541/",
+      "topics": [],
+      "abstract": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39544",
+      "title": "When Where Obscures What: Positional Shortcuts in Masked Image Modeling",
+      "url": "/research-forge-core-site/papers/2612-39544/",
+      "topics": [],
+      "abstract": "Masked image modeling trains visual representations by predicting teacher features at hidden patch locations, but absolute position offers a shortcut that does not require visual content. We show that this shortcut shapes prototype assignments in state-of-the-art self-supervised learning paradigms and influences how the prototype vocabulary is learned. To address this, we introduce a training-time",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39547",
+      "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+      "url": "/research-forge-core-site/papers/2612-39547/",
+      "topics": [],
+      "abstract": "Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored. We introduce Ocean Masked Autoencoders (OcMAE), a self-supervised framework that learns representations from large-scale satellite ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39558",
+      "title": "Trajectory-Adaptive Stopping Rules for Muon and its Variants",
+      "url": "/research-forge-core-site/papers/2612-39558/",
+      "topics": [],
+      "abstract": "We study how Muon can use the information revealed along its trajectory to monitor its progress and decide when to stop. For smooth nonconvex objectives, we measure progress by the average gradient norm, which Muon cannot observe directly. Viewing each run as a sequential experiment, we construct trajectory-adaptive confidence sequences for this average that allow Muon to stop as soon as a prescri",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39566",
+      "title": "EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS",
+      "url": "/research-forge-core-site/papers/2612-39566/",
+      "topics": [],
+      "abstract": "Densification decides where the primitives of a radiance field are spent, yet 3D Gaussian Splatting (3DGS) still places them by heuristics on existing primitives. Error maps show where a reconstruction is wrong, but not at what depth along the pixel rays. Computed tomography (CT) resolves the same ambiguity for X-ray projections by reconstructing a volume from many views. We introduce EViL, a dens",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39575",
+      "title": "Integrating Heterogeneous Wearable Datasets for Fall Detection: An Empirical Evaluation with Federated Mobile Crowd Learning",
+      "url": "/research-forge-core-site/papers/2612-39575/",
+      "topics": [],
+      "abstract": "Adults over 60 have the highest death rates from falls, and prompt caregiver alerts can shorten the time a person remains unattended. Training detectors on pooled acceleration recordings raises privacy concerns, because the recordings reveal how people move through the day. This study examines fall detection as a case of Federated Mobile Crowd Learning (FMCL), in which phones and wearables keep th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "/research-forge-core-site/papers/2612-39578/",
+      "topics": [],
+      "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldV",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39582",
+      "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+      "url": "/research-forge-core-site/papers/2612-39582/",
+      "topics": [],
+      "abstract": "A world action model (WAM) predicts how a scene will evolve together with the actions of the robot, and this prediction makes every decision expensive. The cost is uniform, whereas the need for prediction is not: a WAM computes as much for a situation that it has handled many times as for a situation that is new. Existing accelerations shorten the computation inside the WAM or learn a switch that ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39584",
+      "title": "When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification",
+      "url": "/research-forge-core-site/papers/2612-39584/",
+      "topics": [],
+      "abstract": "Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baselin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39586",
+      "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+      "url": "/research-forge-core-site/papers/2612-39586/",
+      "topics": [],
+      "abstract": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level acoustic features are, on average, harder to predict from the last encoder block than from the f",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39591",
+      "title": "Positional Inference for Stronger Attacks on Language Models",
+      "url": "/research-forge-core-site/papers/2612-39591/",
+      "topics": [],
+      "abstract": "Optimization-based adversarial attacks on large language models (LLMs) perform coordinate descent over a fixed set of token positions. While seminal works focus exclusively on suffix-based attacks, recent studies suggest that inserting tokens into alternate positions (prefix and infix) can achieve higher attack success rates (ASR). Although methods that move beyond suffixes often improve ASR, thei",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39594",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "url": "/research-forge-core-site/papers/2612-39594/",
+      "topics": [],
+      "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39595",
+      "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+      "url": "/research-forge-core-site/papers/2612-39595/",
+      "topics": [],
+      "abstract": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized. In this manuscript, we present a view for understanding regularized autoencoders, including sparse autoencoders, through PCA. This begins with understanding when linear PCA fails to be identifiable. Linear PCA recovers orthonormal principal eig",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39597",
+      "title": "On the Transmission of Image Quality Cues in Vision Encoders",
+      "url": "/research-forge-core-site/papers/2612-39597/",
+      "topics": [],
+      "abstract": "No-reference image quality assessment relies on localized perceptual cues that recognition encoders discard. We study how intermediate quality representations reach a pretrained encoder's output and how quality supervision alters that transmission. Through counterfactual weight transplants between CLIP and its quality-adapted counterpart under a fixed output pipeline, we uncover a transfer reversa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39601",
+      "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+      "url": "/research-forge-core-site/papers/2612-39601/",
+      "topics": [],
+      "abstract": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39602",
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "url": "/research-forge-core-site/papers/2612-39602/",
+      "topics": [],
+      "abstract": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Moreover, prior studies report substantially different b",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39604",
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "url": "/research-forge-core-site/papers/2612-39604/",
+      "topics": [],
+      "abstract": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave erro",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "url": "/research-forge-core-site/papers/2612-39608/",
+      "topics": [],
+      "abstract": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "/research-forge-core-site/papers/2612-39625/",
+      "topics": [],
+      "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39629",
+      "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+      "url": "/research-forge-core-site/papers/2612-39629/",
+      "topics": [],
+      "abstract": "Deep learning has substantially advanced automated electrocardiogram (ECG) analysis, with recent approaches increasingly leveraging large-scale pretraining. However, large-scale pretraining often requires substantial training data and computational resources. In this work, we propose ELA-ECG, a two-stage framework that combines expert learning and aggregation for ECG classification without relying",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39630",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "url": "/research-forge-core-site/papers/2612-39630/",
+      "topics": [],
+      "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39633",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "/research-forge-core-site/papers/2612-39633/",
+      "topics": [],
+      "abstract": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39637",
+      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+      "url": "/research-forge-core-site/papers/2612-39637/",
+      "topics": [],
+      "abstract": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same me",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39655",
+      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+      "url": "/research-forge-core-site/papers/2612-39655/",
+      "topics": [],
+      "abstract": "Contemporary artificial intelligence systems compress the surface regularities of human-generated data and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretical work has hardened this into formal bounds: calibrated language models must hallucinate at rates bounded below by training-data singleton statistics; generative error is at least ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39656",
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "url": "/research-forge-core-site/papers/2612-39656/",
+      "topics": [],
+      "abstract": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39658",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "url": "/research-forge-core-site/papers/2612-39658/",
+      "topics": [],
+      "abstract": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using only",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39660",
+      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "url": "/research-forge-core-site/papers/2612-39660/",
+      "topics": [],
+      "abstract": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39664",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "url": "/research-forge-core-site/papers/2612-39664/",
+      "topics": [],
+      "abstract": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$ values. Our analysis reveals a sharp disconnect between",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39668",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "url": "/research-forge-core-site/papers/2612-39668/",
+      "topics": [],
+      "abstract": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentenc",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39669",
+      "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+      "url": "/research-forge-core-site/papers/2612-39669/",
+      "topics": [],
+      "abstract": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, and joint-level corrections incorporate selected codes. Two training-only cycles across motion, pose-i",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39676",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "/research-forge-core-site/papers/2612-39676/",
+      "topics": [],
+      "abstract": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimens",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39682",
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+      "url": "/research-forge-core-site/papers/2612-39682/",
+      "topics": [],
+      "abstract": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluatio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39689",
+      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+      "url": "/research-forge-core-site/papers/2612-39689/",
+      "topics": [],
+      "abstract": "We study the first-order query complexity of finding an $\\varepsilon$-stationary point of an unconstrained nonconvex function with a $β$-Hölder continuous gradient. For $β=1$ and $d=7$, we prove that any randomized algorithm requires $Ω(\\varepsilon^{-2})$ queries in the worst case to succeed with probability at least $1/2$ on every instance. This shows that gradient descent is minimax optimal in e",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39690",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "/research-forge-core-site/papers/2612-39690/",
+      "topics": [],
+      "abstract": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39698",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "url": "/research-forge-core-site/papers/2612-39698/",
+      "topics": [],
+      "abstract": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the l",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39699",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "/research-forge-core-site/papers/2612-39699/",
+      "topics": [],
+      "abstract": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39702",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "url": "/research-forge-core-site/papers/2612-39702/",
+      "topics": [],
+      "abstract": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39703",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "/research-forge-core-site/papers/2612-39703/",
+      "topics": [],
+      "abstract": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarit",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39707",
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "url": "/research-forge-core-site/papers/2612-39707/",
+      "topics": [],
+      "abstract": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement a",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39708",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "url": "/research-forge-core-site/papers/2612-39708/",
+      "topics": [],
+      "abstract": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sente",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39723",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "url": "/research-forge-core-site/papers/2612-39723/",
+      "topics": [],
+      "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marl",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39725",
+      "title": "Axisymmetry-informed Neural Operators",
+      "url": "/research-forge-core-site/papers/2612-39725/",
+      "topics": [],
+      "abstract": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structure",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39727",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "url": "/research-forge-core-site/papers/2612-39727/",
+      "topics": [],
+      "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with c",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39729",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "url": "/research-forge-core-site/papers/2612-39729/",
+      "topics": [],
+      "abstract": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, con",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39734",
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "url": "/research-forge-core-site/papers/2612-39734/",
+      "topics": [],
+      "abstract": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and d",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39739",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "/research-forge-core-site/papers/2612-39739/",
+      "topics": [],
+      "abstract": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Har",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39740",
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "url": "/research-forge-core-site/papers/2612-39740/",
+      "topics": [],
+      "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-l",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "/research-forge-core-site/papers/2612-39741/",
+      "topics": [],
+      "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are esp",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39744",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "url": "/research-forge-core-site/papers/2612-39744/",
+      "topics": [],
+      "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39747",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "url": "/research-forge-core-site/papers/2612-39747/",
+      "topics": [],
+      "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39749",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "/research-forge-core-site/papers/2612-39749/",
+      "topics": [],
+      "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selec",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39754",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "/research-forge-core-site/papers/2612-39754/",
+      "topics": [],
+      "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and exi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39758",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "url": "/research-forge-core-site/papers/2612-39758/",
+      "topics": [],
+      "abstract": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39765",
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "url": "/research-forge-core-site/papers/2612-39765/",
+      "topics": [],
+      "abstract": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "/research-forge-core-site/papers/2612-39766/",
+      "topics": [],
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39768",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "/research-forge-core-site/papers/2612-39768/",
+      "topics": [],
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39769",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "/research-forge-core-site/papers/2612-39769/",
+      "topics": [],
+      "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedi",
+      "score": 0.0,
+      "citations": 0
     }
   ],
   "topics": [
@@ -5655,9 +7481,21 @@
   ],
   "prototypes": [
     {
+      "slug": "2612-39410",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "url": "/research-forge-core-site/prototypes/2612-39410/",
+      "status": "not_attempted"
+    },
+    {
       "slug": "2612-35161",
       "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
       "url": "/research-forge-core-site/prototypes/2612-35161/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2612-39131",
+      "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
+      "url": "/research-forge-core-site/prototypes/2612-39131/",
       "status": "not_attempted"
     },
     {

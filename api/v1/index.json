@@ -2,14 +2,14 @@
   "name": "Research Forge — AI",
   "domain": "ai-research",
   "description": "Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.",
-  "updated": "2026-12-23",
-  "build": "2026-12-23T13:02:42.076467+00:00",
+  "updated": "2026-12-24",
+  "build": "2026-12-24T13:07:36.836488+00:00",
   "counts": {
-    "papers": 600,
+    "papers": 800,
     "topics": 12,
-    "prototypes": 6,
+    "prototypes": 8,
     "issues": 1,
-    "repos": 94
+    "repos": 134
   },
   "endpoints": {
     "papers": "/research-forge-core-site/api/v1/papers.json",

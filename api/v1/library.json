@@ -4,38 +4,42 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 37
+        "count": 52
       },
       {
         "name": "CIFAR-10",
-        "count": 9
-      },
-      {
-        "name": "ImageNet",
-        "count": 7
-      },
-      {
-        "name": "CIFAR-100",
-        "count": 5
+        "count": 10
       },
       {
         "name": "GSM8K",
-        "count": 5
+        "count": 8
+      },
+      {
+        "name": "ImageNet",
+        "count": 8
+      },
+      {
+        "name": "CIFAR-100",
+        "count": 6
       },
       {
         "name": "HumanEval",
-        "count": 5
+        "count": 6
       },
       {
         "name": "MNIST",
-        "count": 4
+        "count": 6
+      },
+      {
+        "name": "HotpotQA",
+        "count": 3
       },
       {
         "name": "The",
         "count": 3
       },
       {
-        "name": "HotpotQA",
+        "name": "COCO",
         "count": 2
       },
       {
@@ -43,11 +47,11 @@
         "count": 2
       },
       {
-        "name": "AG News",
-        "count": 1
+        "name": "MMLU",
+        "count": 2
       },
       {
-        "name": "COCO",
+        "name": "AG News",
         "count": 1
       },
       {
@@ -79,7 +83,7 @@
         "count": 1
       },
       {
-        "name": "MMLU",
+        "name": "LibriSpeech",
         "count": 1
       },
       {

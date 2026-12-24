@@ -4,7 +4,7 @@
 - Authors: Wenrui Li, Zitong Hu, Boyun Li, Yeyu Chai, Jiantao Zhou, Xiaopeng Fan
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3728
+- Rank: #15 · Score: 0.3684
 - Topics: Computer Vision, Evaluation & Benchmarks, Systems & Efficiency, Alignment & Safety
 
 ## Abstract
