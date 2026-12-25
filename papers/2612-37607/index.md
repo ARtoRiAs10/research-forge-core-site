@@ -4,7 +4,7 @@
 - Authors: Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3835
+- Rank: #12 · Score: 0.3792
 - Topics: Efficient LLMs, Language Models, Reasoning & Agents, Systems & Efficiency
 
 ## Abstract

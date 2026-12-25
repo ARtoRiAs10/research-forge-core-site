@@ -2,6 +2,278 @@
   "domain": "ai-research",
   "prototypes": [
     {
+      "slug": "2612-41437",
+      "paper_id": "2612.41437",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "template": "generic_scaffold",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 5,
+      "readme": "# RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents\n\n- Paper: [2612.41437](https://arxiv.org/abs/2612.41437v1)\n- Prototype status: **scaffold only — no reproduction attempted**\n\n## What\n\nThis folder is a generic scaffold for a paper that did not match a domain\nprototype template. It contains no implementation of the paper's method.\n\n## Why\n\nThe pipeline only generates runnable implementations for configured prototype\ntemplates. Rather than fabricate a reproduction, it records that none was built.\n\n## Assumptions\n\n- No domain prototype template matched this paper.\n- No implementation or reproduction was attempted.\n\n\n## Notices\n\n\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\npython benchmark.py --out results/measurements.json\n```\n\nSee `REPRODUCTION_REPORT.md` for the honest verdict (expected: NOT ATTEMPTED).\n",
+      "report_md": "# Reproduction Report: RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.41437\n- URL: https://arxiv.org/abs/2612.41437v1\n- Version/date: 2026-12-24\n- Report date: 2026-12-25T12:59:19.899027+00:00\n- Prototype commit: 6aafc9a\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (B): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value (x): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C5 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C6 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (B) | [PAPER] 27 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 13 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 890 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value (x) | [PAPER] 20 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C5 | reported value | [PAPER] 120 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C6 | reported value | [PAPER] 2.0 (https://arxiv.org/abs/2612.41437v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| pytest_suite | Generated unit/property tests | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1021-aws\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0]\n- Total runtime: 0.841 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd prototypes/2612-41437\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=prototypes/2612-41437\n- code_commit=6aafc9a\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n",
+      "report_json": {
+        "paper_id": "2612.41437",
+        "report_version": "1.0",
+        "paper_title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "paper_url": "https://arxiv.org/abs/2612.41437v1",
+        "paper_version": "2026-12-24",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.",
+            "metric": "reported value (B)",
+            "paper_value": "27",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.",
+            "metric": "reported value",
+            "paper_value": "13",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.",
+            "metric": "reported value",
+            "paper_value": "890",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rol",
+            "metric": "reported value (x)",
+            "paper_value": "20",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C5",
+            "text": "Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO w",
+            "metric": "reported value",
+            "paper_value": "120",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C6",
+            "text": "Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO w",
+            "metric": "reported value",
+            "paper_value": "2.0",
+            "paper_source": "https://arxiv.org/abs/2612.41437v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1021-aws",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.841,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "pytest_suite",
+            "what_it_checks": "Generated unit/property tests",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed."
+        ],
+        "how_to_reproduce": [
+          "cd prototypes/2612-41437",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=prototypes/2612-41437",
+          "code_commit=6aafc9a",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-25T12:59:19.899027Z",
+        "code_commit": "6aafc9a",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.41437",
+        "prototype_path": "prototypes/2612-41437",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "pytest_suite",
+            "passed": true,
+            "detail": "Generated unit/property tests"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED",
+          "C5: NOT ATTEMPTED",
+          "C6: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.841,
+        "log_path": "prototypes/2612-41437/logs/validation.log",
+        "ran_at": "2026-12-25T12:59:19.901427Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Generic scaffold for RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents.\n\nNo domain prototype template matched this paper, so this file intentionally does\nNOT implement or claim to reproduce the paper's method. It is a starting point\nfor a human engineer.\n\"\"\"\n\nfrom __future__ import annotations\n\nPAPER_ID = \"2612.41437\"\nPAPER_URL = \"https://arxiv.org/abs/2612.41437v1\"\n\n\ndef status() -> dict[str, str]:\n    return {\n        \"paper_id\": PAPER_ID,\n        \"paper_url\": PAPER_URL,\n        \"state\": \"not_reproduced\",\n        \"note\": \"No matching domain prototype template; scaffold only.\",\n    }\n",
+      "tests_code": "\"\"\"Scaffold tests: only verify that the placeholder is honest about not reproducing.\"\"\"\n\nfrom __future__ import annotations\n\nimport sys\nfrom pathlib import Path\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\n\nimport method  # noqa: E402\n\n\ndef test_scaffold_reports_not_reproduced():\n    \"\"\"Scaffold must not claim reproduction.\"\"\"\n    st = method.status()\n    assert st[\"state\"] == \"not_reproduced\"\n    assert st[\"paper_id\"] == \"2612.41437\"\n",
+      "benchmark_code": "\"\"\"Scaffold benchmark: emits no measurements (nothing was reproduced).\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport json\nfrom pathlib import Path\n\n\ndef main() -> None:\n    ap = argparse.ArgumentParser()\n    ap.add_argument(\"--seeds\", type=int, default=1)\n    ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    args = ap.parse_args()\n    out = Path(args.out)\n    out.parent.mkdir(parents=True, exist_ok=True)\n    out.write_text(\n        json.dumps(\n            {\n                \"deterministic\": True,\n                \"seeds\": list(range(args.seeds)),\n                \"measurements\": {},\n                \"properties\": [],\n                \"note\": \"No template matched; no measurements were produced.\",\n            },\n            indent=2,\n        ),\n        encoding=\"utf-8\",\n    )\n\n\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "# Scaffold only; Python standard library is sufficient.\n",
+      "run_commands": [
+        "cd prototypes/2612-41437",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-39410",
       "paper_id": "2612.39410",
       "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
@@ -522,6 +794,278 @@
       "requirements": "# Scaffold only; Python standard library is sufficient.\n",
       "run_commands": [
         "cd prototypes/2612-35161",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-41268",
+      "paper_id": "2612.41268",
+      "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+      "template": "generic_scaffold",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 4,
+      "readme": "# Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs\n\n- Paper: [2612.41268](https://arxiv.org/abs/2612.41268v1)\n- Prototype status: **scaffold only — no reproduction attempted**\n\n## What\n\nThis folder is a generic scaffold for a paper that did not match a domain\nprototype template. It contains no implementation of the paper's method.\n\n## Why\n\nThe pipeline only generates runnable implementations for configured prototype\ntemplates. Rather than fabricate a reproduction, it records that none was built.\n\n## Assumptions\n\n- No domain prototype template matched this paper.\n- No implementation or reproduction was attempted.\n\n\n## Notices\n\n\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\npython benchmark.py --out results/measurements.json\n```\n\nSee `REPRODUCTION_REPORT.md` for the honest verdict (expected: NOT ATTEMPTED).\n",
+      "report_md": "# Reproduction Report: Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.41268\n- URL: https://arxiv.org/abs/2612.41268v1\n- Version/date: 2026-12-24\n- Report date: 2026-12-25T12:59:20.321411+00:00\n- Prototype commit: 6aafc9a\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C5 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C6 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 10 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 32 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value (%) | [PAPER] 98 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value | [PAPER] 0.31 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C5 | reported value | [PAPER] 74.5 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C6 | reported value (%) | [PAPER] 86.1 (https://arxiv.org/abs/2612.41268v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| pytest_suite | Generated unit/property tests | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1021-aws\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0]\n- Total runtime: 0.409 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd prototypes/2612-41268\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=prototypes/2612-41268\n- code_commit=6aafc9a\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n",
+      "report_json": {
+        "paper_id": "2612.41268",
+        "report_version": "1.0",
+        "paper_title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+        "paper_url": "https://arxiv.org/abs/2612.41268v1",
+        "paper_version": "2026-12-24",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value",
+            "paper_value": "10",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value",
+            "paper_value": "32",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value (%)",
+            "paper_value": "98",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value",
+            "paper_value": "0.31",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C5",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value",
+            "paper_value": "74.5",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C6",
+            "text": "On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-8",
+            "metric": "reported value (%)",
+            "paper_value": "86.1",
+            "paper_source": "https://arxiv.org/abs/2612.41268v1",
+            "conditions": "dataset=CIFAR-10, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1021-aws",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.409,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "pytest_suite",
+            "what_it_checks": "Generated unit/property tests",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed."
+        ],
+        "how_to_reproduce": [
+          "cd prototypes/2612-41268",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=prototypes/2612-41268",
+          "code_commit=6aafc9a",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-25T12:59:20.321411Z",
+        "code_commit": "6aafc9a",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.41268",
+        "prototype_path": "prototypes/2612-41268",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "pytest_suite",
+            "passed": true,
+            "detail": "Generated unit/property tests"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED",
+          "C5: NOT ATTEMPTED",
+          "C6: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.409,
+        "log_path": "prototypes/2612-41268/logs/validation.log",
+        "ran_at": "2026-12-25T12:59:20.323671Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Generic scaffold for Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs.\n\nNo domain prototype template matched this paper, so this file intentionally does\nNOT implement or claim to reproduce the paper's method. It is a starting point\nfor a human engineer.\n\"\"\"\n\nfrom __future__ import annotations\n\nPAPER_ID = \"2612.41268\"\nPAPER_URL = \"https://arxiv.org/abs/2612.41268v1\"\n\n\ndef status() -> dict[str, str]:\n    return {\n        \"paper_id\": PAPER_ID,\n        \"paper_url\": PAPER_URL,\n        \"state\": \"not_reproduced\",\n        \"note\": \"No matching domain prototype template; scaffold only.\",\n    }\n",
+      "tests_code": "\"\"\"Scaffold tests: only verify that the placeholder is honest about not reproducing.\"\"\"\n\nfrom __future__ import annotations\n\nimport sys\nfrom pathlib import Path\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\n\nimport method  # noqa: E402\n\n\ndef test_scaffold_reports_not_reproduced():\n    \"\"\"Scaffold must not claim reproduction.\"\"\"\n    st = method.status()\n    assert st[\"state\"] == \"not_reproduced\"\n    assert st[\"paper_id\"] == \"2612.41268\"\n",
+      "benchmark_code": "\"\"\"Scaffold benchmark: emits no measurements (nothing was reproduced).\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport json\nfrom pathlib import Path\n\n\ndef main() -> None:\n    ap = argparse.ArgumentParser()\n    ap.add_argument(\"--seeds\", type=int, default=1)\n    ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    args = ap.parse_args()\n    out = Path(args.out)\n    out.parent.mkdir(parents=True, exist_ok=True)\n    out.write_text(\n        json.dumps(\n            {\n                \"deterministic\": True,\n                \"seeds\": list(range(args.seeds)),\n                \"measurements\": {},\n                \"properties\": [],\n                \"note\": \"No template matched; no measurements were produced.\",\n            },\n            indent=2,\n        ),\n        encoding=\"utf-8\",\n    )\n\n\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "# Scaffold only; Python standard library is sufficient.\n",
+      "run_commands": [
+        "cd prototypes/2612-41268",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
@@ -1406,92 +1950,6 @@
       ]
     },
     {
-      "slug": "2612-30879",
-      "paper_id": "2612.30879",
-      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
-      "template": "generic_scaffold",
-      "status": "not_attempted",
-      "difficulty": 2,
-      "potential": 5,
-      "readme": "",
-      "report_md": "",
-      "report_json": null,
-      "validation": {
-        "paper_id": "2612.30879",
-        "prototype_path": "prototypes/2612-30879",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "pytest_suite",
-            "passed": true,
-            "detail": "Generated unit/property tests"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED",
-          "C2: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.931,
-        "log_path": "prototypes/2612-30879/logs/validation.log",
-        "ran_at": "2026-12-21T14:02:17.797376Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "",
-      "tests_code": "",
-      "benchmark_code": "",
-      "requirements": "",
-      "run_commands": [
-        "cd prototypes/2612-30879",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
       "slug": "2612-30823",
       "paper_id": "2612.30823",
       "title": "Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference",
@@ -1577,6 +2035,92 @@
       "requirements": "",
       "run_commands": [
         "cd prototypes/2612-30823",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-30879",
+      "paper_id": "2612.30879",
+      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+      "template": "generic_scaffold",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 5,
+      "readme": "",
+      "report_md": "",
+      "report_json": null,
+      "validation": {
+        "paper_id": "2612.30879",
+        "prototype_path": "prototypes/2612-30879",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "pytest_suite",
+            "passed": true,
+            "detail": "Generated unit/property tests"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.931,
+        "log_path": "prototypes/2612-30879/logs/validation.log",
+        "ran_at": "2026-12-21T14:02:17.797376Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "",
+      "tests_code": "",
+      "benchmark_code": "",
+      "requirements": "",
+      "run_commands": [
+        "cd prototypes/2612-30879",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

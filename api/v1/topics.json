@@ -5,7 +5,7 @@
       "id": "llm",
       "name": "Language Models",
       "description": "Pretraining, fine-tuning, alignment and prompting of language models.",
-      "count": 23,
+      "count": 26,
       "paper_ids": [
         "2612.30616",
         "2612.30753",
@@ -29,14 +29,17 @@
         "2612.37607",
         "2612.37616",
         "2612.39131",
-        "2612.39464"
+        "2612.39464",
+        "2612.41068",
+        "2612.41143",
+        "2612.41437"
       ]
     },
     {
       "id": "llm.efficiency",
       "name": "Efficient LLMs",
       "description": "Quantization, pruning, distillation, low-rank adaptation and serving.",
-      "count": 21,
+      "count": 25,
       "paper_ids": [
         "2612.30647",
         "2612.30823",
@@ -58,7 +61,11 @@
         "2612.37616",
         "2612.37737",
         "2612.39131",
-        "2612.39410"
+        "2612.39410",
+        "2612.40792",
+        "2612.40897",
+        "2612.41068",
+        "2612.41143"
       ]
     },
     {
@@ -113,7 +120,7 @@
       "id": "vision",
       "name": "Computer Vision",
       "description": "Recognition, detection, segmentation, video and 3D vision.",
-      "count": 14,
+      "count": 17,
       "paper_ids": [
         "2612.30691",
         "2612.30771",
@@ -128,14 +135,17 @@
         "2612.35525",
         "2612.37737",
         "2612.39129",
-        "2612.39464"
+        "2612.39464",
+        "2612.40792",
+        "2612.41068",
+        "2612.41268"
       ]
     },
     {
       "id": "multimodal",
       "name": "Multimodal",
       "description": "Vision-language, audio-language and embodied multimodal models.",
-      "count": 7,
+      "count": 9,
       "paper_ids": [
         "2612.30647",
         "2612.30823",
@@ -143,14 +153,16 @@
         "2612.30935",
         "2612.35090",
         "2612.37616",
-        "2612.39129"
+        "2612.39129",
+        "2612.41068",
+        "2612.41437"
       ]
     },
     {
       "id": "rl",
       "name": "Reinforcement Learning",
       "description": "RL algorithms, bandits, control and decision making.",
-      "count": 16,
+      "count": 18,
       "paper_ids": [
         "2612.30616",
         "2612.30753",
@@ -167,14 +179,16 @@
         "2612.37570",
         "2612.39129",
         "2612.39410",
-        "2612.39464"
+        "2612.39464",
+        "2612.41143",
+        "2612.41437"
       ]
     },
     {
       "id": "retrieval",
       "name": "Retrieval & RAG",
       "description": "Search, embeddings, retrieval-augmented generation and knowledge access.",
-      "count": 8,
+      "count": 10,
       "paper_ids": [
         "2612.31016",
         "2612.31108",
@@ -183,14 +197,16 @@
         "2612.35525",
         "2612.37322",
         "2612.39153",
-        "2612.39410"
+        "2612.39410",
+        "2612.40897",
+        "2612.41268"
       ]
     },
     {
       "id": "efficiency",
       "name": "Systems & Efficiency",
       "description": "Training/inference systems, hardware, kernels and scaling.",
-      "count": 15,
+      "count": 17,
       "paper_ids": [
         "2612.30647",
         "2612.30691",
@@ -206,14 +222,16 @@
         "2612.37322",
         "2612.37607",
         "2612.39410",
-        "2612.39475"
+        "2612.39475",
+        "2612.40792",
+        "2612.40897"
       ]
     },
     {
       "id": "evaluation",
       "name": "Evaluation & Benchmarks",
       "description": "Benchmarks, metrics, robustness and empirical analysis.",
-      "count": 26,
+      "count": 28,
       "paper_ids": [
         "2612.30616",
         "2612.30691",
@@ -240,14 +258,16 @@
         "2612.37570",
         "2612.39153",
         "2612.39464",
-        "2612.39475"
+        "2612.39475",
+        "2612.40792",
+        "2612.40897"
       ]
     },
     {
       "id": "theory",
       "name": "Theory",
       "description": "Optimization, generalization and statistical learning theory.",
-      "count": 15,
+      "count": 18,
       "paper_ids": [
         "2612.30771",
         "2612.30871",
@@ -263,7 +283,10 @@
         "2612.35476",
         "2612.35478",
         "2612.37570",
-        "2612.39129"
+        "2612.39129",
+        "2612.41143",
+        "2612.41268",
+        "2612.41437"
       ]
     }
   ]

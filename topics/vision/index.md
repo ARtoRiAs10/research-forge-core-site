@@ -15,4 +15,7 @@ Recognition, detection, segmentation, video and 3D vision.
 - [TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](/research-forge-core-site/papers/2612-35525/index.md) — score 0.365
 - [VOVR: Effective Vision-Only Video Restoration](/research-forge-core-site/papers/2612-37737/index.md) — score 0.357
 - [Visual Coding: From Human Intent to Executable Visual Artifacts](/research-forge-core-site/papers/2612-39129/index.md) — score 0.364
-- [SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](/research-forge-core-site/papers/2612-39464/index.md) — score 0.377
+- [SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](/research-forge-core-site/papers/2612-39464/index.md) — score 0.372
+- [Reference-guided Video Camouflaged Object Detection](/research-forge-core-site/papers/2612-40792/index.md) — score 0.377
+- [Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](/research-forge-core-site/papers/2612-41068/index.md) — score 0.383
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.386

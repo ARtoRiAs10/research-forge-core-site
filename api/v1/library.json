@@ -4,54 +4,62 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 52
+        "count": 56
       },
       {
         "name": "CIFAR-10",
-        "count": 10
+        "count": 12
       },
       {
         "name": "GSM8K",
-        "count": 8
+        "count": 11
       },
       {
         "name": "ImageNet",
+        "count": 10
+      },
+      {
+        "name": "HumanEval",
         "count": 8
       },
       {
         "name": "CIFAR-100",
-        "count": 6
-      },
-      {
-        "name": "HumanEval",
-        "count": 6
+        "count": 7
       },
       {
         "name": "MNIST",
-        "count": 6
+        "count": 7
+      },
+      {
+        "name": "The",
+        "count": 5
+      },
+      {
+        "name": "MBPP",
+        "count": 4
+      },
+      {
+        "name": "MMLU",
+        "count": 4
+      },
+      {
+        "name": "COCO",
+        "count": 3
       },
       {
         "name": "HotpotQA",
         "count": 3
       },
       {
-        "name": "The",
-        "count": 3
-      },
-      {
-        "name": "COCO",
-        "count": 2
-      },
-      {
-        "name": "MBPP",
-        "count": 2
-      },
-      {
-        "name": "MMLU",
+        "name": "OpenWebText",
         "count": 2
       },
       {
         "name": "AG News",
+        "count": 1
+      },
+      {
+        "name": "EV-UAV",
         "count": 1
       },
       {
@@ -68,6 +76,10 @@
       },
       {
         "name": "GitSkills",
+        "count": 1
+      },
+      {
+        "name": "ImageNet-21K",
         "count": 1
       },
       {
@@ -88,10 +100,6 @@
       },
       {
         "name": "OSKGC",
-        "count": 1
-      },
-      {
-        "name": "OpenWebText",
         "count": 1
       },
       {

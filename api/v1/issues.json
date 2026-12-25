@@ -4,35 +4,48 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "paper_ids": [
+        "2612.41437",
         "2612.39410",
         "2612.35161",
+        "2612.41268",
         "2612.39131",
+        "2612.41143",
         "2612.35090",
         "2612.37436",
+        "2612.41068",
         "2612.37322",
         "2612.35476",
         "2612.37607",
         "2612.39153",
         "2612.34957",
+        "2612.40792",
         "2612.39475",
         "2612.39464",
         "2612.30879",
         "2612.35187",
-        "2612.35101",
-        "2612.34865",
-        "2612.37616",
-        "2612.39129",
-        "2612.35264",
-        "2612.37570"
+        "2612.40897"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.39410",
+          "paper_id": "2612.41437",
           "rank": 1,
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "score": 0.399871,
+          "topics": [
+            "rl",
+            "llm",
+            "multimodal",
+            "theory"
+          ],
+          "one_line": "Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and tr"
+        },
+        {
+          "paper_id": "2612.39410",
+          "rank": 2,
           "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-          "score": 0.398052,
+          "score": 0.393588,
           "topics": [
             "retrieval",
             "llm.efficiency",
@@ -43,9 +56,9 @@
         },
         {
           "paper_id": "2612.35161",
-          "rank": 2,
+          "rank": 3,
           "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-          "score": 0.391283,
+          "score": 0.387021,
           "topics": [
             "evaluation",
             "theory",
@@ -53,18 +66,6 @@
             "llm.efficiency"
           ],
           "one_line": "Candidates are accepted when validation cross-entropy does not exceed the dense reference loss by more than 0.005; otherwise, weights and masks are restored and the pruning fraction is halved."
-        },
-        {
-          "paper_id": "2612.39131",
-          "rank": 3,
-          "title": "ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model",
-          "score": 0.389356,
-          "topics": [
-            "llm",
-            "llm.efficiency",
-            "llm.alignment"
-          ],
-          "one_line": "ufakzeka-2 is an open Turkish-first language model of 1.51 billion parameters built from Qwen3.5-2B-Base."
         }
       ],
       "rising_topics": [
@@ -73,23 +74,23 @@
           "count": 13
         },
         {
+          "topic": "llm.efficiency",
+          "count": 11
+        },
+        {
           "topic": "evaluation",
           "count": 10
         },
         {
-          "topic": "llm.efficiency",
-          "count": 8
-        },
-        {
           "topic": "efficiency",
-          "count": 8
+          "count": 9
         },
         {
           "topic": "rl",
-          "count": 7
+          "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #2 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #3 ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model. Active topics: llm (13), evaluation (10), llm.efficiency (8), efficiency (8), rl (7).",
+      "text": "Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #3 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study. Active topics: llm (13), llm.efficiency (11), evaluation (10), efficiency (9), rl (6).",
       "issue_number": 1
     }
   ]

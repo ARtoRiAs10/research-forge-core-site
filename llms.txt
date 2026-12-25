@@ -4,45 +4,47 @@
 
 Weekly screened research for the AI Research domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-core-site/api/v1/index.json`.
 
-Counts: 800 papers, 12 topics, 8 prototypes, 134 repositories, 1 issue(s).
+Counts: 1000 papers, 12 topics, 10 prototypes, 165 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-core-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #2 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #3 ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model. Active topics: llm (13), evaluation (10), llm.efficiency (8), efficiency (8), rl (7).
+- [Weekly Letter — 2026-W52](/research-forge-core-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #3 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study. Active topics: llm (13), llm.efficiency (11), evaluation (10), efficiency (9), rl (6).
 
 ## Topics
 
-- [Language Models](/research-forge-core-site/topics/llm/index.md): 23 papers. Pretraining, fine-tuning, alignment and prompting of language models.
-- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md): 21 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
+- [Language Models](/research-forge-core-site/topics/llm/index.md): 26 papers. Pretraining, fine-tuning, alignment and prompting of language models.
+- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md): 25 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
 - [Reasoning & Agents](/research-forge-core-site/topics/llm.reasoning/index.md): 10 papers. Reasoning, tool use, planning and agentic LLM systems.
 - [Alignment & Safety](/research-forge-core-site/topics/llm.alignment/index.md): 6 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
 - [Generative Models](/research-forge-core-site/topics/generative/index.md): 8 papers. Diffusion, autoregressive and other generative modelling.
-- [Computer Vision](/research-forge-core-site/topics/vision/index.md): 14 papers. Recognition, detection, segmentation, video and 3D vision.
-- [Multimodal](/research-forge-core-site/topics/multimodal/index.md): 7 papers. Vision-language, audio-language and embodied multimodal models.
-- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md): 16 papers. RL algorithms, bandits, control and decision making.
-- [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md): 8 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
-- [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md): 15 papers. Training/inference systems, hardware, kernels and scaling.
-- [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md): 26 papers. Benchmarks, metrics, robustness and empirical analysis.
-- [Theory](/research-forge-core-site/topics/theory/index.md): 15 papers. Optimization, generalization and statistical learning theory.
+- [Computer Vision](/research-forge-core-site/topics/vision/index.md): 17 papers. Recognition, detection, segmentation, video and 3D vision.
+- [Multimodal](/research-forge-core-site/topics/multimodal/index.md): 9 papers. Vision-language, audio-language and embodied multimodal models.
+- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md): 18 papers. RL algorithms, bandits, control and decision making.
+- [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md): 10 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
+- [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md): 17 papers. Training/inference systems, hardware, kernels and scaling.
+- [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md): 28 papers. Benchmarks, metrics, robustness and empirical analysis.
+- [Theory](/research-forge-core-site/topics/theory/index.md): 18 papers. Optimization, generalization and statistical learning theory.
 
 ## Top papers
 
-- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.398, 0 citations
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.391, 0 citations
-- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.389, 0 citations
-- [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/papers/2612-35090/index.md) — score 0.388, 0 citations
-- [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — score 0.388, 0 citations
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.400, 0 citations
+- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.394, 0 citations
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.387, 0 citations
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.386, 0 citations
+- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.385, 0 citations
 
 ## Prototypes
 
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/prototypes/2612-41437/index.md): template `generic_scaffold`, status not_attempted
 - [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/prototypes/2612-39410/index.md): template `generic_scaffold`, status not_attempted
 - [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/prototypes/2612-35161/index.md): template `generic_scaffold`, status not_attempted
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/prototypes/2612-41268/index.md): template `generic_scaffold`, status not_attempted
 - [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/prototypes/2612-39131/index.md): template `generic_scaffold`, status not_attempted
 - [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/prototypes/2612-35090/index.md): template `generic_scaffold`, status not_attempted
 - [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/prototypes/2612-37436/index.md): template `generic_scaffold`, status not_attempted
 - [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/prototypes/2612-37322/index.md): template `generic_scaffold`, status not_attempted
-- [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/prototypes/2612-30879/index.md): template `generic_scaffold`, status not_attempted
 - [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/prototypes/2612-30823/index.md): template `generic_scaffold`, status not_attempted
+- [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/prototypes/2612-30879/index.md): template `generic_scaffold`, status not_attempted
 
 ## Pages
 

@@ -4,7 +4,7 @@
 - Authors: Takuya Fukatsu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3822
+- Rank: #14 · Score: 0.3779
 - Topics: Language Models, Evaluation & Benchmarks, Systems & Efficiency
 
 ## Abstract

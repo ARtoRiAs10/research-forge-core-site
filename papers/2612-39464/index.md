@@ -4,7 +4,7 @@
 - Authors: Sicheng Yang, Hongqiu Wang, Haipeng Zhou, Fei Song, Jiashu Xu, Rui Tang, Long Bai, Guang Yang, Nassir Navab, Yike Guo, Lei Zhu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3767
+- Rank: #17 · Score: 0.3722
 - Topics: Evaluation & Benchmarks, Language Models, Computer Vision, Reinforcement Learning
 
 ## Abstract
