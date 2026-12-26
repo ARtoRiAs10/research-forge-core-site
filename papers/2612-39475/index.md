@@ -4,7 +4,7 @@
 - Authors: Johannes Moll, Jean-Philippe Corbeil, Ruochen Li, Juampablo E. Heras Rivera, Jingsong Liu, Tristan Lemke, Lea Schumann, Lena Schmitzer, Jannik Kahmann, Era Stambollxhiu, Celine Dürner, Yidan Zhang, Baojie Wen, Catherine Po Ling Chan, Sara Haseli, Joe O'Sullivan, Thaddeus Wright, Napas Tiras, Jiale Yu, Ayako Ura, Abiram Sandralegar, Lukas Sveikata, Douglas Teodoro, Han Li, Yuan Bi, Alison Noble, Nassir Navab, Mehmet Kurt, Jalal Andre, Daniel Rückert, Paul Vozila, Asma Ben Abacha, Lisa C. Adams, Keno K. Bressem
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3733
+- Rank: #16 · Score: 0.3689
 - Topics: Evaluation & Benchmarks, Alignment & Safety, Systems & Efficiency
 
 ## Abstract

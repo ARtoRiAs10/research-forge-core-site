@@ -12,7 +12,7 @@
         "theory"
       ],
       "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve",
-      "score": 0.399871,
+      "score": 0.395408,
       "citations": 0
     },
     {
@@ -26,7 +26,7 @@
         "rl"
       ],
       "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates c",
-      "score": 0.393588,
+      "score": 0.389226,
       "citations": 0
     },
     {
@@ -40,7 +40,7 @@
         "llm.efficiency"
       ],
       "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear lay",
-      "score": 0.387021,
+      "score": 0.382856,
       "citations": 0
     },
     {
@@ -53,7 +53,7 @@
         "retrieval"
       ],
       "abstract": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection.",
-      "score": 0.385919,
+      "score": 0.381455,
       "citations": 0
     },
     {
@@ -66,21 +66,7 @@
         "llm.alignment"
       ],
       "abstract": "ufakzeka-2 is an open Turkish-first language model of 1.51 billion parameters built from Qwen3.5-2B-Base. We rebuilt its vocabulary with 20,000 Turkish merges (1.652 tokens per Turkish word against 2.315), continued pretraining on 35B tokens, about 70 percent of them Turkish, and post-trained it for Turkish chat, tool calling, answering from a given text, spoken replies and maths, keeping seven st",
-      "score": 0.384893,
-      "citations": 0
-    },
-    {
-      "id": "2612.41143",
-      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "url": "/research-forge-core-site/papers/2612-41143/",
-      "topics": [
-        "llm",
-        "llm.efficiency",
-        "theory",
-        "rl"
-      ],
-      "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro i",
-      "score": 0.384136,
+      "score": 0.380531,
       "citations": 0
     },
     {
@@ -94,7 +80,21 @@
         "llm.efficiency"
       ],
       "abstract": "Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Relying on one representation may lose structural or semantic information captured by other formats and may limit generalization across molecular encodings. To address this, we incorporate multiple textual representations, including SMILES, SELFIES, mo",
-      "score": 0.383964,
+      "score": 0.379799,
+      "citations": 0
+    },
+    {
+      "id": "2612.41143",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "url": "/research-forge-core-site/papers/2612-41143/",
+      "topics": [
+        "llm",
+        "llm.efficiency",
+        "theory",
+        "rl"
+      ],
+      "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro i",
+      "score": 0.379673,
       "citations": 0
     },
     {
@@ -122,7 +122,7 @@
         "evaluation"
       ],
       "abstract": "Professional image retouching is a sequential and reasoning-driven process. Photographers first analyze scene semantics, lighting structure, and depth cues to design a retouching plan, and then progressively apply global tone grading and mask-guided local corrections based on the evolving visual outcome. Recent MLLM-empowered retouching agents either predict global parameters or respond to user-pr",
-      "score": 0.383649,
+      "score": 0.379387,
       "citations": 0
     },
     {
@@ -149,7 +149,7 @@
         "vision"
       ],
       "abstract": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is tha",
-      "score": 0.382958,
+      "score": 0.378495,
       "citations": 0
     },
     {
@@ -176,7 +176,7 @@
         "efficiency"
       ],
       "abstract": "Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents. Retrieval-augmented generation (RAG) can ground large language models (LLMs) in external evidence, but standard retrieval primarily ranks passages by semantic or lexical similarity to the original query. This can miss intermediate evidence whose relevance becomes apparent only aft",
-      "score": 0.382472,
+      "score": 0.378209,
       "citations": 0
     },
     {
@@ -204,7 +204,7 @@
         "theory"
       ],
       "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier",
-      "score": 0.379692,
+      "score": 0.375527,
       "citations": 0
     },
     {
@@ -231,7 +231,7 @@
         "efficiency"
       ],
       "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
-      "score": 0.379166,
+      "score": 0.374904,
       "citations": 0
     },
     {
@@ -257,7 +257,7 @@
         "retrieval"
       ],
       "abstract": "Data-driven methods have seen an explosion in popularity for learning the dynamics of real robots, but require an abundance of carefully balanced training data which is often unavailable in practice. Symmetries, both continuous and morphological, offer a powerful prior. We apply continuous spatial and discrete morphological symmetries together to learned quadrotor forward dynamics. Using establish",
-      "score": 0.378264,
+      "score": 0.373902,
       "citations": 0
     },
     {
@@ -284,7 +284,7 @@
         "efficiency"
       ],
       "abstract": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the text blocks of four Qwen3.5 checkpoints from 0.8B to 9B, then fit a ridge regression in the final MLP. Inspired by arithmetic tensor geometry, we define a cost as the product of a Gram-matrix half-per",
-      "score": 0.37793,
+      "score": 0.373765,
       "citations": 0
     },
     {
@@ -311,7 +311,7 @@
         "efficiency"
       ],
       "abstract": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability. To explicitly address this issue, we formulate a new task termed Reference-guided Video Camouflaged Object Detection (Ref-VCOD), whic",
-      "score": 0.377478,
+      "score": 0.373014,
       "citations": 0
     },
     {
@@ -380,7 +380,7 @@
         "efficiency"
       ],
       "abstract": "Report generation now extends beyond chest X-ray to CT, MRI, ultrasound and histopathology. However, the automatic metrics used to evaluate these reports were mostly designed, trained and validated on chest X-ray reports, and their validity for other modalities is largely untested. No public expert-annotated set rates both the overall quality and individual aspects of system outputs from several m",
-      "score": 0.373306,
+      "score": 0.368944,
       "citations": 0
     },
     {
@@ -447,7 +447,7 @@
         "rl"
       ],
       "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a visi",
-      "score": 0.372206,
+      "score": 0.367844,
       "citations": 0
     },
     {
@@ -517,7 +517,7 @@
         "efficiency"
       ],
       "abstract": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has",
-      "score": 0.369473,
+      "score": 0.365587,
       "citations": 0
     },
     {
@@ -585,7 +585,7 @@
         "efficiency"
       ],
       "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybri",
-      "score": 0.368958,
+      "score": 0.364793,
       "citations": 0
     },
     {
@@ -655,7 +655,7 @@
         "efficiency"
       ],
       "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-",
-      "score": 0.365783,
+      "score": 0.361319,
       "citations": 0
     },
     {

@@ -4,7 +4,7 @@
 - Authors: Recep Kerem Çelik, Can Göloğlu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3859
+- Rank: #4 · Score: 0.3815
 - Topics: Computer Vision, Theory, Retrieval & RAG
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Antony Silvetti-Schmitt, Yiran Luo, Frank Dellaert
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3783
+- Rank: #13 · Score: 0.3739
 - Topics: Evaluation & Benchmarks, Retrieval & RAG
 
 ## Abstract

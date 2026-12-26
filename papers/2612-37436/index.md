@@ -4,7 +4,7 @@
 - Authors: Shuaizheng Liu, Fangzhou Han, Jiarong Liao, Yujing Sun, Lingchen Sun, Ruibin Li, Xinyu Wei, Jie Liang, Hui Zeng, Xindong Zhang, Lei Zhang
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3836
+- Rank: #8 · Score: 0.3794
 - Topics: Language Models, Reasoning & Agents, Reinforcement Learning, Evaluation & Benchmarks
 
 ## Abstract

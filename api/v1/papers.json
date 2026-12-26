@@ -60,20 +60,20 @@
         "MATH"
       ],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
-      "score": 0.399871,
+      "score": 0.395408,
       "rank": 1,
       "week": "2026-W52",
-      "score_explanation": "score=0.3999: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.054 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3954: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.054 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9771599684342459,
+          "raw": 0.9548416039104165,
           "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -178,7 +178,7 @@
         "source_url": "https://arxiv.org/abs/2612.41437v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T12:59:18.376090Z"
+        "generated_at": "2026-12-26T12:14:42.061118Z"
       },
       "topics": [
         {
@@ -587,17 +587,17 @@
       "categories": [
         "cs.CL"
       ],
-      "score": 0.393588,
+      "score": 0.389226,
       "rank": 2,
       "week": "2026-W52",
-      "score_explanation": "score=0.3936: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.053 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3892: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.053 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9330329915368074,
           "weight": 0.2,
-          "contribution": 0.1909683207820833,
-          "explanation": "age 2d, half-life 30d"
+          "contribution": 0.18660659830736148,
+          "explanation": "age 3d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -1118,17 +1118,17 @@
       "categories": [
         "cs.LG"
       ],
-      "score": 0.387021,
+      "score": 0.382856,
       "rank": 3,
       "week": "2026-W52",
-      "score_explanation": "score=0.3870: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.055 (3 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3829: recency=0.178 (age 5d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.055 (3 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8908987181403393,
           "weight": 0.2,
-          "contribution": 0.18234449771164338,
-          "explanation": "age 4d, half-life 30d"
+          "contribution": 0.17817974362806788,
+          "explanation": "age 5d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -1629,17 +1629,17 @@
       "categories": [
         "cs.LG"
       ],
-      "score": 0.385919,
+      "score": 0.381455,
       "rank": 4,
       "week": "2026-W52",
-      "score_explanation": "score=0.3859: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.040 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3815: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.040 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9771599684342459,
+          "raw": 0.9548416039104165,
           "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -2158,17 +2158,17 @@
         "cs.CL",
         "cs.LG"
       ],
-      "score": 0.384893,
+      "score": 0.380531,
       "rank": 5,
       "week": "2026-W52",
-      "score_explanation": "score=0.3849: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=3); domain_relevance=0.044 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3805: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=3); domain_relevance=0.044 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9330329915368074,
           "weight": 0.2,
-          "contribution": 0.1909683207820833,
-          "explanation": "age 2d, half-life 30d"
+          "contribution": 0.18660659830736148,
+          "explanation": "age 3d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -2657,263 +2657,6 @@
       }
     },
     {
-      "id": "2612.41143",
-      "slug": "2612-41143",
-      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "authors": [
-        "Mengqi Li",
-        "Xiao Li"
-      ],
-      "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue. Tracing read dependencies gives exact prefill critical paths (linear in prompt length with lookahead), copying bounds, and $2R-3$ prefix classes for $2^R-R-1$ two-slot policies. In vLLM, class-keyed prefixes prevent silent corruption and halve 8K serving time on 8-token replies ($1.04\\times$ at 256), while read-only terminal reuse (RTR-RO) shares one trained-depth prefix across depths ($2.97\\times$ faster prefill; 72 to 24 GiB at 12 passes) and shows when extra passes beat native depth. The code is available at https://github.com/ElementQi/looped-kv.",
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.41143v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.41143v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.41143v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": true,
-      "code_urls": [
-        "https://github.com/ElementQi/looped-kv"
-      ],
-      "datasets": [
-        "MMLU"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "score": 0.384136,
-      "rank": 6,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3841: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.039 (1 keyword hits, embedding similarity to 12 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9771599684342459,
-          "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.25,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 1.0,
-          "weight": 0.15,
-          "contribution": 0.15,
-          "explanation": "code=True, datasets=1"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.19352229169613677,
-          "weight": 0.2,
-          "contribution": 0.03870445833922736,
-          "explanation": "1 keyword hits, embedding similarity to 12 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.41143",
-        "problem": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass.",
-        "method": "As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds.",
-        "key_result": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue.",
-        "key_numbers": [
-          {
-            "value": 1.4,
-            "metric": "reported value (B)",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          },
-          {
-            "value": "280",
-            "metric": "reported value",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          },
-          {
-            "value": "1133",
-            "metric": "reported value",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          },
-          {
-            "value": "1222",
-            "metric": "reported value",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          },
-          {
-            "value": 4.4,
-            "metric": "reported value",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          },
-          {
-            "value": 8.0,
-            "metric": "reported value",
-            "dataset": "MMLU",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
-            "source_url": "https://arxiv.org/abs/2612.41143v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [
-          "MMLU"
-        ],
-        "equations": [
-          "2R-3",
-          "2^R-R-1",
-          "1.04\\times"
-        ],
-        "claimed_novelty": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass.",
-        "confidence": 0.95,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.41143v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-25T12:59:18.428410Z"
-      },
-      "topics": [
-        {
-          "id": "llm",
-          "name": "Language Models",
-          "confidence": 0.652
-        },
-        {
-          "id": "llm.efficiency",
-          "name": "Efficient LLMs",
-          "confidence": 0.236
-        },
-        {
-          "id": "theory",
-          "name": "Theory",
-          "confidence": 0.216
-        },
-        {
-          "id": "rl",
-          "name": "Reinforcement Learning",
-          "confidence": 0.214
-        }
-      ],
-      "primary_topic": {
-        "id": "llm",
-        "name": "Language Models",
-        "confidence": 0.652
-      },
-      "buildability": {
-        "paper_id": "2612.41143",
-        "method_family": "attention",
-        "algorithm_steps": [
-          "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds it"
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "dataset: MMLU"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [
-          {
-            "url": "https://github.com/ElementQi/looped-kv",
-            "description": "Code link referenced in the paper metadata/abstract",
-            "official": true,
-            "stars": null
-          }
-        ],
-        "datasets": [
-          "MMLU"
-        ],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 2,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; -1: code link found in metadata",
-        "application_potential": 5,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: existing code lowers adoption cost; +1: practical cues: fast",
-        "reported_results": [
-          {
-            "metric": "reported value (B)",
-            "value": "1.4",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          },
-          {
-            "metric": "reported value",
-            "value": "280",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          },
-          {
-            "metric": "reported value",
-            "value": "1133",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          },
-          {
-            "metric": "reported value",
-            "value": "1222",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          },
-          {
-            "metric": "reported value",
-            "value": "4.4",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          },
-          {
-            "metric": "reported value",
-            "value": "8.0",
-            "dataset": "MMLU",
-            "source_url": "https://arxiv.org/abs/2612.41143v1",
-            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.41143v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.35090",
       "slug": "2612-35090",
       "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
@@ -2948,17 +2691,17 @@
       "categories": [
         "cs.AI"
       ],
-      "score": 0.383964,
-      "rank": 7,
+      "score": 0.379799,
+      "rank": 6,
       "week": "2026-W52",
-      "score_explanation": "score=0.3840: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.063 (3 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3798: recency=0.178 (age 5d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.063 (3 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8908987181403393,
           "weight": 0.2,
-          "contribution": 0.18234449771164338,
-          "explanation": "age 4d, half-life 30d"
+          "contribution": 0.17817974362806788,
+          "explanation": "age 5d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -3310,6 +3053,263 @@
       }
     },
     {
+      "id": "2612.41143",
+      "slug": "2612-41143",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "authors": [
+        "Mengqi Li",
+        "Xiao Li"
+      ],
+      "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue. Tracing read dependencies gives exact prefill critical paths (linear in prompt length with lookahead), copying bounds, and $2R-3$ prefix classes for $2^R-R-1$ two-slot policies. In vLLM, class-keyed prefixes prevent silent corruption and halve 8K serving time on 8-token replies ($1.04\\times$ at 256), while read-only terminal reuse (RTR-RO) shares one trained-depth prefix across depths ($2.97\\times$ faster prefill; 72 to 24 GiB at 12 passes) and shows when extra passes beat native depth. The code is available at https://github.com/ElementQi/looped-kv.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41143v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.41143v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": true,
+      "code_urls": [
+        "https://github.com/ElementQi/looped-kv"
+      ],
+      "datasets": [
+        "MMLU"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 0.379673,
+      "rank": 7,
+      "week": "2026-W52",
+      "score_explanation": "score=0.3797: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.039 (1 keyword hits, embedding similarity to 12 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9548416039104165,
+          "weight": 0.2,
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.25,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15,
+          "explanation": "code=True, datasets=1"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.19352229169613677,
+          "weight": 0.2,
+          "contribution": 0.03870445833922736,
+          "explanation": "1 keyword hits, embedding similarity to 12 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.41143",
+        "problem": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass.",
+        "method": "As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds.",
+        "key_result": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue.",
+        "key_numbers": [
+          {
+            "value": 1.4,
+            "metric": "reported value (B)",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          },
+          {
+            "value": "280",
+            "metric": "reported value",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          },
+          {
+            "value": "1133",
+            "metric": "reported value",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          },
+          {
+            "value": "1222",
+            "metric": "reported value",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          },
+          {
+            "value": 4.4,
+            "metric": "reported value",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          },
+          {
+            "value": 8.0,
+            "metric": "reported value",
+            "dataset": "MMLU",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0",
+            "source_url": "https://arxiv.org/abs/2612.41143v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [
+          "MMLU"
+        ],
+        "equations": [
+          "2R-3",
+          "2^R-R-1",
+          "1.04\\times"
+        ],
+        "claimed_novelty": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass.",
+        "confidence": 0.95,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.41143v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-26T12:14:42.142897Z"
+      },
+      "topics": [
+        {
+          "id": "llm",
+          "name": "Language Models",
+          "confidence": 0.652
+        },
+        {
+          "id": "llm.efficiency",
+          "name": "Efficient LLMs",
+          "confidence": 0.236
+        },
+        {
+          "id": "theory",
+          "name": "Theory",
+          "confidence": 0.216
+        },
+        {
+          "id": "rl",
+          "name": "Reinforcement Learning",
+          "confidence": 0.214
+        }
+      ],
+      "primary_topic": {
+        "id": "llm",
+        "name": "Language Models",
+        "confidence": 0.652
+      },
+      "buildability": {
+        "paper_id": "2612.41143",
+        "method_family": "attention",
+        "algorithm_steps": [
+          "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds it"
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "dataset: MMLU"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [
+          {
+            "url": "https://github.com/ElementQi/looped-kv",
+            "description": "Code link referenced in the paper metadata/abstract",
+            "official": true,
+            "stars": null
+          }
+        ],
+        "datasets": [
+          "MMLU"
+        ],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 2,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; -1: code link found in metadata",
+        "application_potential": 5,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: existing code lowers adoption cost; +1: practical cues: fast",
+        "reported_results": [
+          {
+            "metric": "reported value (B)",
+            "value": "1.4",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          },
+          {
+            "metric": "reported value",
+            "value": "280",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          },
+          {
+            "metric": "reported value",
+            "value": "1133",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          },
+          {
+            "metric": "reported value",
+            "value": "1222",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          },
+          {
+            "metric": "reported value",
+            "value": "4.4",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          },
+          {
+            "metric": "reported value",
+            "value": "8.0",
+            "dataset": "MMLU",
+            "source_url": "https://arxiv.org/abs/2612.41143v1",
+            "context": "Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0"
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.41143v1"
+      },
+      "prototype": null
+    },
+    {
       "id": "2612.30753",
       "slug": "2612-30753",
       "title": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
@@ -3593,17 +3593,17 @@
       "categories": [
         "cs.CV"
       ],
-      "score": 0.383649,
+      "score": 0.379387,
       "rank": 8,
       "week": "2026-W52",
-      "score_explanation": "score=0.3836: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.047 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3794: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.047 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9330329915368074,
+          "raw": 0.9117224885582168,
           "weight": 0.2,
-          "contribution": 0.18660659830736148,
-          "explanation": "age 3d, half-life 30d"
+          "contribution": 0.18234449771164338,
+          "explanation": "age 4d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -4103,17 +4103,17 @@
       "categories": [
         "cs.CV"
       ],
-      "score": 0.382958,
+      "score": 0.378495,
       "rank": 9,
       "week": "2026-W52",
-      "score_explanation": "score=0.3830: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.083 (6 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3785: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.083 (6 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9771599684342459,
+          "raw": 0.9548416039104165,
           "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -4494,17 +4494,17 @@
         "cs.CL",
         "cs.AI"
       ],
-      "score": 0.382472,
+      "score": 0.378209,
       "rank": 10,
       "week": "2026-W52",
-      "score_explanation": "score=0.3825: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.046 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3782: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.046 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9330329915368074,
+          "raw": 0.9117224885582168,
           "weight": 0.2,
-          "contribution": 0.18660659830736148,
-          "explanation": "age 3d, half-life 30d"
+          "contribution": 0.18234449771164338,
+          "explanation": "age 4d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -5157,17 +5157,17 @@
       "categories": [
         "cs.LG"
       ],
-      "score": 0.379692,
+      "score": 0.375527,
       "rank": 11,
       "week": "2026-W52",
-      "score_explanation": "score=0.3797: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.047 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3755: recency=0.178 (age 5d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.047 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8908987181403393,
           "weight": 0.2,
-          "contribution": 0.18234449771164338,
-          "explanation": "age 4d, half-life 30d"
+          "contribution": 0.17817974362806788,
+          "explanation": "age 5d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -5583,17 +5583,17 @@
         "cs.CL",
         "cs.LG"
       ],
-      "score": 0.379166,
+      "score": 0.374904,
       "rank": 12,
       "week": "2026-W52",
-      "score_explanation": "score=0.3792: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.043 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3749: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.043 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9330329915368074,
+          "raw": 0.9117224885582168,
           "weight": 0.2,
-          "contribution": 0.18660659830736148,
-          "explanation": "age 3d, half-life 30d"
+          "contribution": 0.18234449771164338,
+          "explanation": "age 4d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -6092,17 +6092,17 @@
         "cs.RO",
         "cs.LG"
       ],
-      "score": 0.378264,
+      "score": 0.373902,
       "rank": 13,
       "week": "2026-W52",
-      "score_explanation": "score=0.3783: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.049 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3739: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.049 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9330329915368074,
           "weight": 0.2,
-          "contribution": 0.1909683207820833,
-          "explanation": "age 2d, half-life 30d"
+          "contribution": 0.18660659830736148,
+          "explanation": "age 3d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -6453,17 +6453,17 @@
       "categories": [
         "cs.LG"
       ],
-      "score": 0.37793,
+      "score": 0.373765,
       "rank": 14,
       "week": "2026-W52",
-      "score_explanation": "score=0.3779: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.046 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3738: recency=0.178 (age 5d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.046 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8908987181403393,
           "weight": 0.2,
-          "contribution": 0.18234449771164338,
-          "explanation": "age 4d, half-life 30d"
+          "contribution": 0.17817974362806788,
+          "explanation": "age 5d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -6872,17 +6872,17 @@
       "categories": [
         "cs.CV"
       ],
-      "score": 0.377478,
+      "score": 0.373014,
       "rank": 15,
       "week": "2026-W52",
-      "score_explanation": "score=0.3775: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.032 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3730: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.032 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9771599684342459,
+          "raw": 0.9548416039104165,
           "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -7841,17 +7841,17 @@
         "cs.CL",
         "cs.AI"
       ],
-      "score": 0.373306,
+      "score": 0.368944,
       "rank": 16,
       "week": "2026-W52",
-      "score_explanation": "score=0.3733: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.044 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3689: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.044 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9330329915368074,
           "weight": 0.2,
-          "contribution": 0.1909683207820833,
-          "explanation": "age 2d, half-life 30d"
+          "contribution": 0.18660659830736148,
+          "explanation": "age 3d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -8975,17 +8975,17 @@
       "categories": [
         "cs.CV"
       ],
-      "score": 0.372206,
+      "score": 0.367844,
       "rank": 17,
       "week": "2026-W52",
-      "score_explanation": "score=0.3722: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.076 (4 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3678: recency=0.187 (age 3d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.076 (4 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9330329915368074,
           "weight": 0.2,
-          "contribution": 0.1909683207820833,
-          "explanation": "age 2d, half-life 30d"
+          "contribution": 0.18660659830736148,
+          "explanation": "age 3d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -10269,17 +10269,17 @@
         "cs.AI",
         "cs.AR"
       ],
-      "score": 0.369473,
+      "score": 0.365587,
       "rank": 18,
       "week": "2026-W52",
-      "score_explanation": "score=0.3695: recency=0.170 (age 7d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.049 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3656: recency=0.166 (age 8d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.049 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8506671609508557,
+          "raw": 0.8312378961427878,
           "weight": 0.2,
-          "contribution": 0.17013343219017116,
-          "explanation": "age 7d, half-life 30d"
+          "contribution": 0.16624757922855757,
+          "explanation": "age 8d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -11279,17 +11279,17 @@
         "cs.AI",
         "cs.LG"
       ],
-      "score": 0.368958,
+      "score": 0.364793,
       "rank": 19,
       "week": "2026-W52",
-      "score_explanation": "score=0.3690: recency=0.182 (age 4d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.037 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3648: recency=0.178 (age 5d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.037 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8908987181403393,
           "weight": 0.2,
-          "contribution": 0.18234449771164338,
-          "explanation": "age 4d, half-life 30d"
+          "contribution": 0.17817974362806788,
+          "explanation": "age 5d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -12254,21 +12254,21 @@
         "MMLU"
       ],
       "categories": [
-        "cs.LG",
         "cs.AR",
-        "cs.CL"
+        "cs.CL",
+        "cs.LG"
       ],
-      "score": 0.365783,
+      "score": 0.361319,
       "rank": 20,
       "week": "2026-W52",
-      "score_explanation": "score=0.3658: recency=0.195 (age 1d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.020 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3613: recency=0.191 (age 2d, half-life 30d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=2); domain_relevance=0.020 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9771599684342459,
+          "raw": 0.9548416039104165,
           "weight": 0.2,
-          "contribution": 0.1954319936868492,
-          "explanation": "age 1d, half-life 30d"
+          "contribution": 0.1909683207820833,
+          "explanation": "age 2d, half-life 30d"
         },
         {
           "name": "citation_velocity",
@@ -12374,7 +12374,7 @@
         "source_url": "https://arxiv.org/abs/2612.40897v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T12:59:18.590114Z"
+        "generated_at": "2026-12-26T12:14:42.287564Z"
       },
       "topics": [
         {
@@ -45347,8 +45347,8 @@
       ],
       "datasets": [],
       "categories": [
-        "stat.ME",
         "stat.CO",
+        "stat.ME",
         "stat.ML"
       ],
       "score": 0.0,
@@ -45576,8 +45576,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "stat.ML",
-        "cs.LG"
+        "cs.LG",
+        "stat.ML"
       ],
       "score": 0.0,
       "rank": 0,
@@ -45654,8 +45654,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.LG",
+        "cs.RO",
         "eess.SY"
       ],
       "score": 0.0,
@@ -45785,8 +45785,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -45831,8 +45831,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "score": 0.0,
       "rank": 0,
@@ -45994,8 +45994,8 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46078,8 +46078,8 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46245,8 +46245,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "cs.CV"
+        "cs.CV",
+        "math.OC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46323,8 +46323,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.DB"
+        "cs.DB",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46538,8 +46538,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.AI",
-        "cond-mat.mtrl-sci"
+        "cond-mat.mtrl-sci",
+        "cs.AI"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46790,9 +46790,9 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cs.AI",
         "cs.CL",
+        "cs.LG",
         "stat.ML"
       ],
       "score": 0.0,
@@ -46834,10 +46834,10 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.NE",
         "cs.AI",
         "cs.LG",
-        "cs.MA"
+        "cs.MA",
+        "cs.NE"
       ],
       "score": 0.0,
       "rank": 0,
@@ -46914,8 +46914,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cs.CL",
+        "cs.LG",
         "eess.AS"
       ],
       "score": 0.0,
@@ -47038,8 +47038,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.DB",
-        "cs.CL"
+        "cs.CL",
+        "cs.DB"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47162,8 +47162,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47278,9 +47278,9 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.GT",
         "cs.AI",
-        "cs.DS"
+        "cs.DS",
+        "cs.GT"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47356,8 +47356,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "physics.chem-ph",
-        "cs.LG"
+        "cs.LG",
+        "physics.chem-ph"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47398,8 +47398,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47729,8 +47729,8 @@
         "MBPP"
       ],
       "categories": [
-        "cs.SE",
-        "cs.LG"
+        "cs.LG",
+        "cs.SE"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47853,8 +47853,8 @@
         "COCO"
       ],
       "categories": [
-        "cs.LG",
-        "cs.CV"
+        "cs.CV",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -47935,8 +47935,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
         "cs.AI",
+        "cs.CV",
         "cs.LG"
       ],
       "score": 0.0,
@@ -47983,8 +47983,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.SD",
-        "cs.CL"
+        "cs.CL",
+        "cs.SD"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48270,9 +48270,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cs.AI",
-        "cs.DB"
+        "cs.DB",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48309,9 +48309,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.SD",
         "cs.AI",
-        "cs.LG"
+        "cs.LG",
+        "cs.SD"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48391,8 +48391,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48721,8 +48721,8 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.CL"
+        "cs.CL",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48759,8 +48759,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CV"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48799,8 +48799,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "cs.LG"
+        "cs.LG",
+        "math.OC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -48920,9 +48920,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cond-mat.mtrl-sci",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49131,11 +49131,11 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "stat.ML",
         "cs.CE",
         "cs.LG",
         "stat.AP",
-        "stat.CO"
+        "stat.CO",
+        "stat.ML"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49173,8 +49173,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.IR",
-        "cs.CL"
+        "cs.CL",
+        "cs.IR"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49335,8 +49335,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.HC",
-        "cs.CL"
+        "cs.CL",
+        "cs.HC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49374,8 +49374,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.NA",
-        "cs.LG"
+        "cs.LG",
+        "math.NA"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49414,8 +49414,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49611,8 +49611,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.IR",
-        "cs.AI"
+        "cs.AI",
+        "cs.IR"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49691,8 +49691,8 @@
         "MATH"
       ],
       "categories": [
-        "cs.CL",
         "cs.AI",
+        "cs.CL",
         "cs.LG"
       ],
       "score": 0.0,
@@ -49864,9 +49864,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
         "cs.CG",
-        "cs.CL"
+        "cs.CL",
+        "cs.CV"
       ],
       "score": 0.0,
       "rank": 0,
@@ -49909,8 +49909,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50122,8 +50122,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "eess.IV",
-        "cs.CV"
+        "cs.CV",
+        "eess.IV"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50166,8 +50166,8 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50254,8 +50254,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50338,9 +50338,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "econ.GN",
         "cs.CL",
-        "cs.CY"
+        "cs.CY",
+        "econ.GN"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50379,8 +50379,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cs.AI",
+        "cs.LG",
         "stat.ME",
         "stat.ML"
       ],
@@ -50422,8 +50422,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "stat.ME",
         "cs.LG",
+        "stat.ME",
         "stat.ML"
       ],
       "score": 0.0,
@@ -50576,9 +50576,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.AI",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50704,8 +50704,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.SE",
-        "cs.AI"
+        "cs.AI",
+        "cs.SE"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50782,8 +50782,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "score": 0.0,
       "rank": 0,
@@ -50823,8 +50823,8 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51029,8 +51029,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "quant-ph",
-        "cs.LG"
+        "cs.LG",
+        "quant-ph"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51078,8 +51078,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
         "cs.AI",
+        "cs.CL",
         "cs.SI"
       ],
       "score": 0.0,
@@ -51164,8 +51164,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CV"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51464,8 +51464,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.SE",
-        "cs.AI"
+        "cs.AI",
+        "cs.SE"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51600,8 +51600,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.GT",
         "cs.AI",
+        "cs.GT",
         "econ.TH"
       ],
       "score": 0.0,
@@ -51642,8 +51642,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51848,8 +51848,8 @@
       ],
       "datasets": [],
       "categories": [
-        "q-bio.QM",
-        "cs.AI"
+        "cs.AI",
+        "q-bio.QM"
       ],
       "score": 0.0,
       "rank": 0,
@@ -51968,8 +51968,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.SE",
-        "cs.CL"
+        "cs.CL",
+        "cs.SE"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52067,8 +52067,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
         "cs.AI",
+        "cs.CL",
         "cs.CV"
       ],
       "score": 0.0,
@@ -52161,8 +52161,8 @@
         "OpenWebText"
       ],
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52206,8 +52206,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
         "cs.AI",
+        "cs.CL",
         "cs.HC"
       ],
       "score": 0.0,
@@ -52423,8 +52423,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.LO",
-        "cs.AI"
+        "cs.AI",
+        "cs.LO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52544,9 +52544,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CR",
         "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.CR"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52629,8 +52629,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "stat.ML",
-        "cs.LG"
+        "cs.LG",
+        "stat.ML"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52752,8 +52752,8 @@
         "MATH"
       ],
       "categories": [
-        "math.GR",
-        "cs.AI"
+        "cs.AI",
+        "math.GR"
       ],
       "score": 0.0,
       "rank": 0,
@@ -52918,8 +52918,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
         "cs.LG",
+        "math.OC",
         "math.PR"
       ],
       "score": 0.0,
@@ -52999,8 +52999,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CL",
         "cs.AI",
+        "cs.CL",
         "cs.DL"
       ],
       "score": 0.0,
@@ -53123,9 +53123,9 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.LG",
         "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.LG"
       ],
       "score": 0.0,
       "rank": 0,
@@ -53209,8 +53209,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -53349,8 +53349,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CV"
       ],
       "score": 0.0,
       "rank": 0,
@@ -53575,9 +53575,9 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.AI",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -53616,8 +53616,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.CV"
       ],
       "score": 0.0,
       "rank": 0,

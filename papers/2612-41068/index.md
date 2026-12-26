@@ -4,7 +4,7 @@
 - Authors: Ye Tian, Chao Tang, Qingyu Shi, Wanggui He, Mushui Liu, Aixi Zhang, Jason Li, Hao Jiang, Yunhai Tong
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3830
+- Rank: #9 · Score: 0.3785
 - Topics: Language Models, Multimodal, Efficient LLMs, Computer Vision
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Xin Zhang, Keren Fu, Qijun Zhao
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3775
+- Rank: #15 · Score: 0.3730
 - Topics: Computer Vision, Evaluation & Benchmarks, Efficient LLMs, Systems & Efficiency
 
 ## Abstract

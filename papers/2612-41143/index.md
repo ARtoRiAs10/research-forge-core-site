@@ -4,7 +4,7 @@
 - Authors: Mengqi Li, Xiao Li
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3841
+- Rank: #7 · Score: 0.3797
 - Topics: Language Models, Efficient LLMs, Theory, Reinforcement Learning
 
 ## Abstract

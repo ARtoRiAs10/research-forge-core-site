@@ -4,7 +4,7 @@
 - Authors: Luca Müller, Rolf Drechsler
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3695
+- Rank: #18 · Score: 0.3656
 - Topics: Language Models, Efficient LLMs, Reasoning & Agents, Systems & Efficiency
 
 ## Abstract
