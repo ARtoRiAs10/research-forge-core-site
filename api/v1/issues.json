@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "paper_ids": [
         "2612.41437",
         "2612.39410",
@@ -18,8 +18,8 @@
         "2612.37322",
         "2612.35476",
         "2612.37607",
-        "2612.39153",
         "2612.34957",
+        "2612.39153",
         "2612.40792",
         "2612.39475",
         "2612.39464",
@@ -32,7 +32,7 @@
           "paper_id": "2612.41437",
           "rank": 1,
           "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-          "score": 0.395408,
+          "score": 0.391046,
           "topics": [
             "rl",
             "llm",
@@ -45,7 +45,7 @@
           "paper_id": "2612.39410",
           "rank": 2,
           "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-          "score": 0.389226,
+          "score": 0.384964,
           "topics": [
             "retrieval",
             "llm.efficiency",
@@ -58,7 +58,7 @@
           "paper_id": "2612.35161",
           "rank": 3,
           "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-          "score": 0.382856,
+          "score": 0.378787,
           "topics": [
             "evaluation",
             "theory",
