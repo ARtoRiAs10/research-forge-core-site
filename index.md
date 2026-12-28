@@ -2,15 +2,15 @@
 
 > Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.
 
-Week: 2026-W52 · Papers: 1000 · Prototypes: 10 · Topics: 12
+Week: 2026-W53 · Papers: 1000 · Prototypes: 10 · Topics: 12
 
 ## Top picks
 
-- [1. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.391
-- [2. E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.385
-- [3. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.379
-- [4. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.377
-- [5. ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.376
+- [1. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.387
+- [2. E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.381
+- [3. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.375
+- [4. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.373
+- [5. ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.372
 
 ## Pages
 

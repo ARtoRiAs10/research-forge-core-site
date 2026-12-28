@@ -4,7 +4,7 @@
 - Authors: Sait Furkan Teke
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3763
+- Rank: #5 · Score: 0.3721
 - Topics: Language Models, Efficient LLMs, Alignment & Safety
 
 ## Abstract

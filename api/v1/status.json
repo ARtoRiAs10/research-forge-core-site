@@ -1,21 +1,21 @@
 {
   "domain": "ai-research",
-  "generated_at": "2026-12-27T12:15:36.300422+00:00",
-  "updated": "2026-12-27",
-  "week": "2026-W52",
+  "generated_at": "2026-12-28T14:58:31.996371+00:00",
+  "updated": "2026-12-28",
+  "week": "2026-W53",
   "counts": {
     "papers": 1000,
     "topics": 12,
     "prototypes": 10,
-    "issues": 1,
+    "issues": 2,
     "repos": 165
   },
   "last_update": {
     "domain": "ai-research",
     "cadence": "daily",
-    "week": "2026-W52",
-    "run_id": "ai-research-2026-W52-20261227T121532-072316",
-    "started_at": "2026-12-27T12:15:32.881004+00:00",
+    "week": "2026-W53",
+    "run_id": "ai-research-2026-W53-20261228T145829-be0130",
+    "started_at": "2026-12-28T14:58:29.203342+00:00",
     "finished_at": null,
     "since": null,
     "papers_new": 0,

@@ -4,11 +4,11 @@
 
 Weekly screened research for the AI Research domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-core-site/api/v1/index.json`.
 
-Counts: 1000 papers, 12 topics, 10 prototypes, 165 repositories, 1 issue(s).
+Counts: 1000 papers, 12 topics, 10 prototypes, 165 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-core-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 20 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #3 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study. Active topics: llm (13), llm.efficiency (11), evaluation (10), efficiency (9), rl (6).
+- [Weekly Letter — 2026-W53](/research-forge-core-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation; #3 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study. Active topics: llm (13), llm.efficiency (11), evaluation (10), efficiency (9), rl (6).
 
 ## Topics
 
@@ -27,11 +27,11 @@ Counts: 1000 papers, 12 topics, 10 prototypes, 165 repositories, 1 issue(s).
 
 ## Top papers
 
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.391, 0 citations
-- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.385, 0 citations
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.379, 0 citations
-- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.377, 0 citations
-- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.376, 0 citations
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.387, 0 citations
+- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.381, 0 citations
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — score 0.375, 0 citations
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — score 0.373, 0 citations
+- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.372, 0 citations
 
 ## Prototypes
 

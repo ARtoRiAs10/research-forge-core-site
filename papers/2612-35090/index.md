@@ -4,7 +4,7 @@
 - Authors: Emilio Vital Brazil, Victor Y. Shirasuna, Eduardo Soares, Nathaniel Park, Dmitry Zubarev, Vidushi Sharma, Indra Priyadarsini, Renato Cerqueira
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3757
+- Rank: #6 · Score: 0.3718
 - Topics: Language Models, Multimodal, Theory, Efficient LLMs
 
 ## Abstract
