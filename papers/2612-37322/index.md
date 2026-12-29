@@ -4,7 +4,7 @@
 - Authors: Sara Mazaheri, Ali Dadashzadeh, Arash Niroomand Alankesh, Renata Dividino
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3700
+- Rank: #18 · Score: 0.3660
 - Topics: Language Models, Retrieval & RAG, Evaluation & Benchmarks, Systems & Efficiency
 
 ## Abstract

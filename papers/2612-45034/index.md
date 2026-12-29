@@ -1,0 +1,16 @@
+# Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods
+
+- Paper: [2612.45034](https://arxiv.org/abs/2612.45034v1)
+- Authors: Oscar Sainz, Julen Etxaniz, Joseba Fernandez de Landa, Lukas Arana, Ekhi Azurmendi, Aitor Soroa, German Rigau
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge. Previous work has either studied merging alone or restricted itself to parameter-efficient training of small models evaluated only on benchmarks. Instead, we systematically compare merging, sequential, and joint adaptation under full-parameter training, across three Iberian languages with different resource levels (Basque, Galician, and Catalan), four model sizes from 2B to 32B parameters, and three evaluation axes: benchmarks, generation, and alignment. We find that joint adaptation is the most effective, a single model matches language-specific models on benchmarks and matches or outperforms them in translation. Sequential adaptation comes close, with little effect of the order in which languages are introduced, whereas merging can collapse at generation, a failure that benchmarks largely underestimate. All methods, however, reduce alignment in languages the original model already handled well.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

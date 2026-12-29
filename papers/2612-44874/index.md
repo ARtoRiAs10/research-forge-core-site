@@ -1,0 +1,16 @@
+# DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics
+
+- Paper: [2612.44874](https://arxiv.org/abs/2612.44874v1)
+- Authors: Tal Grutman, Tali Ilovitsh
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Generative models exhibit limited performance in ultrasound imaging, with many relying on discrete tokens to represent image patches. We hypothesize that conventional image tokenizers inefficiently allocate codebook capacity to individual speckle realizations rather than their underlying acoustic statistics. We formulate a speckle model that embeds speckle physics into the tokenizer's codebook to train a discrete ultrasound tokenizer (DUST) drawing random speckle from predicted local statistics. Through numerical simulations and downstream experiments with generative models trained on tokenizers in controlled conditions, we show that DUST's tokens are highly correlated with basic acoustic physics (r=0.82-0.91 speckle variability, r=0.61-0.96 grain size at codebooks of 10 bits or above), and that generative models based on it create equally or more realistic images and videos compared to standard tokenizers at matched codebook size and training recipes. Code and model weights will be available at https://github.com/talg2324/dust.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

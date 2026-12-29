@@ -1,0 +1,16 @@
+# RePairDrive: Contrastive Supervision from Generator Failures for Safer Trajectory Proposals in End-to-End Driving
+
+- Paper: [2612.44827](https://arxiv.org/abs/2612.44827v1)
+- Authors: Mingyu Kim, Joonhee Lim, Dogun Kim, Junseong Kwak, Yongjae Lee, Seonmyeong Lee, Dongsuk Kum
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Selection-based planners have become a leading paradigm in end-to-end driving: a Generator produces multiple trajectory proposals, and a Scorer evaluates them to select one for execution. However, as long as unsafe proposals remain in the proposal set, a scoring error can lead the planner to choose an unsafe one. To address this problem, we propose RePairDrive, a contrastive post-training framework that reduces safety violations across the proposal set by training the Generator with corrective supervision tailored to individual unsafe proposals in the set. For a given unsafe proposal, we adjust its speed or path to construct a corrective positive target that resolves the violation. We then construct a hard negative target that retains the violation but lies near the safety boundary. The positive target offers a safe alternative, and its contrast with the hard negative provides explicit supervision for that boundary. During post-training, a contrastive correction loss pulls each Generator prediction that produced an unsafe proposal toward its positive target and away from its hard negative. Applied to DrivoR, RePairDrive reduces unsafe proposals by 41.4% on NAVSIM-v2 navtest and achieves state-of-the-art performance (91.6 EPDMS). In zero-shot closed-loop evaluation, it also sets the state of the art on HUGSIM (39.9 HD-Score) and improves the AlpaSim scene score by 5.1 points over DrivoR.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -1,0 +1,16 @@
+# Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?
+
+- Paper: [2612.45058](https://arxiv.org/abs/2612.45058v1)
+- Authors: Vivek Kumar Singh
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+When is it worth passing a request from a cheap classifier to a larger language model? We study this in SLMesh, where a TF-IDF classifier answers when confident and a prompted, untuned 7B or 8B model answers otherwise. The tasks are banking intents, weakness classes for vulnerability reports (CVEs) and licence categories. With thousands of labels the classifier was enough. In a pre-specified evaluation the mesh failed to beat it in all three tasks (reward gain +0.0010, -0.0002 and 0); as the classifier was also the cheapest node, no mesh that ever escalated could meet our bar. An oracle choice of node would have helped, but the larger model repaired only 32% to 44% of the classifier's errors. A learned gate and a richer prompt, tried later on 800 development CVEs, did not change this. With 300 labels, a larger model did help accuracy. In an exploratory follow-up, a cheap encoder shortlists five labels and the 7B chooses: banking accuracy rose from 0.746 to 0.788, at the 7B's cost on every item. Plain retrieval did as well there (0.790), while on new CVEs a TF-IDF shortlist was best (0.622 against 0.579 and 0.533). Guarded retraining failed its test: most guard rows had trained the live model, and a post-hoc rerun with held-out rows still shipped two harmful versions. Added text forced 4.4% and 0.8% of requests to the strong node. We turn these results into checks to run before building a mesh, starting with a cheap classifier and plain retrieval.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,19 +4,23 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 56
-      },
-      {
-        "name": "CIFAR-10",
-        "count": 12
+        "count": 80
       },
       {
         "name": "GSM8K",
-        "count": 11
+        "count": 15
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 13
       },
       {
         "name": "ImageNet",
-        "count": 10
+        "count": 11
+      },
+      {
+        "name": "MNIST",
+        "count": 9
       },
       {
         "name": "HumanEval",
@@ -27,35 +31,39 @@
         "count": 7
       },
       {
-        "name": "MNIST",
-        "count": 7
+        "name": "COCO",
+        "count": 5
+      },
+      {
+        "name": "MBPP",
+        "count": 5
       },
       {
         "name": "The",
         "count": 5
       },
       {
-        "name": "MBPP",
-        "count": 4
-      },
-      {
         "name": "MMLU",
         "count": 4
-      },
-      {
-        "name": "COCO",
-        "count": 3
       },
       {
         "name": "HotpotQA",
         "count": 3
       },
       {
+        "name": "AG News",
+        "count": 2
+      },
+      {
+        "name": "Kinetics-400",
+        "count": 2
+      },
+      {
         "name": "OpenWebText",
         "count": 2
       },
       {
-        "name": "AG News",
+        "name": "Advertisement",
         "count": 1
       },
       {
@@ -88,10 +96,6 @@
       },
       {
         "name": "KUL",
-        "count": 1
-      },
-      {
-        "name": "Kinetics-400",
         "count": 1
       },
       {
@@ -128,6 +132,10 @@
       },
       {
         "name": "This",
+        "count": 1
+      },
+      {
+        "name": "VFXProxy40K",
         "count": 1
       },
       {
