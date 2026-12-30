@@ -4,7 +4,7 @@
 - Authors: Vitaliy Kolodyazhniy
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3760
+- Rank: #8 · Score: 0.3715
 - Topics: Systems & Efficiency, Theory
 
 ## Abstract

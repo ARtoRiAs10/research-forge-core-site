@@ -4,7 +4,7 @@
 - Authors: Sara Meftah, Mohamed Reda Hamou
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3709
+- Rank: #11 · Score: 0.3671
 - Topics: Evaluation & Benchmarks, Theory, Language Models, Efficient LLMs
 
 ## Abstract

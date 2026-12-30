@@ -1,0 +1,16 @@
+# Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis
+
+- Paper: [2612.46587](https://arxiv.org/abs/2612.46587v1)
+- Authors: Xuhui Zheng
+- Published: 2026-12-29 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Before a medical visit, a patient asks an AI assistant, "What could this be, and can it wait?" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the same facts. It gives little guidance on which questions to reward. Our benchmark on PreVisit-Core and MIMIC-IV limits simulated patients to what they could report before examination. To compare histories, two fixed reader models diagnose each case at matched turns without the original advice. We score each question, topic coverage and advice separately. Pooling them in standard GRPO can penalize a useful question as heavily as poor advice. Turn-weighted GRPO scales the shared advantage using each turn's score. After training, our compact models outperform proprietary baselines on both datasets in diagnostic direction and a combined assessment and referral score. Under our primary judge, adding turn weights to standard GRPO barely changes the interviewer's agreement with discharge diagnoses. Yet the resulting histories improve both readers' agreement by 5.49 to 12.45 points out of 100. A model that learns to ask well can improve a diagnosis it never makes. We release both test sets, the simulator, scoring tools, model weights, and training and inference code and configurations via GitHub.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

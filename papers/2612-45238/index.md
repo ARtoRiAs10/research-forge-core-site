@@ -4,7 +4,7 @@
 - Authors: Yijia Fan, Jing Yang, Mingyu Liu, Kaitong Cai, Jian Wang, Keze Wang, Jusheng Zhang
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3951
+- Rank: #3 · Score: 0.3906
 - Topics: Language Models, Reinforcement Learning, Generative Models, Theory
 
 ## Abstract

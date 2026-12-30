@@ -4,7 +4,7 @@
 - Authors: Alexandru Gheorghiu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3764
+- Rank: #7 · Score: 0.3719
 - Topics: Theory
 
 ## Abstract

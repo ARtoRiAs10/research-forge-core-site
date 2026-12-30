@@ -4,7 +4,7 @@
 - Authors: Zhiyi Hong, Yi Yang, Quantong Qiu, Yihang Lou, Jianye Hou, Wenwen Xia, Junwei Yang, Juntao Li
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3836
+- Rank: #4 · Score: 0.3792
 - Topics: Language Models, Efficient LLMs, Computer Vision, Reinforcement Learning
 
 ## Abstract

@@ -4,19 +4,19 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 80
+        "count": 89
       },
       {
         "name": "GSM8K",
-        "count": 15
+        "count": 16
       },
       {
         "name": "CIFAR-10",
-        "count": 13
+        "count": 14
       },
       {
         "name": "ImageNet",
-        "count": 11
+        "count": 13
       },
       {
         "name": "MNIST",
@@ -32,19 +32,19 @@
       },
       {
         "name": "COCO",
-        "count": 5
+        "count": 7
+      },
+      {
+        "name": "The",
+        "count": 6
       },
       {
         "name": "MBPP",
         "count": 5
       },
       {
-        "name": "The",
-        "count": 5
-      },
-      {
         "name": "MMLU",
-        "count": 4
+        "count": 5
       },
       {
         "name": "HotpotQA",
@@ -63,7 +63,15 @@
         "count": 2
       },
       {
+        "name": "SQuAD",
+        "count": 2
+      },
+      {
         "name": "Advertisement",
+        "count": 1
+      },
+      {
+        "name": "Disease",
         "count": 1
       },
       {
@@ -107,6 +115,10 @@
         "count": 1
       },
       {
+        "name": "PanoXAgent",
+        "count": 1
+      },
+      {
         "name": "Penn Treebank",
         "count": 1
       },
@@ -123,10 +135,6 @@
         "count": 1
       },
       {
-        "name": "SQuAD",
-        "count": 1
-      },
-      {
         "name": "TRTM",
         "count": 1
       },
@@ -136,6 +144,10 @@
       },
       {
         "name": "VFXProxy40K",
+        "count": 1
+      },
+      {
+        "name": "VIC",
         "count": 1
       },
       {

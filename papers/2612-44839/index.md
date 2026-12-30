@@ -4,7 +4,7 @@
 - Authors: Yiderigun Borjigin, Christian J. Cyron, Roland Aydin
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3691
+- Rank: #12 · Score: 0.3647
 - Topics: Language Models, Reasoning & Agents
 
 ## Abstract

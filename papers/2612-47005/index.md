@@ -1,0 +1,16 @@
+# Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization
+
+- Paper: [2612.47005](https://arxiv.org/abs/2612.47005v1)
+- Authors: Juncheng Zhou, Yizhuo Jia, Zexuan Yan, Yicheng Bao, Kunquan Li, Yuxiang Shen, Xueheng Li, Zhenkun Gao
+- Published: 2026-12-29 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Modern text-to-image diffusion models control image layout precisely, yet systematically fail when prompts specify directions relative to human anatomy or an oriented object, collapsing the subject's intrinsic Frame of Reference (FoR) into the camera frame. To evaluate and address this issue, we ground directional language via 2D human pose keypoints and 3D orientation and depth perception to build a multi-frame training dataset and FoR-Bench, a unified benchmark spanning anatomical binding and oriented-object relations, but find that SFT yields limited gains. Through a denoising margin probe, we reveal that swapping directional words alters the full-image denoising loss about 0.1%, a weak signal easily drowned out by global reconstruction, yet concentrated in localized regions and high-noise timesteps. To amplify this weak spatial signal, we propose frame-decoupled contrastive caption optimization: under shared images and noise, we flip directional tokens within only one reference frame at a time to form hard negative captions without cross-frame interference, and apply a soft-hinge margin loss over localized regions and high-noise timesteps. Our method boosts FoR-Bench Strict accuracy by 17.23 points over SFT to 62.00%, cuts collapse from 44.46% to 18.50%, and transfers to FoR-T2I and GenSpace while preserving GenEval quality. All code, model, and benchmark will be publicly released.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

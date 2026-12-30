@@ -4,7 +4,7 @@
 - Authors: Imad Eddine Marouf
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3675
+- Rank: #18 · Score: 0.3631
 - Topics: Alignment & Safety, Computer Vision, Reinforcement Learning
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Pranav Vinodh
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3767
+- Rank: #6 · Score: 0.3728
 - Topics: Retrieval & RAG, Efficient LLMs, Systems & Efficiency, Reinforcement Learning
 
 ## Abstract

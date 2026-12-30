@@ -4,35 +4,35 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "paper_ids": [
         "2612.45376",
+        "2612.46793",
         "2612.45238",
         "2612.45180",
         "2612.41437",
         "2612.39410",
         "2612.45248",
         "2612.45126",
+        "2612.46670",
         "2612.45161",
         "2612.35161",
         "2612.44839",
-        "2612.45268",
         "2612.41268",
-        "2612.39131",
+        "2612.45268",
         "2612.35090",
-        "2612.44956",
+        "2612.39131",
         "2612.37436",
+        "2612.44956",
         "2612.41143",
-        "2612.37322",
-        "2612.41068",
-        "2612.35476"
+        "2612.37322"
       ],
       "top_picks": [
         {
           "paper_id": "2612.45376",
           "rank": 1,
           "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.397801,
+          "score": 0.393338,
           "topics": [
             "llm",
             "rl",
@@ -42,10 +42,23 @@
           "one_line": "The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half."
         },
         {
-          "paper_id": "2612.45238",
+          "paper_id": "2612.46793",
           "rank": 2,
+          "title": "One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization",
+          "score": 0.392833,
+          "topics": [
+            "vision",
+            "generative",
+            "llm.efficiency",
+            "theory"
+          ],
+          "one_line": "On ImageNet, with a frozen DINOv3 input, the base model samples a colorization in 2.5 ms and is level with DDColor in CLIP features (FD 6.09 vs."
+        },
+        {
+          "paper_id": "2612.45238",
+          "rank": 3,
           "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
-          "score": 0.395103,
+          "score": 0.390639,
           "topics": [
             "llm",
             "rl",
@@ -53,25 +66,12 @@
             "theory"
           ],
           "one_line": "The optimization is decoupled into two stages: (1) contrastive energy ranking to capture global reward structures, and (2) weighted diffusion alignment to update the policy using energy-informed weigh"
-        },
-        {
-          "paper_id": "2612.45180",
-          "rank": 3,
-          "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
-          "score": 0.383626,
-          "topics": [
-            "llm",
-            "llm.efficiency",
-            "vision",
-            "rl"
-          ],
-          "one_line": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation."
         }
       ],
       "rising_topics": [
         {
           "topic": "llm",
-          "count": 13
+          "count": 12
         },
         {
           "topic": "rl",
@@ -86,11 +86,11 @@
           "count": 8
         },
         {
-          "topic": "retrieval",
-          "count": 5
+          "topic": "vision",
+          "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment; #3 Learn from Your Better Self: On-Policy Recovery for Sparse Language Models. Active topics: llm (13), rl (10), theory (10), llm.efficiency (8), retrieval (5).",
+      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization; #3 Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment. Active topics: llm (12), rl (10), theory (10), llm.efficiency (8), vision (6).",
       "issue_number": 1
     },
     {

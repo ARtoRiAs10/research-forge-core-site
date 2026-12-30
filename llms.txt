@@ -4,49 +4,51 @@
 
 Weekly screened research for the AI Research domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-core-site/api/v1/index.json`.
 
-Counts: 1200 papers, 12 topics, 12 prototypes, 202 repositories, 2 issue(s).
+Counts: 1400 papers, 12 topics, 14 prototypes, 232 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W53](/research-forge-core-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment; #3 Learn from Your Better Self: On-Policy Recovery for Sparse Language Models. Active topics: llm (13), rl (10), theory (10), llm.efficiency (8), retrieval (5).
+- [Weekly Letter — 2026-W53](/research-forge-core-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization; #3 Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment. Active topics: llm (12), rl (10), theory (10), llm.efficiency (8), vision (6).
 
 ## Topics
 
-- [Language Models](/research-forge-core-site/topics/llm/index.md): 30 papers. Pretraining, fine-tuning, alignment and prompting of language models.
-- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md): 27 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
+- [Language Models](/research-forge-core-site/topics/llm/index.md): 31 papers. Pretraining, fine-tuning, alignment and prompting of language models.
+- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md): 28 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
 - [Reasoning & Agents](/research-forge-core-site/topics/llm.reasoning/index.md): 11 papers. Reasoning, tool use, planning and agentic LLM systems.
 - [Alignment & Safety](/research-forge-core-site/topics/llm.alignment/index.md): 7 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
-- [Generative Models](/research-forge-core-site/topics/generative/index.md): 9 papers. Diffusion, autoregressive and other generative modelling.
-- [Computer Vision](/research-forge-core-site/topics/vision/index.md): 20 papers. Recognition, detection, segmentation, video and 3D vision.
+- [Generative Models](/research-forge-core-site/topics/generative/index.md): 11 papers. Diffusion, autoregressive and other generative modelling.
+- [Computer Vision](/research-forge-core-site/topics/vision/index.md): 22 papers. Recognition, detection, segmentation, video and 3D vision.
 - [Multimodal](/research-forge-core-site/topics/multimodal/index.md): 9 papers. Vision-language, audio-language and embodied multimodal models.
-- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md): 23 papers. RL algorithms, bandits, control and decision making.
+- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md): 24 papers. RL algorithms, bandits, control and decision making.
 - [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md): 12 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
 - [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md): 18 papers. Training/inference systems, hardware, kernels and scaling.
 - [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md): 28 papers. Benchmarks, metrics, robustness and empirical analysis.
-- [Theory](/research-forge-core-site/topics/theory/index.md): 22 papers. Optimization, generalization and statistical learning theory.
+- [Theory](/research-forge-core-site/topics/theory/index.md): 23 papers. Optimization, generalization and statistical learning theory.
 
 ## Top papers
 
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.398, 0 citations
-- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — score 0.395, 0 citations
-- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.384, 0 citations
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.383, 0 citations
-- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.377, 0 citations
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.393, 0 citations
+- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — score 0.393, 0 citations
+- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — score 0.391, 0 citations
+- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.379, 0 citations
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.379, 0 citations
 
 ## Prototypes
 
 - [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/prototypes/2612-45376/index.md): template `generic_scaffold`, status not_attempted
+- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/prototypes/2612-46793/index.md): template `generic_scaffold`, status not_attempted
 - [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/prototypes/2612-45238/index.md): template `generic_scaffold`, status not_attempted
 - [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/prototypes/2612-41437/index.md): template `generic_scaffold`, status not_attempted
 - [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/prototypes/2612-39410/index.md): template `generic_scaffold`, status not_attempted
+- [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](/research-forge-core-site/prototypes/2612-46670/index.md): template `generic_scaffold`, status not_attempted
 - [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/prototypes/2612-35161/index.md): template `generic_scaffold`, status not_attempted
 - [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/prototypes/2612-41268/index.md): template `generic_scaffold`, status not_attempted
-- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/prototypes/2612-39131/index.md): template `generic_scaffold`, status not_attempted
 - [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/prototypes/2612-35090/index.md): template `generic_scaffold`, status not_attempted
+- [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/prototypes/2612-39131/index.md): template `generic_scaffold`, status not_attempted
 - [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/prototypes/2612-37436/index.md): template `generic_scaffold`, status not_attempted
 - [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/prototypes/2612-30823/index.md): template `generic_scaffold`, status not_attempted
-- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/prototypes/2612-37322/index.md): template `generic_scaffold`, status not_attempted
 - [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](/research-forge-core-site/prototypes/2612-30879/index.md): template `generic_scaffold`, status not_attempted
+- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/prototypes/2612-37322/index.md): template `generic_scaffold`, status not_attempted
 
 ## Pages
 

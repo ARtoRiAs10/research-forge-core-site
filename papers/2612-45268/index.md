@@ -4,7 +4,7 @@
 - Authors: Perry Hart
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3691
+- Rank: #14 · Score: 0.3646
 - Topics: Theory
 
 ## Abstract

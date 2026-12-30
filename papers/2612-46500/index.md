@@ -1,0 +1,16 @@
+# A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results
+
+- Paper: [2612.46500](https://arxiv.org/abs/2612.46500v1)
+- Authors: Jee Eun Kim, Donghyeon Choi, Sunho Lee, Seonhwa Kim, Jungin Jang, Woo Kyoung Han, Byeonghun Lee, Pureum Kim, Hyunmin Cho, Jiwon Kim, Dahoon Park, Yongjoo Jang, Donghun Lee, Yejun Choi, Yeeun Hong, Yunjae Moon, Seungmin Lim, Sangmin Lee, Duhyeon Kim, Seunghun Lee, Matthew Bodenham, Hojin Kim, Hamin Koo, Jinhyeong Kim, Beomsik Cho, Tae Hoon Lim, Dae Seoung Kim, Jaeha Kung, Jaehyung Kim, Hae Beom Lee, Kyong Hwan Jin
+- Published: 2026-12-29 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or "unknown" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._
