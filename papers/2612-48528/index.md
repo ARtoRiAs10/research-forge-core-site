@@ -1,0 +1,16 @@
+# What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions
+
+- Paper: [2612.48528](https://arxiv.org/abs/2612.48528v1)
+- Authors: Yoav Gur-Arieh, Ana Marasović, Aaron Mueller, Mor Geva
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models learn to perform complex misbehaviors that they rarely verbalize (9%) and monitors rarely catch (at most 21.7% on average). Next, we study why models omit misbehaviors, even without any pressure to do so. Across 684 RL training runs, we find that whether models verbalize learned behaviors is governed by their verbalization prior, namely their likelihood of verbalizing those behaviors before training. Behaviors that are a priori undesirable or unfamiliar, such as discrimination or reward hacking, are therefore the least likely to be verbalized once learned. We further show, theoretically and empirically, that KL regularization enforces this effect. Finally, we demonstrate that safety alignment can lower the verbalization prior of the very behaviors it targets, making them 83% less likely to be verbalized if they later emerge, incurring a monitorability tax.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

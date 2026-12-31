@@ -1,0 +1,16 @@
+# Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching
+
+- Paper: [2612.49134](https://arxiv.org/abs/2612.49134v1)
+- Authors: Luca Scharr, Pablo Acuaviva, Paolo Favaro
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPair-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization and lower if we extract them afterward. Subtracting each location's mean feature over unlabeled images removes both reversals. Even then, rescaling one feature axis can change a match. We prove that whitening the centered features preserves angles on the fitted span under any shared invertible linear change of coordinates, provided we refit on the same images. On ScanNet-1500, the two DINOv3 exports differ by $9.8$ percentage points with raw cosine. With \emph{Center Then Whiten}, the largest observed gap across three benchmarks and four calibration samples is $0.14$ points.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

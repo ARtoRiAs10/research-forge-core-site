@@ -4,7 +4,7 @@
 - Authors: Adel Zakirov
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3928
+- Rank: #5 · Score: 0.3884
 - Topics: Computer Vision, Generative Models, Efficient LLMs, Theory
 
 ## Abstract

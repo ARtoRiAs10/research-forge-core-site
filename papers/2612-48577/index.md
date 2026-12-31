@@ -1,0 +1,16 @@
+# They Train the Fusion. We Measure It
+
+- Paper: [2612.48577](https://arxiv.org/abs/2612.48577v1)
+- Authors: Madhav Khanal, Fanurs Chi-En Teh, Kimberly Elenberg, Artur Dubrawski
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Combining verifier judgments, camera views, or human forecasts means deciding which sources to trust and how much evidence their agreement provides. Fusion rules are commonly learned from labeled examples, which may be unavailable on a new task. We argue that fusion is a measurement problem and propose Measured Fusion. Within-answer score variation measures attempt noise separately from persistent error. In a one-factor latent-class model, we establish when scores and dependent binary judges identify their joint likelihood without the need for labeled correctness. For equally informative, exchangeable Gaussian scores, the log-likelihood ratio reduces to Kish's discounted sum, or an extremized mean; the true likelihood-ratio process inherits standard anytime-valid e-value guarantees for a candidate fixed in advance. Together, these measurements let teams deploy verifier ensembles, cut inference-time sampling, and pool forecasts on new tasks before any labels exist.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

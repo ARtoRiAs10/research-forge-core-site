@@ -30,3 +30,8 @@ Benchmarks, metrics, robustness and empirical analysis.
 - [RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics](/research-forge-core-site/papers/2612-39475/index.md) — score 0.361
 - [Reference-guided Video Camouflaged Object Detection](/research-forge-core-site/papers/2612-40792/index.md) — score 0.364
 - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-core-site/papers/2612-40897/index.md) — score 0.353
+- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — score 0.385
+- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.410
+- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](/research-forge-core-site/papers/2612-48890/index.md) — score 0.381
+- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — score 0.380
+- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — score 0.389

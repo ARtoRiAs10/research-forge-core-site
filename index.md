@@ -2,15 +2,15 @@
 
 > Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.
 
-Week: 2026-W53 · Papers: 1400 · Prototypes: 14 · Topics: 12
+Week: 2026-W53 · Papers: 1600 · Prototypes: 16 · Topics: 12
 
 ## Top picks
 
-- [1. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.393
-- [2. One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — score 0.393
-- [3. Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — score 0.391
-- [4. Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.379
-- [5. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.379
+- [1. Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.410
+- [2. R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.408
+- [3. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.389
+- [4. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — score 0.389
+- [5. One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — score 0.388
 
 ## Pages
 

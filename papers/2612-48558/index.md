@@ -1,0 +1,16 @@
+# Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training
+
+- Paper: [2612.48558](https://arxiv.org/abs/2612.48558v1)
+- Authors: Anis Radianis
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions. We investigate this question in 135 matched pairs of 200-step runs with three language models on AG News. One run in each pair uses the original forecast and the other uses the corrected forecast. We test both forecasts at the same recorded states to identify the smallest set of corrections needed to reproduce the corrected run. Our proof assumes deterministic training, matched inputs and forecasts that affect training only through actions. Actions differed in 59 pairs. A single correction sufficed in 35 of them, even though 21 of those pairs differed at several steps. In this exploratory subset, a more accurate forecast led to higher primary validation loss in 3 of 17 cases. A less accurate forecast led to lower loss in 10 of 18. Eight pairs in each group improved on both validation sets. We also derived the minimum number of forecast choices that must differ to reproduce both runs. On the two larger models, one different choice sufficed in 33 of 42 pairs with different actions. Our central contribution is an exact test for when two completed runs reveal the effect of a single forecast choice on final loss. A forecast can correctly anticipate the effect of the current update and still lead the optimizer to choose a worse learning rate for the next one. Evaluating a correction therefore requires tracing which decision it changed and how that decision affected training.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

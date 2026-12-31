@@ -1,0 +1,16 @@
+# Deterministic Verification of Language-Model Incident Reports in Video Analytics
+
+- Paper: [2612.48581](https://arxiv.org/abs/2612.48581v1)
+- Authors: Dmytro Babarytskyi, Valerii Ivanov, Oleksandr Babarytskyi
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Language models increasingly turn the events detected by video analytics into written reports, but they can state events that never occurred. This paper presents a framework in which every statement of an incident report is checked against recorded data. A detector and a tracker turn video into a structured event log, a language model writes the report as claims that cite a track and a time interval, and a deterministic two-sided verifier removes unsupported claims, replaces sentences that do not state their claim and adds omitted facts. The contribution to artificial intelligence is the verifier: for any model output and any well-formed log, the final report is proven to state every fact of the log exactly once and nothing else, in sentences tied to the cited evidence. The engineering application is the monitoring of helmets and high-visibility vests, evaluated on a public benchmark of 36 clips with 104 incidents. With a perfect log, three open models make 7-24% false claims before verification and none after it. With a detected log, verification lowers false claims from 32-39% to 27%, the error of the perception stage. The guarantee held for 12,000 damaged model outputs, and a log of 10,000 entries is verified in under a second. For an operator's question, the model writes a request that code evaluates. Two of the models then answer 87-90% of 299 questions exactly, against 52-56% when they select the facts themselves. Delivering alarms as 10-s clips instead of single frames cuts false missing-helmet alarms by 96%.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

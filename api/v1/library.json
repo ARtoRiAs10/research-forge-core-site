@@ -4,31 +4,31 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 89
+        "count": 103
       },
       {
         "name": "GSM8K",
-        "count": 16
-      },
-      {
-        "name": "CIFAR-10",
-        "count": 14
+        "count": 20
       },
       {
         "name": "ImageNet",
-        "count": 13
+        "count": 17
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 16
       },
       {
         "name": "MNIST",
-        "count": 9
+        "count": 13
+      },
+      {
+        "name": "CIFAR-100",
+        "count": 8
       },
       {
         "name": "HumanEval",
         "count": 8
-      },
-      {
-        "name": "CIFAR-100",
-        "count": 7
       },
       {
         "name": "COCO",
@@ -47,12 +47,16 @@
         "count": 5
       },
       {
+        "name": "AG News",
+        "count": 3
+      },
+      {
         "name": "HotpotQA",
         "count": 3
       },
       {
-        "name": "AG News",
-        "count": 2
+        "name": "SQuAD",
+        "count": 3
       },
       {
         "name": "Kinetics-400",
@@ -63,11 +67,11 @@
         "count": 2
       },
       {
-        "name": "SQuAD",
-        "count": 2
+        "name": "Advertisement",
+        "count": 1
       },
       {
-        "name": "Advertisement",
+        "name": "BUSI",
         "count": 1
       },
       {
@@ -111,6 +115,10 @@
         "count": 1
       },
       {
+        "name": "MOVi",
+        "count": 1
+      },
+      {
         "name": "OSKGC",
         "count": 1
       },
@@ -139,7 +147,15 @@
         "count": 1
       },
       {
+        "name": "Tamil-English",
+        "count": 1
+      },
+      {
         "name": "This",
+        "count": 1
+      },
+      {
+        "name": "TriviaQA",
         "count": 1
       },
       {

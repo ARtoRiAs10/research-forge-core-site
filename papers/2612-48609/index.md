@@ -1,0 +1,16 @@
+# LoopEdit: Towards Training-free Looped Image Editing
+
+- Paper: [2612.48609](https://arxiv.org/abs/2612.48609v1)
+- Authors: Kairan Zhang, Zeyu Wang, Xinyu Wang, Chao Liu, Mark Fong, Yinhan Zhang
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We present LoopEdit, a training-free image editing framework built on a pixel-space looped diffusion transformer. LoopEdit replaces external spatial constraints and output-level corrections with inversion-free residual control inside the recurrent denoiser. Specifically, intrinsic scope localization identifies coherent editable regions from early hidden states, avoiding rigid masks and resolving mask locking. Subspace residual projection confines visual updates to the editable region while keeping text conditioning unrestricted, preventing intra-pass leakage. Damped trajectory contraction combines difference-gated guidance with adaptive source-residual suppression to prevent cross-step background drift and source ghosting. On PIE-Bench, LoopEdit outperforms 2B--12B baselines in both background preservation and CLIP alignment, ranking first on six of seven standard metrics with only 4.4 GiB of memory.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

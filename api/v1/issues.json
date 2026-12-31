@@ -4,35 +4,60 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "paper_ids": [
+        "2612.48685",
+        "2612.48479",
         "2612.45376",
+        "2612.49125",
         "2612.46793",
         "2612.45238",
+        "2612.48575",
+        "2612.48890",
+        "2612.48894",
+        "2612.48763",
+        "2612.48709",
+        "2612.48956",
         "2612.45180",
         "2612.41437",
+        "2612.48404",
+        "2612.49109",
         "2612.39410",
         "2612.45248",
         "2612.45126",
-        "2612.46670",
-        "2612.45161",
-        "2612.35161",
-        "2612.44839",
-        "2612.41268",
-        "2612.45268",
-        "2612.35090",
-        "2612.39131",
-        "2612.37436",
-        "2612.44956",
-        "2612.41143",
-        "2612.37322"
+        "2612.46670"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.45376",
+          "paper_id": "2612.48685",
           "rank": 1,
+          "title": "Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning",
+          "score": 0.410366,
+          "topics": [
+            "llm.efficiency",
+            "llm",
+            "evaluation"
+          ],
+          "one_line": "We compare uniform ranks with three allocations that concentrate rank in the early, middle or late third of Qwen3-4B-Instruct-2507."
+        },
+        {
+          "paper_id": "2612.48479",
+          "rank": 2,
+          "title": "R-DiT: Recursive Diffusion Transformers",
+          "score": 0.407884,
+          "topics": [
+            "generative",
+            "multimodal",
+            "llm.efficiency",
+            "vision"
+          ],
+          "one_line": "The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints."
+        },
+        {
+          "paper_id": "2612.45376",
+          "rank": 3,
           "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.393338,
+          "score": 0.388976,
           "topics": [
             "llm",
             "rl",
@@ -40,57 +65,31 @@
             "llm.efficiency"
           ],
           "one_line": "The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half."
-        },
-        {
-          "paper_id": "2612.46793",
-          "rank": 2,
-          "title": "One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization",
-          "score": 0.392833,
-          "topics": [
-            "vision",
-            "generative",
-            "llm.efficiency",
-            "theory"
-          ],
-          "one_line": "On ImageNet, with a frozen DINOv3 input, the base model samples a colorization in 2.5 ms and is level with DDColor in CLIP features (FD 6.09 vs."
-        },
-        {
-          "paper_id": "2612.45238",
-          "rank": 3,
-          "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
-          "score": 0.390639,
-          "topics": [
-            "llm",
-            "rl",
-            "generative",
-            "theory"
-          ],
-          "one_line": "The optimization is decoupled into two stages: (1) contrastive energy ranking to capture global reward structures, and (2) weighted diffusion alignment to update the policy using energy-informed weigh"
         }
       ],
       "rising_topics": [
         {
           "topic": "llm",
-          "count": 12
-        },
-        {
-          "topic": "rl",
-          "count": 10
-        },
-        {
-          "topic": "theory",
-          "count": 10
+          "count": 13
         },
         {
           "topic": "llm.efficiency",
-          "count": 8
+          "count": 10
         },
         {
           "topic": "vision",
+          "count": 9
+        },
+        {
+          "topic": "rl",
+          "count": 8
+        },
+        {
+          "topic": "retrieval",
           "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization; #3 Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment. Active topics: llm (12), rl (10), theory (10), llm.efficiency (8), vision (6).",
+      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning; #2 R-DiT: Recursive Diffusion Transformers; #3 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded. Active topics: llm (13), llm.efficiency (10), vision (9), rl (8), retrieval (6).",
       "issue_number": 1
     },
     {

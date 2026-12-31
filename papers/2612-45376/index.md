@@ -4,7 +4,7 @@
 - Authors: Ely Sheikh
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.3933
+- Rank: #3 · Score: 0.3890
 - Topics: Language Models, Reinforcement Learning, Retrieval & RAG, Efficient LLMs
 
 ## Abstract
