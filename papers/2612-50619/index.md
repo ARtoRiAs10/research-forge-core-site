@@ -1,0 +1,16 @@
+# Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users
+
+- Paper: [2612.50619](https://arxiv.org/abs/2612.50619v1)
+- Authors: Daisuke Kikuta
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to the LLM's own initial answer distribution. Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution. The model separates the tendency to reconsider an initial answer, the preference for retaining it upon reconsideration, and the influence of the suggested option and its correctness. Finally, we present new insights into LLM sycophancy revealed by our model, including that LLMs with similar switching rates can differ nearly an order of magnitude in how strongly they up-weight the suggested option, and that the effect of who makes a suggestion varies across LLMs. Our code is available at https://github.com/ntt-dkiku/sycophancy-reweighting.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

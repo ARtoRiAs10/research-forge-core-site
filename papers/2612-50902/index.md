@@ -1,0 +1,16 @@
+# RAGossip: Inferring Document Membership in RAG through Target Fact Recovery
+
+- Paper: [2612.50902](https://arxiv.org/abs/2612.50902v1)
+- Authors: Zixuan Zhang, Jinxin Zuo, Yueming Lu, Fenghua Li
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+A retrieval-augmented generation (RAG) service can reveal which documents an organization has indexed. Even when these documents are publicly available, their inclusion may expose undisclosed research interests or business plans. Inferring the membership of a particular document remains challenging when several sources support the same conclusion. We present RAGossip, a black-box membership inference attack that uses natural-language questions. Before querying, the adversary specifies the facts a complete answer should contain. RAGossip then measures the fraction of these target facts recovered in each response. It combines fact coverage with lexical overlap after removing terms supplied in the question. On a fixed set of 2,304 documents, RAGossip achieves a macro-average ROC-AUC of 0.9801 with two queries per document and outperforms the other question-based methods at the same budget on all three corpora. Increasing the budget to five queries raises its macro-average ROC-AUC to 0.9911. Because attacks can probe different facts at the same query budget, we introduce FaMIR, a benchmark with 30,647 annotated facts across 4,200 candidate documents. Paired comparisons on FaMIR show that assigning shared factual targets considerably narrows the performance gaps between RAGossip and two existing attacks.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

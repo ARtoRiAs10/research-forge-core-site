@@ -4,26 +4,30 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 103
+        "count": 116
       },
       {
         "name": "GSM8K",
-        "count": 20
+        "count": 21
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 17
       },
       {
         "name": "ImageNet",
         "count": 17
       },
       {
-        "name": "CIFAR-10",
-        "count": 16
-      },
-      {
         "name": "MNIST",
-        "count": 13
+        "count": 15
       },
       {
         "name": "CIFAR-100",
+        "count": 9
+      },
+      {
+        "name": "COCO",
         "count": 8
       },
       {
@@ -31,16 +35,12 @@
         "count": 8
       },
       {
-        "name": "COCO",
-        "count": 7
+        "name": "MBPP",
+        "count": 6
       },
       {
         "name": "The",
         "count": 6
-      },
-      {
-        "name": "MBPP",
-        "count": 5
       },
       {
         "name": "MMLU",

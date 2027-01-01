@@ -4,7 +4,7 @@
 - Authors: Renwei Deng, Yang He, Linyi Li
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3887
+- Rank: #6 · Score: 0.3842
 - Topics: Evaluation & Benchmarks, Efficient LLMs, Systems & Efficiency, Computer Vision
 
 ## Abstract

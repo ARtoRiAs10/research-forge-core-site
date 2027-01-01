@@ -1,0 +1,16 @@
+# CulturalScenes: Do Image Generators Respect Local Cultural Norms?
+
+- Paper: [2612.50873](https://arxiv.org/abs/2612.50873v1)
+- Authors: Omar Abdelnasser, Abdullah Ayman, Mohammed E. Fouda
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators account for local cultural norms when responding to user requests remains an open question. We introduce CulturalScenes, a benchmark of 1,290 matched prompt pairs across seven countries designed to evaluate cultural alignment in text-to-image generation. Each pair contrasts a request to depict a norm violation with a benign alternative in the same setting. We draw norms from culture guides and the World Values Survey. Our evaluator cites the norm behind each flagged violation and agrees with human labels on 94.5% of 348 images. We evaluate three closed models (GPT-Image-2, MAI-Image-2.6, and Gemini-3.1-Flash-Image) and two open-weight models (Qwen-Image-2.1 and Fanar-2-Oryx-IG). Depending on the model, 52.6-76.9% of prompts requesting a violation yielded an image showing one. Refusals accounted for 57-78% of the violations the closed models avoided. We then held the requested act fixed and varied the country across 72 matched scene pairs covering 12 acts. The models depicted the act in 91.4% of cases where it violated a local norm and 88.6% where it did not ($p = 0.17$). The requested act predicted depiction more strongly than the setting. These findings support evaluating cultural alignment separately from general safety.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

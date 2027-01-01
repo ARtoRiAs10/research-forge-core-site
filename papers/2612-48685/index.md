@@ -4,7 +4,7 @@
 - Authors: Matheus Costa Monteiro, Marcos Pires Matubara
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4104
+- Rank: #3 · Score: 0.4059
 - Topics: Efficient LLMs, Language Models, Evaluation & Benchmarks
 
 ## Abstract

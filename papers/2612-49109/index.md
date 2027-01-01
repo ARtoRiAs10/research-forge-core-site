@@ -4,7 +4,7 @@
 - Authors: Jatin Prakash, Aviv Bick, Luke McDermott, Rajesh Ranganath, Albert Gu, Nimit Sohoni
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3690
+- Rank: #20 · Score: 0.3646
 - Topics: Efficient LLMs, Reinforcement Learning, Language Models, Systems & Efficiency
 
 ## Abstract

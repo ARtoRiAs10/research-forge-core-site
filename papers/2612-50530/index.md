@@ -1,0 +1,16 @@
+# A Codebook for Benchmark Lineage: Coding What Changes When a Benchmark Is Built from Another
+
+- Paper: [2612.50530](https://arxiv.org/abs/2612.50530v1)
+- Authors: Xinyi Liu, Ziqin Xu, Jiaguo Feng, David A. Smith
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+New benchmarks are often built from older ones. Their items are selected, translated, reformatted or relabelled, increasingly with the help of language models. Existing documentation frameworks mainly describe where a benchmark's data came from and under what licence. We present a codebook that records what each derivation step changed about the evaluation. Each step is an edge between two nodes. The two ends are compared on 16 dimensions grouped into research scope, input, output, task and evaluation. The target construct is compared as one of seven relations, such as narrower or broader. The edge records the source split, 11 derivation operations, whether the meaning of the input changed, and which construction steps used a language model. Twelve of the 16 dimensions were admitted with a published derivation that changed them while neighbouring dimensions stayed fixed. We describe how the codebook was built, including a log of 50 rules for hard cases. We then apply it to 48 benchmarks with 1,422 edges. The coded fields can locate test items drawn from an upstream training or development split and show which derivations changed what a benchmark measures. Language-model agents drafted the codes, and humans reviewed them in 51,615 judgements, of which 94.4% marked the coded field correct. We also report signs of automation bias in review and an independent double coding of 110 edges. Mean Brennan-Prediger kappa was 0.88 between the two annotators, and 0.81 and 0.82 between each annotator and the reviewed codes.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,7 +4,7 @@
 - Authors: Qi Lu, Wenrui Zhu, Yiran Zhu, Zilin Li, Xuran Wang, Chuhan Song, Yucheng Zhao, Wei Yang, Wencheng Ye, Yinqiao Lu, Xiaopeng Tan, David Yuanda Gan, Zitao Su, Yuhua Jiang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3795
+- Rank: #13 · Score: 0.3751
 - Topics: Language Models, Generative Models, Retrieval & RAG, Reasoning & Agents
 
 ## Abstract

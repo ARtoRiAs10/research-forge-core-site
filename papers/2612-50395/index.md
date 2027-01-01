@@ -1,0 +1,16 @@
+# More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models
+
+- Paper: [2612.50395](https://arxiv.org/abs/2612.50395v1)
+- Authors: Du Yin, Estrid He, Julián Jerónimo Bañuelos, Yang Yang, Feng Hu, Yuchen Luo, Yue Tan, Hao Xue, Stephan Sigg, Flora Salim
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Fast solvers for time-series diffusion models aim to match samplers of hundreds of steps in about 20 network evaluations. Across six model families and eleven data sets, we find that the best fast solver already does, yet in four families both it and the long samplers miss the mean and the power spectrum of real data. The main cause is that the sampling states drift away from the noised training data, whose mean and spectrum are known exactly. Forward-Marginal Calibration (FMC) steers the states back to these values without retraining or extra network evaluations per sample, and FMC+ also corrects the final output. With 20 evaluations, FMC lowers Context-FID, a distance to real data, by 60% to 74% relative to full-length deterministic samplers in the four families. On 110 newly trained models, FMC+ lowers it by 59% relative to the uncalibrated solver.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,8 +4,10 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
+        "2612.51000",
+        "2612.50992",
         "2612.48685",
         "2612.48479",
         "2612.45376",
@@ -18,53 +20,51 @@
         "2612.48763",
         "2612.48709",
         "2612.48956",
-        "2612.45180",
+        "2612.51060",
         "2612.41437",
+        "2612.45180",
         "2612.48404",
-        "2612.49109",
         "2612.39410",
-        "2612.45248",
-        "2612.45126",
-        "2612.46670"
+        "2612.49109"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.48685",
+          "paper_id": "2612.51000",
           "rank": 1,
+          "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+          "score": 0.457496,
+          "topics": [
+            "multimodal",
+            "vision",
+            "llm",
+            "retrieval"
+          ],
+          "one_line": "On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest."
+        },
+        {
+          "paper_id": "2612.50992",
+          "rank": 2,
+          "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+          "score": 0.451121,
+          "topics": [
+            "rl",
+            "multimodal",
+            "retrieval",
+            "evaluation"
+          ],
+          "one_line": "Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation befo"
+        },
+        {
+          "paper_id": "2612.48685",
+          "rank": 3,
           "title": "Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning",
-          "score": 0.410366,
+          "score": 0.405902,
           "topics": [
             "llm.efficiency",
             "llm",
             "evaluation"
           ],
           "one_line": "We compare uniform ranks with three allocations that concentrate rank in the early, middle or late third of Qwen3-4B-Instruct-2507."
-        },
-        {
-          "paper_id": "2612.48479",
-          "rank": 2,
-          "title": "R-DiT: Recursive Diffusion Transformers",
-          "score": 0.407884,
-          "topics": [
-            "generative",
-            "multimodal",
-            "llm.efficiency",
-            "vision"
-          ],
-          "one_line": "The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints."
-        },
-        {
-          "paper_id": "2612.45376",
-          "rank": 3,
-          "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.388976,
-          "topics": [
-            "llm",
-            "rl",
-            "retrieval",
-            "llm.efficiency"
-          ],
-          "one_line": "The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half."
         }
       ],
       "rising_topics": [
@@ -81,15 +81,15 @@
           "count": 9
         },
         {
-          "topic": "rl",
+          "topic": "retrieval",
           "count": 8
         },
         {
-          "topic": "retrieval",
-          "count": 6
+          "topic": "rl",
+          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning; #2 R-DiT: Recursive Diffusion Transformers; #3 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded. Active topics: llm (13), llm.efficiency (10), vision (9), rl (8), retrieval (6).",
+      "text": "Weekly Letter 2026-W53: 20 papers ranked. Top picks: #1 SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents; #2 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #3 Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning. Active topics: llm (13), llm.efficiency (10), vision (9), retrieval (8), rl (8).",
       "issue_number": 1
     },
     {

@@ -2,16 +2,16 @@
 
 ## Datasets mentioned
 
-- MATH (103 papers)
-- GSM8K (20 papers)
+- MATH (116 papers)
+- GSM8K (21 papers)
+- CIFAR-10 (17 papers)
 - ImageNet (17 papers)
-- CIFAR-10 (16 papers)
-- MNIST (13 papers)
-- CIFAR-100 (8 papers)
+- MNIST (15 papers)
+- CIFAR-100 (9 papers)
+- COCO (8 papers)
 - HumanEval (8 papers)
-- COCO (7 papers)
+- MBPP (6 papers)
 - The (6 papers)
-- MBPP (5 papers)
 - MMLU (5 papers)
 - AG News (3 papers)
 - HotpotQA (3 papers)

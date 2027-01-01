@@ -4,7 +4,7 @@
 - Authors: Daniel Shalam, Simon Korman
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3846
+- Rank: #9 · Score: 0.3802
 - Topics: Computer Vision, Language Models, Evaluation & Benchmarks, Multimodal
 
 ## Abstract

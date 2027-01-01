@@ -1,0 +1,16 @@
+# Sample-Only Coupling with a Retained Draw
+
+- Paper: [2612.50499](https://arxiv.org/abs/2612.50499v1)
+- Authors: Hyunsung Lee
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+One draw from an unknown distribution is already on file. How often can we match it with an exact draw from a second distribution if we can only sample? Under a hard cap the least possible mismatch is the expected total variation between two empirical distributions. A cyclic matcher attains it and often stops early. Under a mean budget we prove two lower bounds and give a rule that learns labels in order of discovery. It attains the optimal order under both constraints on power laws, at equality and when every label changes by a fixed relative amount. The rule needs neither ranks nor probabilities. In replays of model answers, a fixed pilot can buy more agreement than discovery. Against a fixed ring at similar spending, its advantage is small and changes sign with the budget.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

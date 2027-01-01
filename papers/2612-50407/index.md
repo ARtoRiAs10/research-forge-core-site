@@ -1,0 +1,16 @@
+# Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion
+
+- Paper: [2612.50407](https://arxiv.org/abs/2612.50407v1)
+- Authors: Pranshu Jena, Umesh C. Pati, Pankaj Kumar Sa
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+The two-stage segmentation and classification frameworks often yield crisp-boundary predictions that limit the ability of CNNs to address inter-class similarity and intra-class variability, as well as morphological feature-based tumor-class overlap, in brain tumor MRI. This remains susceptible to majority-class bias and dataset-specific overfitting, which collectively undermine its generalizability in clinically heterogeneous scenarios. To address this gap, our work proposes a morphologically fused Hand-Crafted (HC) deep feature classification task using a rule-based Fuzzy Classification Layer (FCL) and a nature-inspired Adam Leopard Hunting Optimization (ALHO) mechanism. An attentive segmentation-guided tumor RoI expansion strategy facilitates this framework, which is trained, evaluated, and tested, emphasizing cross-dataset-based generalization performance to overcome the poor generalizability of traditional two-stage frameworks, which lead to high failure rates. The proposed two-stage framework achieves an overall accuracy of 97.82%, improving on the baseline model by 2.33%. The inclusion of the HC block reduces the number of misclassified samples by 14, 59, and 10 on Figshare (Whole MRI), Sartaj, and Figshare (Segmented), respectively, compared to traditional deep feature extraction. These results demonstrate the feasibility of the two-stage framework for effectively addressing inter-class and intra-class issue, as well as bias towards the majority class.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._
