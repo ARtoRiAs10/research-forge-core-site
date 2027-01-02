@@ -4,7 +4,7 @@
 - Authors: Cyrin Neeraj, Jai Bardhan, Abhiram Tilak, Subhadip Mitra
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3761
+- Rank: #10 · Score: 0.3717
 - Topics: Language Models, Computer Vision, Evaluation & Benchmarks, Retrieval & RAG
 
 ## Abstract

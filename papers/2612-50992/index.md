@@ -4,7 +4,7 @@
 - Authors: Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, Siqiang Luo, Luu Anh Tuan
 - Published: 2026-12-31 · Venue: ICLR 2027
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4511
+- Rank: #2 · Score: 0.4467
 - Topics: Reinforcement Learning, Multimodal, Retrieval & RAG, Evaluation & Benchmarks
 
 ## Abstract

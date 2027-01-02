@@ -13,5 +13,5 @@ Reasoning, tool use, planning and agentic LLM systems.
 - [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — score 0.363
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-core-site/papers/2612-37607/index.md) — score 0.367
 - [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](/research-forge-core-site/papers/2612-44839/index.md) — score 0.365
-- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — score 0.375
-- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.374
+- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — score 0.371
+- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.369

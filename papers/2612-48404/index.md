@@ -4,7 +4,7 @@
 - Authors: Zida Liang, Shuhang Chen, Wencai Ye, Chaoyi Wang, Wenbin Luo, Wenjin Wu, Peng Jiang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3679
+- Rank: #18 · Score: 0.3635
 - Topics: Retrieval & RAG, Language Models, Efficient LLMs, Systems & Efficiency
 
 ## Abstract

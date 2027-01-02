@@ -1,58 +1,58 @@
 # Papers — AI Research
 
-- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — 2026-12-31 · 0 citations · score 0.457 · Multimodal
-- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — 2026-12-31 · 0 citations · score 0.451 · Reinforcement Learning
-- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — 2026-12-30 · 0 citations · score 0.406 · Efficient LLMs
-- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — 2026-12-30 · 0 citations · score 0.403 · Generative Models
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — 2026-12-28 · 0 citations · score 0.385 · Language Models
-- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — 2026-12-30 · 0 citations · score 0.384 · Evaluation & Benchmarks
-- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — 2026-12-29 · 0 citations · score 0.384 · Computer Vision
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — 2026-12-31 · 0 citations · score 0.453 · Multimodal
+- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — 2026-12-31 · 0 citations · score 0.447 · Reinforcement Learning
+- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — 2026-12-30 · 0 citations · score 0.402 · Efficient LLMs
+- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — 2026-12-30 · 0 citations · score 0.399 · Generative Models
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — 2026-12-28 · 0 citations · score 0.381 · Language Models
+- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — 2026-12-30 · 0 citations · score 0.380 · Evaluation & Benchmarks
+- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — 2026-12-29 · 0 citations · score 0.380 · Computer Vision
 - [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](/research-forge-core-site/papers/2612-30753/index.md) — 2026-12-18 · 0 citations · score 0.349 · Language Models
-- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — 2026-12-28 · 0 citations · score 0.382 · Language Models
+- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — 2026-12-28 · 0 citations · score 0.378 · Language Models
 - [TrieDecision: A Hierarchically Decoupled Architecture for Open-Set Multimodal Decisions](/research-forge-core-site/papers/2612-30851/index.md) — 2026-12-18 · 0 citations · score 0.348 · Multimodal
-- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — 2026-12-30 · 0 citations · score 0.380 · Computer Vision
+- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — 2026-12-30 · 0 citations · score 0.376 · Computer Vision
 - [Automatic Die Studies Benchmark](/research-forge-core-site/papers/2612-30691/index.md) — 2026-12-18 · 0 citations · score 0.343 · Computer Vision
-- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](/research-forge-core-site/papers/2612-48890/index.md) — 2026-12-30 · 0 citations · score 0.376 · Language Models
+- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](/research-forge-core-site/papers/2612-48890/index.md) — 2026-12-30 · 0 citations · score 0.372 · Language Models
 - [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-core-site/papers/2612-45161/index.md) — 2026-12-28 · 0 citations · score 0.368 · Computer Vision
 - [Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation](/research-forge-core-site/papers/2612-30647/index.md) — 2026-12-18 · 0 citations · score 0.342 · Multimodal
-- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — 2026-12-30 · 0 citations · score 0.375 · Multimodal
+- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — 2026-12-30 · 0 citations · score 0.371 · Multimodal
 - [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-core-site/papers/2612-35161/index.md) — 2026-12-21 · 0 citations · score 0.367 · Evaluation & Benchmarks
 - [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-core-site/papers/2612-31169/index.md) — 2026-12-18 · 0 citations · score 0.341 · Language Models
-- [Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search](/research-forge-core-site/papers/2612-48763/index.md) — 2026-12-30 · 0 citations · score 0.375 · Retrieval & RAG
+- [Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search](/research-forge-core-site/papers/2612-48763/index.md) — 2026-12-30 · 0 citations · score 0.371 · Retrieval & RAG
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-core-site/papers/2612-37607/index.md) — 2026-12-22 · 0 citations · score 0.367 · Efficient LLMs
 - [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](/research-forge-core-site/papers/2612-44839/index.md) — 2026-12-28 · 0 citations · score 0.365 · Language Models
 - [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-core-site/papers/2612-31335/index.md) — 2026-12-18 · 0 citations · score 0.341 · Systems & Efficiency
-- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — 2026-12-30 · 0 citations · score 0.375 · Language Models
+- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — 2026-12-30 · 0 citations · score 0.371 · Language Models
 - [ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry](/research-forge-core-site/papers/2612-34957/index.md) — 2026-12-21 · 0 citations · score 0.366 · Language Models
 - [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-core-site/papers/2612-41268/index.md) — 2026-12-24 · 0 citations · score 0.365 · Computer Vision
 - [SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination](/research-forge-core-site/papers/2612-30897/index.md) — 2026-12-18 · 0 citations · score 0.341 · Language Models
-- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — 2026-12-30 · 0 citations · score 0.374 · Language Models
+- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — 2026-12-30 · 0 citations · score 0.369 · Language Models
 - [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-core-site/papers/2612-39153/index.md) — 2026-12-23 · 0 citations · score 0.365 · Evaluation & Benchmarks
 - [An $H$-space structure on $S^7$ in homotopy type theory](/research-forge-core-site/papers/2612-45268/index.md) — 2026-12-28 · 0 citations · score 0.365 · Theory
 - [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-core-site/papers/2612-31030/index.md) — 2026-12-18 · 0 citations · score 0.339 · Language Models
-- [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-core-site/papers/2612-51060/index.md) — 2026-12-31 · 0 citations · score 0.372 · Systems & Efficiency
 - [Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement](/research-forge-core-site/papers/2612-35101/index.md) — 2026-12-21 · 0 citations · score 0.368 · Computer Vision
+- [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-core-site/papers/2612-51060/index.md) — 2026-12-31 · 0 citations · score 0.367 · Systems & Efficiency
 - [TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](/research-forge-core-site/papers/2612-35525/index.md) — 2026-12-21 · 0 citations · score 0.365 · Computer Vision
 - [Reference-guided Video Camouflaged Object Detection](/research-forge-core-site/papers/2612-40792/index.md) — 2026-12-24 · 0 citations · score 0.364 · Computer Vision
 - [STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations](/research-forge-core-site/papers/2612-35090/index.md) — 2026-12-21 · 0 citations · score 0.364 · Language Models
 - [What Matters in Query-Agnostic Visual Token Compression](/research-forge-core-site/papers/2612-35508/index.md) — 2026-12-21 · 0 citations · score 0.356 · Computer Vision
 - [LARVAE: Lightweight Aligned Residual Variational Autoencoders](/research-forge-core-site/papers/2612-31244/index.md) — 2026-12-18 · 0 citations · score 0.338 · Language Models
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — 2026-12-24 · 0 citations · score 0.371 · Reinforcement Learning
 - [When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set](/research-forge-core-site/papers/2612-34865/index.md) — 2026-12-21 · 0 citations · score 0.368 · Computer Vision
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — 2026-12-24 · 0 citations · score 0.367 · Reinforcement Learning
 - [Laminar Latent Diffusion](/research-forge-core-site/papers/2612-34917/index.md) — 2026-12-21 · 0 citations · score 0.364 · Generative Models
 - [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — 2026-12-23 · 0 citations · score 0.364 · Language Models
 - [RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics](/research-forge-core-site/papers/2612-39475/index.md) — 2026-12-23 · 0 citations · score 0.361 · Evaluation & Benchmarks
 - [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](/research-forge-core-site/papers/2612-35149/index.md) — 2026-12-21 · 0 citations · score 0.356 · Reinforcement Learning
 - [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-core-site/papers/2612-31108/index.md) — 2026-12-18 · 0 citations · score 0.338 · Language Models
-- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — 2026-12-28 · 0 citations · score 0.371 · Language Models
 - [Evidence Grounding Without the Global Caution Shortcut](/research-forge-core-site/papers/2612-37616/index.md) — 2026-12-22 · 0 citations · score 0.367 · Language Models
+- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — 2026-12-28 · 0 citations · score 0.366 · Language Models
 - [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](/research-forge-core-site/papers/2612-37436/index.md) — 2026-12-22 · 0 citations · score 0.363 · Language Models
 - [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](/research-forge-core-site/papers/2612-30823/index.md) — 2026-12-18 · 0 citations · score 0.360 · Systems & Efficiency
 - [SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](/research-forge-core-site/papers/2612-39464/index.md) — 2026-12-23 · 0 citations · score 0.359 · Evaluation & Benchmarks
 - [What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation](/research-forge-core-site/papers/2612-35162/index.md) — 2026-12-21 · 0 citations · score 0.350 · Efficient LLMs
 - [THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](/research-forge-core-site/papers/2612-30616/index.md) — 2026-12-18 · 0 citations · score 0.331 · Language Models
-- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — 2026-12-30 · 0 citations · score 0.368 · Retrieval & RAG
 - [Efficient Agnostic Learning of DNFs with Queries](/research-forge-core-site/papers/2612-45248/index.md) — 2026-12-28 · 0 citations · score 0.368 · Theory
+- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — 2026-12-30 · 0 citations · score 0.364 · Retrieval & RAG
 - [Visual Coding: From Human Intent to Executable Visual Artifacts](/research-forge-core-site/papers/2612-39129/index.md) — 2026-12-23 · 0 citations · score 0.364 · Reinforcement Learning
 - [Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose](/research-forge-core-site/papers/2612-44956/index.md) — 2026-12-28 · 0 citations · score 0.363 · Alignment & Safety
 - [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-core-site/papers/2612-31348/index.md) — 2026-12-18 · 0 citations · score 0.359 · Systems & Efficiency
@@ -61,18 +61,18 @@
 - [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-core-site/papers/2612-31135/index.md) — 2026-12-18 · 0 citations · score 0.330 · Evaluation & Benchmarks
 - [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-core-site/papers/2612-45126/index.md) — 2026-12-28 · 0 citations · score 0.367 · Systems & Efficiency
 - [Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](/research-forge-core-site/papers/2612-41068/index.md) — 2026-12-24 · 0 citations · score 0.366 · Language Models
-- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — 2026-12-23 · 0 citations · score 0.365 · Retrieval & RAG
 - [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-core-site/papers/2612-41143/index.md) — 2026-12-24 · 0 citations · score 0.363 · Language Models
 - [Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance](/research-forge-core-site/papers/2612-35264/index.md) — 2026-12-21 · 0 citations · score 0.362 · Computer Vision
+- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — 2026-12-23 · 0 citations · score 0.361 · Retrieval & RAG
 - [Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification](/research-forge-core-site/papers/2612-31022/index.md) — 2026-12-18 · 1 citations · score 0.359 · Computer Vision
 - [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-core-site/papers/2612-35187/index.md) — 2026-12-21 · 0 citations · score 0.357 · Efficient LLMs
 - [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](/research-forge-core-site/papers/2612-35478/index.md) — 2026-12-21 · 0 citations · score 0.347 · Evaluation & Benchmarks
 - [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](/research-forge-core-site/papers/2612-30771/index.md) — 2026-12-18 · 0 citations · score 0.330 · Language Models
 - [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](/research-forge-core-site/papers/2612-46670/index.md) — 2026-12-29 · 0 citations · score 0.366 · Reinforcement Learning
-- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — 2026-12-30 · 0 citations · score 0.365 · Efficient LLMs
 - [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-core-site/papers/2612-35476/index.md) — 2026-12-21 · 0 citations · score 0.364 · Reinforcement Learning
 - [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](/research-forge-core-site/papers/2612-37322/index.md) — 2026-12-22 · 0 citations · score 0.362 · Language Models
 - [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-37570/index.md) — 2026-12-22 · 0 citations · score 0.361 · Evaluation & Benchmarks
+- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — 2026-12-30 · 0 citations · score 0.360 · Efficient LLMs
 - [VOVR: Effective Vision-Only Video Restoration](/research-forge-core-site/papers/2612-37737/index.md) — 2026-12-22 · 0 citations · score 0.357 · Computer Vision
 - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-core-site/papers/2612-40897/index.md) — 2026-12-24 · 0 citations · score 0.353 · Efficient LLMs
 - [Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining](/research-forge-core-site/papers/2612-31016/index.md) — 2026-12-18 · 0 citations · score 0.345 · Theory

@@ -10,9 +10,9 @@ Vision-language, audio-language and embodied multimodal models.
 - [Evidence Grounding Without the Global Caution Shortcut](/research-forge-core-site/papers/2612-37616/index.md) — score 0.367
 - [Visual Coding: From Human Intent to Executable Visual Artifacts](/research-forge-core-site/papers/2612-39129/index.md) — score 0.364
 - [Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](/research-forge-core-site/papers/2612-41068/index.md) — score 0.366
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.371
-- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.403
-- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — score 0.380
-- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — score 0.375
-- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.451
-- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.457
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.367
+- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.399
+- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — score 0.376
+- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — score 0.371
+- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.447
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.453

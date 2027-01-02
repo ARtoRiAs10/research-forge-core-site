@@ -22,17 +22,17 @@ Quantization, pruning, distillation, low-rank adaptation and serving.
 - [Evidence Grounding Without the Global Caution Shortcut](/research-forge-core-site/papers/2612-37616/index.md) — score 0.367
 - [VOVR: Effective Vision-Only Video Restoration](/research-forge-core-site/papers/2612-37737/index.md) — score 0.357
 - [ufakzeka-2: Building and Evaluating a 1.5B-Parameter Turkish-First Language Model](/research-forge-core-site/papers/2612-39131/index.md) — score 0.364
-- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.365
+- [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](/research-forge-core-site/papers/2612-39410/index.md) — score 0.361
 - [Reference-guided Video Camouflaged Object Detection](/research-forge-core-site/papers/2612-40792/index.md) — score 0.364
 - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-core-site/papers/2612-40897/index.md) — score 0.353
 - [Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](/research-forge-core-site/papers/2612-41068/index.md) — score 0.366
 - [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-core-site/papers/2612-41143/index.md) — score 0.363
-- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.371
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.385
-- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — score 0.384
-- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — score 0.368
-- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.403
-- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.406
-- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.374
-- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — score 0.365
-- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — score 0.384
+- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.366
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.381
+- [One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization](/research-forge-core-site/papers/2612-46793/index.md) — score 0.380
+- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — score 0.364
+- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.399
+- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.402
+- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.369
+- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — score 0.360
+- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-core-site/papers/2612-49125/index.md) — score 0.380

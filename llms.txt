@@ -27,11 +27,11 @@ Counts: 1800 papers, 12 topics, 18 prototypes, 299 repositories, 2 issue(s).
 
 ## Top papers
 
-- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.457, 0 citations
-- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.451, 0 citations
-- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.406, 0 citations
-- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.403, 0 citations
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.385, 0 citations
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.453, 0 citations
+- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.447, 0 citations
+- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.402, 0 citations
+- [R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.399, 0 citations
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.381, 0 citations
 
 ## Prototypes
 

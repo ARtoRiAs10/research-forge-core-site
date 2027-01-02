@@ -4,7 +4,7 @@
 - Authors: Gendo Kumoi
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3754
+- Rank: #12 · Score: 0.3710
 - Topics: Retrieval & RAG, Computer Vision
 
 ## Abstract

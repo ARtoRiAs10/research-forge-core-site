@@ -4,7 +4,7 @@
 - Authors: Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan
 - Published: 2026-12-31 · Venue: ICLR 2027
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4575
+- Rank: #1 · Score: 0.4530
 - Topics: Multimodal, Computer Vision, Language Models, Retrieval & RAG
 
 ## Abstract

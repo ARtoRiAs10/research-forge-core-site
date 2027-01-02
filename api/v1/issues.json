@@ -4,7 +4,7 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "paper_ids": [
         "2612.51000",
         "2612.50992",
@@ -32,7 +32,7 @@
           "paper_id": "2612.51000",
           "rank": 1,
           "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
-          "score": 0.457496,
+          "score": 0.453032,
           "topics": [
             "multimodal",
             "vision",
@@ -45,7 +45,7 @@
           "paper_id": "2612.50992",
           "rank": 2,
           "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-          "score": 0.451121,
+          "score": 0.446657,
           "topics": [
             "rl",
             "multimodal",
@@ -58,7 +58,7 @@
           "paper_id": "2612.48685",
           "rank": 3,
           "title": "Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning",
-          "score": 0.405902,
+          "score": 0.40154,
           "topics": [
             "llm.efficiency",
             "llm",

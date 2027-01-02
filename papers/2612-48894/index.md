@@ -4,7 +4,7 @@
 - Authors: Tangtangfang Fang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3754
+- Rank: #11 · Score: 0.3711
 - Topics: Multimodal, Language Models, Evaluation & Benchmarks, Computer Vision
 
 ## Abstract

@@ -6,11 +6,11 @@ Week: 2026-W53 · Papers: 1800 · Prototypes: 18 · Topics: 12
 
 ## Top picks
 
-- [1. SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.457
-- [2. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.451
-- [3. Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.406
-- [4. R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.403
-- [5. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.385
+- [1. SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.453
+- [2. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-core-site/papers/2612-50992/index.md) — score 0.447
+- [3. Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.402
+- [4. R-DiT: Recursive Diffusion Transformers](/research-forge-core-site/papers/2612-48479/index.md) — score 0.399
+- [5. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.381
 
 ## Pages
 

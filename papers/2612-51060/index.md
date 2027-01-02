@@ -4,7 +4,7 @@
 - Authors: Eyüpcan Çelik, Mehmet Kemal Güllü
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3716
+- Rank: #15 · Score: 0.3671
 - Topics: Systems & Efficiency, Evaluation & Benchmarks
 
 ## Abstract

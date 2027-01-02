@@ -27,18 +27,18 @@ Pretraining, fine-tuning, alignment and prompting of language models.
 - [SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](/research-forge-core-site/papers/2612-39464/index.md) — score 0.359
 - [Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](/research-forge-core-site/papers/2612-41068/index.md) — score 0.366
 - [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-core-site/papers/2612-41143/index.md) — score 0.363
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.371
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-core-site/papers/2612-41437/index.md) — score 0.367
 - [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](/research-forge-core-site/papers/2612-44839/index.md) — score 0.365
-- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.371
-- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — score 0.382
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.385
+- [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](/research-forge-core-site/papers/2612-45180/index.md) — score 0.366
+- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-core-site/papers/2612-45238/index.md) — score 0.378
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-core-site/papers/2612-45376/index.md) — score 0.381
 - [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](/research-forge-core-site/papers/2612-46670/index.md) — score 0.366
-- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — score 0.368
-- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — score 0.380
-- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.406
-- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — score 0.375
-- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](/research-forge-core-site/papers/2612-48890/index.md) — score 0.376
-- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — score 0.375
-- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.374
-- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — score 0.365
-- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.457
+- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](/research-forge-core-site/papers/2612-48404/index.md) — score 0.364
+- [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](/research-forge-core-site/papers/2612-48575/index.md) — score 0.376
+- [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](/research-forge-core-site/papers/2612-48685/index.md) — score 0.402
+- [Cache Once, Adapt Loops in Looped Diffusion Language Models](/research-forge-core-site/papers/2612-48709/index.md) — score 0.371
+- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](/research-forge-core-site/papers/2612-48890/index.md) — score 0.372
+- [PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction](/research-forge-core-site/papers/2612-48894/index.md) — score 0.371
+- [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](/research-forge-core-site/papers/2612-48956/index.md) — score 0.369
+- [Learning When to Forget at Long Contexts](/research-forge-core-site/papers/2612-49109/index.md) — score 0.360
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](/research-forge-core-site/papers/2612-51000/index.md) — score 0.453

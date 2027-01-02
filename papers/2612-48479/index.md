@@ -4,7 +4,7 @@
 - Authors: Hojung Jung, Youngrok Park, Sihyun Yu, Jaehyeong Jo, Sangwon Jang, Juhyeong Kim, Sangmin Bae, Se-Young Yun
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.4034
+- Rank: #4 · Score: 0.3991
 - Topics: Generative Models, Multimodal, Efficient LLMs, Computer Vision
 
 ## Abstract

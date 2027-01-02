@@ -4,7 +4,7 @@
 - Authors: Piotr Bednarski, Maciej Pająk, Przemek Witaszczyk
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.3735
+- Rank: #14 · Score: 0.3692
 - Topics: Language Models, Reinforcement Learning, Efficient LLMs, Reasoning & Agents
 
 ## Abstract

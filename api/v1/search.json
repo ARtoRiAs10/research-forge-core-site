@@ -12,7 +12,7 @@
         "retrieval"
       ],
       "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse ",
-      "score": 0.457496,
+      "score": 0.453032,
       "citations": 0
     },
     {
@@ -26,7 +26,7 @@
         "evaluation"
       ],
       "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, e",
-      "score": 0.451121,
+      "score": 0.446657,
       "citations": 0
     },
     {
@@ -39,7 +39,7 @@
         "evaluation"
       ],
       "abstract": "Does moving a fixed budget of low-rank adaptation (LoRA) parameters across Transformer layers change what a model retains during sequential fine-tuning? We compare uniform ranks with three allocations that concentrate rank in the early, middle or late third of Qwen3-4B-Instruct-2507. Each uses 5,898,240 trainable parameters. We train one adapter per run on instruction following and mathematics in ",
-      "score": 0.405902,
+      "score": 0.40154,
       "citations": 0
     },
     {
@@ -53,7 +53,7 @@
         "vision"
       ],
       "abstract": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth a",
-      "score": 0.403421,
+      "score": 0.399059,
       "citations": 0
     },
     {
@@ -67,7 +67,7 @@
         "llm.efficiency"
       ],
       "abstract": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down ",
-      "score": 0.384714,
+      "score": 0.380549,
       "citations": 0
     },
     {
@@ -81,7 +81,7 @@
         "vision"
       ],
       "abstract": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation ",
-      "score": 0.384234,
+      "score": 0.379873,
       "citations": 0
     },
     {
@@ -95,7 +95,7 @@
         "theory"
       ],
       "abstract": "A gray image admits many plausible colorings, yet the strongest fast colorizers are deterministic regressors, and colorizers that sample need tens of network evaluations or a large text-to-image prior. ColorMF is a conditional pixel mean-flow model: a transformer trained from scratch that maps a luminance image and noise to chrominance in one forward pass. On ImageNet, with a frozen DINOv3 input, ",
-      "score": 0.384008,
+      "score": 0.379746,
       "citations": 0
     },
     {
@@ -123,7 +123,7 @@
         "theory"
       ],
       "abstract": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods u",
-      "score": 0.382016,
+      "score": 0.377851,
       "citations": 0
     },
     {
@@ -150,7 +150,7 @@
         "multimodal"
       ],
       "abstract": "Few-shot classification with vision-language models is dominated by jointly trained encoder pairs such as CLIP, whose shared space allows an image to be compared directly with text. Self-supervised vision encoders such as DINOv3 now give stronger visual representations than the CLIP image tower, but they have no text tower: they are adapted from the support images alone and ignore the class name, ",
-      "score": 0.380172,
+      "score": 0.37581,
       "citations": 0
     },
     {
@@ -177,7 +177,7 @@
         "retrieval"
       ],
       "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets a",
-      "score": 0.376105,
+      "score": 0.371744,
       "citations": 0
     },
     {
@@ -218,7 +218,7 @@
         "vision"
       ],
       "abstract": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the source. Asking multimodal language models to jointly perform adjudication and verbatim serialization couples distinct failure modes, causing omissions, numeric drift, and malformed markup. We study a m",
-      "score": 0.37544,
+      "score": 0.371079,
       "citations": 0
     },
     {
@@ -257,7 +257,7 @@
         "vision"
       ],
       "abstract": "A 57-character string can hold a digit classifier: each character, raised to ten powers in overflowing 64-bit arithmetic, gives the ten weights of one feature, about 0.65 bits per weight. We view choosing such a key as training with the weights restricted to the few that a key can generate, and ask two questions. Can the error rate be known without searching for the key? We predict its mean over r",
-      "score": 0.375407,
+      "score": 0.371045,
       "citations": 0
     },
     {
@@ -311,7 +311,7 @@
         "llm.reasoning"
       ],
       "abstract": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much l",
-      "score": 0.37507,
+      "score": 0.370708,
       "citations": 0
     },
     {
@@ -365,7 +365,7 @@
         "llm.reasoning"
       ],
       "abstract": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and an",
-      "score": 0.373519,
+      "score": 0.369157,
       "citations": 0
     },
     {
@@ -405,18 +405,6 @@
       "citations": 0
     },
     {
-      "id": "2612.51060",
-      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-      "url": "/research-forge-core-site/papers/2612-51060/",
-      "topics": [
-        "efficiency",
-        "evaluation"
-      ],
-      "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
-      "score": 0.371579,
-      "citations": 0
-    },
-    {
       "id": "2612.35101",
       "title": "Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement",
       "url": "/research-forge-core-site/papers/2612-35101/",
@@ -428,6 +416,18 @@
       ],
       "abstract": "A Live Photo captures both a high-quality cover photo and a short video clip, preserving fleeting moments and allowing users to select their preferred frame as the cover. However, real-time processing constraints and compression often degrade the spatial details and color quality of video frames. Restoring a reselected frame as a high-quality cover therefore requires both texture reconstruction an",
       "score": 0.368425,
+      "citations": 0
+    },
+    {
+      "id": "2612.51060",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "url": "/research-forge-core-site/papers/2612-51060/",
+      "topics": [
+        "efficiency",
+        "evaluation"
+      ],
+      "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
+      "score": 0.367115,
       "citations": 0
     },
     {
@@ -501,6 +501,18 @@
       "citations": 0
     },
     {
+      "id": "2612.34865",
+      "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+      "url": "/research-forge-core-site/papers/2612-34865/",
+      "topics": [
+        "vision",
+        "retrieval"
+      ],
+      "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed m",
+      "score": 0.367901,
+      "citations": 0
+    },
+    {
       "id": "2612.41437",
       "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
       "url": "/research-forge-core-site/papers/2612-41437/",
@@ -511,19 +523,7 @@
         "theory"
       ],
       "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve",
-      "score": 0.370687,
-      "citations": 0
-    },
-    {
-      "id": "2612.34865",
-      "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
-      "url": "/research-forge-core-site/papers/2612-34865/",
-      "topics": [
-        "vision",
-        "retrieval"
-      ],
-      "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed m",
-      "score": 0.367901,
+      "score": 0.36689,
       "citations": 0
     },
     {
@@ -594,20 +594,6 @@
       "citations": 0
     },
     {
-      "id": "2612.45180",
-      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
-      "url": "/research-forge-core-site/papers/2612-45180/",
-      "topics": [
-        "llm",
-        "llm.efficiency",
-        "vision",
-        "rl"
-      ],
-      "abstract": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We introduce sparse on-policy distillation (SparseOPD), which uses the original checkpoint's dense execution as a privileged teacher to supervise next-token distributions on trajectories generated by the",
-      "score": 0.370538,
-      "citations": 0
-    },
-    {
       "id": "2612.37616",
       "title": "Evidence Grounding Without the Global Caution Shortcut",
       "url": "/research-forge-core-site/papers/2612-37616/",
@@ -619,6 +605,20 @@
       ],
       "abstract": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones, we trace this to a global caution shortcut in cross-entropy (CE) from shared-context gradients; within-pair ranking cancels it by scattering question baselines. We introduce WITN",
       "score": 0.367475,
+      "citations": 0
+    },
+    {
+      "id": "2612.45180",
+      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
+      "url": "/research-forge-core-site/papers/2612-45180/",
+      "topics": [
+        "llm",
+        "llm.efficiency",
+        "vision",
+        "rl"
+      ],
+      "abstract": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We introduce sparse on-policy distillation (SparseOPD), which uses the original checkpoint's dense execution as a privileged teacher to supervise next-token distributions on trajectories generated by the",
+      "score": 0.366374,
       "citations": 0
     },
     {
@@ -692,6 +692,17 @@
       "citations": 0
     },
     {
+      "id": "2612.45248",
+      "title": "Efficient Agnostic Learning of DNFs with Queries",
+      "url": "/research-forge-core-site/papers/2612-45248/",
+      "topics": [
+        "theory"
+      ],
+      "abstract": "We consider the task of agnostically learning $s$-term DNFs with membership queries up to error $\\varepsilon > 0.$ Our main result is an algorithm that runs in time $n^{O(\\log n / \\log\\log n)}$ when $s=n$ and $\\varepsilon = 1/n$. This improves over the prior best result of $n^{O(\\log n \\log\\log n)}$ in the same regime, as well as over the $n^{O(\\log n)}$ runtime one would get from using the Fourie",
+      "score": 0.367555,
+      "citations": 0
+    },
+    {
       "id": "2612.48404",
       "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
       "url": "/research-forge-core-site/papers/2612-48404/",
@@ -702,18 +713,7 @@
         "efficiency"
       ],
       "abstract": "Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under",
-      "score": 0.367872,
-      "citations": 0
-    },
-    {
-      "id": "2612.45248",
-      "title": "Efficient Agnostic Learning of DNFs with Queries",
-      "url": "/research-forge-core-site/papers/2612-45248/",
-      "topics": [
-        "theory"
-      ],
-      "abstract": "We consider the task of agnostically learning $s$-term DNFs with membership queries up to error $\\varepsilon > 0.$ Our main result is an algorithm that runs in time $n^{O(\\log n / \\log\\log n)}$ when $s=n$ and $\\varepsilon = 1/n$. This improves over the prior best result of $n^{O(\\log n \\log\\log n)}$ in the same regime, as well as over the $n^{O(\\log n)}$ runtime one would get from using the Fourie",
-      "score": 0.367555,
+      "score": 0.36351,
       "citations": 0
     },
     {
@@ -824,20 +824,6 @@
       "citations": 0
     },
     {
-      "id": "2612.39410",
-      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-      "url": "/research-forge-core-site/papers/2612-39410/",
-      "topics": [
-        "retrieval",
-        "llm.efficiency",
-        "efficiency",
-        "rl"
-      ],
-      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates c",
-      "score": 0.36507,
-      "citations": 0
-    },
-    {
       "id": "2612.41143",
       "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
       "url": "/research-forge-core-site/papers/2612-41143/",
@@ -863,6 +849,20 @@
       ],
       "abstract": "Exemplar-based style transfer is commonly formulated as a triplet, in which a single reference image must specify the target style while inevitably entangling it with reference content. We present PairStyle, a style-specialized quadruplet framework that instead learns the transformation from a before-after exemplar pair and applies it to a new input image. Built on a pretrained multi-image editing",
       "score": 0.361574,
+      "citations": 0
+    },
+    {
+      "id": "2612.39410",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "url": "/research-forge-core-site/papers/2612-39410/",
+      "topics": [
+        "retrieval",
+        "llm.efficiency",
+        "efficiency",
+        "rl"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates c",
+      "score": 0.36136,
       "citations": 0
     },
     {
@@ -936,20 +936,6 @@
       "citations": 0
     },
     {
-      "id": "2612.49109",
-      "title": "Learning When to Forget at Long Contexts",
-      "url": "/research-forge-core-site/papers/2612-49109/",
-      "topics": [
-        "llm.efficiency",
-        "rl",
-        "llm",
-        "efficiency"
-      ],
-      "abstract": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding enti",
-      "score": 0.364577,
-      "citations": 0
-    },
-    {
       "id": "2612.35476",
       "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
       "url": "/research-forge-core-site/papers/2612-35476/",
@@ -989,6 +975,20 @@
       ],
       "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific cre",
       "score": 0.360745,
+      "citations": 0
+    },
+    {
+      "id": "2612.49109",
+      "title": "Learning When to Forget at Long Contexts",
+      "url": "/research-forge-core-site/papers/2612-49109/",
+      "topics": [
+        "llm.efficiency",
+        "rl",
+        "llm",
+        "efficiency"
+      ],
+      "abstract": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding enti",
+      "score": 0.360216,
       "citations": 0
     },
     {
